@@ -66,14 +66,21 @@ def one(r,final_rows):
         out["senateResult"]=d["参議院審議終了年月日／参議院審議結果"].split("／")[-1].strip()
         out["promulgationField"]=d.get("公布年月日／法律番号","")
         # Find exact title in the promulgation index; law number if available.
-        candidates=[(c,links) for c,links in final_rows if any(key(x)==key(r["title"].removesuffix("案")) for x in c)]
-        out["finalIndexMatches"]=len(candidates)
-        if len(candidates)!=1:
-            out["comparisonStatus"]="no-unique-promulgated-text-in-official-index";return out
-        cells,links=candidates[0]
-        finals=[u for u in links if re.search(r"/housei/\d{3}\d{8}\d{3}\.htm$",u,re.I)]
+        # The official promulgation index is an anchor list, not necessarily a table.
+        # Cross-check exact date/number from progress when recorded; title alone
+        # can be ambiguous or be formatted as part of an index row.
+        pm=re.search(r"令和\s*8年\s*(\d+)月\s*(\d+)日\s*／\s*(\d+)",out["promulgationField"])
+        expected=None
+        if pm:
+            month,day,num=map(int,pm.groups())
+            expected=f"2222026{month:02d}{day:02d}{num:03d}.htm"
+        candidates=[(title,u) for title,u in final_rows if (expected and u.lower().endswith("/"+expected)) or key(r["title"].removesuffix("案"))==key(title)]
+        finals=sorted({u for title,u in candidates})
+        out["finalIndexMatches"]=len(finals)
         out["finalIndexLawLinks"]=len(finals)
-        if len(finals)!=1:out["comparisonStatus"]="no-unique-law-link";return out
+        if len(finals)!=1:out["comparisonStatus"]="no-unique-promulgated-text-in-official-index";return out
+        out["finalIndexMatchTitle"]=[title for title,u in candidates if u==finals[0]]
+        if expected:assert finals[0].lower().endswith("/"+expected),"law number/date conflict"
         ob,rr=get(r["textIndexUrl"]);out["textIndex"]=rr
         orig=sorted(set(doclinks(ob,r["textIndexUrl"])))
         if not orig:
@@ -102,11 +109,17 @@ def main(out):
     observed=[c for c,_ in live if c[0]=="222"]
     assert len(observed)==23
     assert {key(c[2]) for c in observed}=={key(r["title"]) for r in rows}
-    final_rows=[(c,hrefs(tr,FINAL)) for c,tr in tables(final)]
-    amend_rows=[c for c,tr in tables(amend) if any("修正" in s for s in c) and any(s in ("可決","修正可決") for s in c)]
+    final_rows=[]
+    for a in soup(final).select("a[href]"):
+        u=urllib.parse.urljoin(FINAL,a["href"])
+        if re.search(r"/housei/\d{3}\d{8}\d{3}\.htm$",u,re.I):
+            final_rows.append((" ".join(a.stripped_strings),u))
+    print("FINAL_INDEX_LINKS "+json.dumps(final_rows,ensure_ascii=False),flush=True)
+    amend_rows=[c for c,tr in tables(amend) if len(c)>=6 and any("修正案" in s for s in c[:-1]) and c[-1] in ("可決","修正可決") and bool(tr.select("a[href]"))]
+    print("ADOPTED_AMENDMENT_INDEX_ROWS "+json.dumps(amend_rows,ensure_ascii=False),flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:result=list(ex.map(lambda r:one(r,final_rows),rows))
     from collections import Counter
-    x={"edition":"R6.11-public-projection-4","manifestSha256":MANIFEST,"observedAt":datetime.datetime.now(datetime.timezone.utc).isoformat(),"scope":"23 enacted bills submitted in session 222, fixed cohort; official index, progress and available original/final documents; comparison is whitespace-only after declared heading/reason/signature removal; differences not automatically amendments","listing":lr,"promulgationIndex":fr,"amendmentIndex":ar,"enactedSubmittedCount":len(observed),"carriedOverEnactedCount":sum(c[0]!="222" for c,_ in live),"adoptedAmendmentIndexRows":len(amend_rows),"statusCounts":dict(Counter(r["comparisonStatus"] for r in result)),"rows":result,"newReasonClaims":0}
+    x={"edition":"R6.11-public-projection-4","manifestSha256":MANIFEST,"observedAt":datetime.datetime.now(datetime.timezone.utc).isoformat(),"scope":"23 enacted bills submitted in session 222, fixed cohort; official index, progress and available original/final documents; comparison is whitespace-only after declared heading/reason/signature removal; differences not automatically amendments","listing":lr,"promulgationIndex":fr,"amendmentIndex":ar,"enactedSubmittedCount":len(observed),"carriedOverEnactedCount":sum(c[0]!="222" for c,_ in live),"adoptedAmendmentIndexRows":len(amend_rows),"officialPromulgationLinks":len(final_rows),"statusCounts":dict(Counter(r["comparisonStatus"] for r in result)),"rows":result,"newReasonClaims":0}
     out.write_text(json.dumps(x,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("SESSION_COMPARE "+json.dumps(x,ensure_ascii=False,separators=(",",":")),flush=True)
 if __name__=="__main__":
