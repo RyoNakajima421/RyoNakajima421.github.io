@@ -1,0 +1,47 @@
+{
+  "schema": "lawlod-full-speech-semantic-review-1",
+  "baseEdition": "R6.11-public-projection-4",
+  "baseManifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "sourceRun": 49300102869,
+  "sourceJob": 151689848074,
+  "reasonLinks": 213,
+  "fullSpeechLinks": 178,
+  "uniqueSpeeches": 123,
+  "uniqueMeetings": 58,
+  "uniqueChangeSpeechPairs": 167,
+  "assessmentCounts": {
+    "individual-explanation": 114,
+    "context-only": 34,
+    "package-explanation": 20,
+    "description-only": 10
+  },
+  "coverage": {
+    "full-speech-AI-semantic-review": 178,
+    "document-retrieved-not-full-semantic-review": 28,
+    "targeted-display-review": 5,
+    "targeted-review-and-historical-law-API": 2
+  },
+  "priorV3Overlap": 9,
+  "files": [
+    {
+      "path": "lawlod-review/full-speech-semantic-review-2026-12-14-part1.csv",
+      "rows": 60,
+      "commit": "e4fef1b64f4a3558b7adf94c618f575941da18b4"
+    },
+    {
+      "path": "lawlod-review/full-speech-semantic-review-2026-12-14-part2.csv",
+      "rows": 60,
+      "commit": "baab4531bd5f5e647584aa745c21c41cbbcef672"
+    },
+    {
+      "path": "lawlod-review/full-speech-semantic-review-2026-12-14-part3.csv",
+      "rows": 58,
+      "commit": "f649a17550e80648c2e18b8665081c4e9a1a20fc"
+    }
+  ],
+  "ledger": {
+    "path": "lawlod-review/semantic-review-coverage-2026-12-14.csv",
+    "commit": "01a6e877fea5c55972bd2d779e6b9ee6435117f7"
+  },
+  "scope": "Developer-side AI substantive assessment of complete official speeches and immediate context; no independent human peer review or causal certification. Other documents are not claimed to have completed full-document semantic review."
+}
