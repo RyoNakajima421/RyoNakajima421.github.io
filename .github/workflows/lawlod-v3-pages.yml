@@ -1,0 +1,71 @@
+name: Publish verified LawLOD V3 research extension
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lawlod-v3-pages.yml'
+      - 'tools/lawlod_v3/**'
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-user-pages
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Reconstruct pinned public candidate from anonymous public data
+        run: |
+          python3 -m pip install rdflib==7.5.0 playwright==1.56.0
+          python3 tools/lawlod_stage.py "$RUNNER_TEMP/v2"
+          mkdir "$RUNNER_TEMP/newsite"
+          cp "$RUNNER_TEMP/v2/.nojekyll" "$RUNNER_TEMP/newsite/"
+          cp "$RUNNER_TEMP/v2/index.html" "$RUNNER_TEMP/newsite/"
+          python3 -B tools/lawlod_v3/build_v3.py "$RUNNER_TEMP/v2/lawlod" "$RUNNER_TEMP/newsite/lawlod"
+          python3 -m playwright install --with-deps chromium
+      - name: Existing and new browser acceptance checks before publishing
+        run: python3 -B tools/lawlod_v3/browser.py "$RUNNER_TEMP/newsite/lawlod"
+      - name: Verify candidate hashes and install exact public update
+        run: |
+          python3 -B tools/lawlod_v3/release.py install "$RUNNER_TEMP/newsite"
+          git add -- lawlod
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Install exact verified LawLOD public V3 research extension'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: ${{ runner.temp }}/newsite
+  deploy:
+    needs: stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment
+      - name: Check anonymous HTTPS delivery and entire downloaded archive
+        run: python3 tools/lawlod_v3/release.py live
