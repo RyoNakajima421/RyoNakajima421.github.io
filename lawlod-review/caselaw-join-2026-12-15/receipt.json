@@ -1,0 +1,167 @@
+{
+  "datasetVersion": "V1.1 (2024-12-12)",
+  "distribution": "https://idea.linkdata.org/idea/idea1s4030i",
+  "archive": "https://drive.google.com/file/d/1FP0Bhst5m-ovxmFm_vcUctmaCKi4gEds/view",
+  "void": "https://drive.google.com/file/d/1y8jSDMCX0_lkc5lQ8Z4kADJ9EtoS7yth/view",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "zipSha256": "d726e15e9648e31a187fc8007c60d1474584013947aba2556f951cfb06c85cb6",
+  "turtleSha256": "30bc7365962fe804e9276e60050f38fb19d349fdaaa5be2612f2bcc4136b3025",
+  "turtleBytes": 1856893190,
+  "turtleLines": 53004579,
+  "scope": "Full archive streamed; exact standalone lexical reflaw triples only, unique document identifiers. Article prefix grouping includes paragraphs; not legal applicability or holdings. 2024 snapshot predates later revisions. No names, party details, or case text retained in outputs.",
+  "lawResults": [
+    {
+      "lawId": "129AC0000000089",
+      "eGovURI": "https://laws.e-gov.go.jp/law/129AC0000000089",
+      "lawLODURI": "http://lod4all.net/law/resource/129AC0000000089",
+      "distinctDocumentsAnyReference": 12916,
+      "distinctDocumentsLawOnly": 12916,
+      "datedDocuments": 12916,
+      "articles": [
+        {
+          "article": "766",
+          "distinctDocuments": 16,
+          "datedDocuments": 16,
+          "examples": [
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D091809",
+              "judgmentDate": "2023-01-25",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/809/091809_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_766",
+                "http://lod4all.net/law/resource/129AC0000000089_766_1"
+              ]
+            },
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D092257",
+              "judgmentDate": "2023-06-22",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/257/092257_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_766",
+                "http://lod4all.net/law/resource/129AC0000000089_766_1"
+              ]
+            }
+          ]
+        },
+        {
+          "article": "819",
+          "distinctDocuments": 12,
+          "datedDocuments": 12,
+          "examples": [
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D084131",
+              "judgmentDate": "2014-04-14",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/131/084131_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_819",
+                "http://lod4all.net/law/resource/129AC0000000089_819_1",
+                "http://lod4all.net/law/resource/129AC0000000089_819_6"
+              ]
+            },
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D090204",
+              "judgmentDate": "2021-02-17",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/204/090204_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_819",
+                "http://lod4all.net/law/resource/129AC0000000089_819_2",
+                "http://lod4all.net/law/resource/129AC0000000089_819_6"
+              ]
+            }
+          ]
+        },
+        {
+          "article": "820",
+          "distinctDocuments": 21,
+          "datedDocuments": 21,
+          "examples": [
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D090204",
+              "judgmentDate": "2021-02-17",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/204/090204_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_820",
+                "http://lod4all.net/law/resource/129AC0000000089_820_1"
+              ]
+            },
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D091809",
+              "judgmentDate": "2023-01-25",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/809/091809_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_820",
+                "http://lod4all.net/law/resource/129AC0000000089_820_1"
+              ]
+            }
+          ]
+        },
+        {
+          "article": "824",
+          "distinctDocuments": 2,
+          "datedDocuments": 2,
+          "examples": [
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D070206",
+              "judgmentDate": "1967-09-29",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/206/070206_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_824",
+                "http://lod4all.net/law/resource/129AC0000000089_824_1"
+              ]
+            },
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D053501",
+              "judgmentDate": "1992-12-10",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/501/053501_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_824",
+                "http://lod4all.net/law/resource/129AC0000000089_824_1"
+              ]
+            }
+          ]
+        },
+        {
+          "article": "825",
+          "distinctDocuments": 2,
+          "datedDocuments": 2,
+          "examples": [
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D070240",
+              "judgmentDate": "1967-04-25",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/240/070240_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_825",
+                "http://lod4all.net/law/resource/129AC0000000089_825_1"
+              ]
+            },
+            {
+              "documentURI": "http://ds.rois.ac.jp/caselaw/resource/D055161",
+              "judgmentDate": "1982-11-26",
+              "officialPDF": "https://www.courts.go.jp/app/files/hanrei_jp/161/055161_hanrei.pdf",
+              "referenceURIs": [
+                "http://lod4all.net/law/resource/129AC0000000089_825",
+                "http://lod4all.net/law/resource/129AC0000000089_825_1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lawId": "402AC1000000049",
+      "eGovURI": "https://laws.e-gov.go.jp/law/402AC1000000049",
+      "lawLODURI": "http://lod4all.net/law/resource/402AC1000000049",
+      "distinctDocumentsAnyReference": 0,
+      "distinctDocumentsLawOnly": 0,
+      "datedDocuments": 0,
+      "articles": [
+        {
+          "article": "15",
+          "distinctDocuments": 0,
+          "datedDocuments": 0,
+          "examples": []
+        }
+      ]
+    }
+  ]
+}
