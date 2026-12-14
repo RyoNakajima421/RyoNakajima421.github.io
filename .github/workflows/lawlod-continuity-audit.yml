@@ -1,0 +1,70 @@
+name: LawLOD read-only publication continuity audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 21 * * 0'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lawlod-continuity-audit.yml'
+      - 'tools/lawlod_ui/finalize.py'
+      - 'lawlod/publication-manifest.json'
+      - 'lawlod-review/submission-final-draft-2026-12-15.md'
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-read-only-continuity
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Decide audit period (JST)
+        id: period
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = schedule ] && [ "$(TZ=Asia/Tokyo date +%Y-%m-%d)" \> "2027-03-31" ]; then
+            echo "active=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: steps.period.outputs.active == 'true'
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify submission pin and manifest before checking actual site
+        if: steps.period.outputs.active == 'true'
+        run: |
+          python3 - <<'PY'
+          import csv, hashlib, json, re
+          from pathlib import Path
+          root=Path("lawlod")
+          manifest=(root/"publication-manifest.json").read_bytes()
+          m=json.loads(manifest)
+          draft=Path("lawlod-review/submission-final-draft-2026-12-15.md").read_text(encoding="utf-8")
+          expected_manifest=hashlib.sha256(manifest).hexdigest()
+          expected_zip=hashlib.sha256((root/"LawLOD_PUBLIC.zip").read_bytes()).hexdigest()
+          assert f"版: {m['edition']}" in draft, "submission edition drift"
+          assert f"manifest SHA-256: {expected_manifest}" in draft, "submission manifest drift"
+          assert f"ZIP SHA-256: {expected_zip}" in draft, "submission ZIP drift"
+          with Path("lawlod-review/completion-ledger-2026-12-14.csv").open(encoding="utf-8",newline="") as f:
+              rows=list(csv.DictReader(f))
+          assert len(rows)==56 and len({r["id"] for r in rows})==56
+          assert all(r["status"] in {"verified","external","future","partial"} for r in rows)
+          assert all(r["url"] for r in rows if r["status"]=="verified")
+          print("SUBMISSION_PIN_OK", m["edition"], expected_manifest, expected_zip, len(m["files"]))
+          PY
+      - name: Install pinned audit dependencies
+        if: steps.period.outputs.active == 'true'
+        run: python3 -m pip install rdflib==7.5.0 beautifulsoup4==4.14.3
+      - name: Verify anonymous public ZIP, all file hashes, graphs and reproduced analysis
+        if: steps.period.outputs.active == 'true'
+        run: python3 -B tools/lawlod_ui/finalize.py live lawlod
+      - name: Summarize scope
+        if: steps.period.outputs.active == 'true' && success()
+        run: |
+          echo 'Anonymous access and submission-pin integrity verified at this run. This is not proof of uninterrupted availability or independent human review.' >> "$GITHUB_STEP_SUMMARY"
