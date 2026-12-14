@@ -29,6 +29,17 @@
 
 V4の[固定ZIP](https://github.com/RyoNakajima421/RyoNakajima421.github.io/blob/3a41e2bc8dd449ab654f3178139c9f16178b36e7/lawlod/LawLOD_PUBLIC.zip)（SHA-256: `a869595ee1fda41273ee3140ff03df317a9cc195e1a9e81e828189826a261d1d`）。[V3固定ZIP](https://github.com/RyoNakajima421/RyoNakajima421.github.io/blob/4a2445408b6015f7ff183d262f0784922c7520ae/lawlod/LawLOD_PUBLIC.zip)も引き続き利用できます。
 
+## 2026年12月14日：追加検証と応募準備
+
+固定V4（manifest SHA-256 `169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c`）に結び付けた、配布ZIP外の追加検証資料です。固定V4自体を差し替えたり、意味査読・因果確定を一律に主張したりしません。
+
+- [全213理由リンクの一次資料新規取得・照合CSV](lawlod-review/fresh-reason-links-2026-12-14.csv)・[182固有出典の集計](lawlod-review/fresh-source-observation-2026-12-14.json)：206行は新規本文取得、7行は自動取得不能。176行は発言全文同定・保存引用全件一致。資料単位の新規全文意味判定とは別。
+- [自動取得不能7リンクの公式表示・PDF紙面による追加確認](lawlod-review/source-display-followup-2026-12-14.json)：関係する説明範囲を記録。生応答や全文意味査読の完了とは区別。
+- [未一致2法案の再構成診断](lawlod-review/replay-observation-2026-12-14.json)：公式資料のハッシュ・差異位置を特定。完全一致は9/11のまま。
+- [独立再利用・授業評価手順](lawlod-review/2026-evaluation-protocol.md)・[記録用テンプレート](lawlod-review/evaluation-record-template.csv)・[集計コード](lawlod-review/score_evaluation.py)：独立利用・教育効果は実際の観測が必要。未測定。
+- [応募準備・固定候補](lawlod-review/entry-preparation.md)：応募候補と紹介文を整備。応募送信と締切時点固定は未確認。
+- [整合性・集計コード検証](https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49284607771)：V4のZIP・manifest、213行、182出典、例外2件、空の評価データを検証。合成テストは授業実績ではない。
+
 ## V3：新しい研究成果と外部データとの接続
 
 - [研究成果と再利用手順](https://ryonakajima421.github.io/lawlod/research-v3/index.html)
