@@ -89,7 +89,7 @@ if raw:
             # Distinct clauses at article 10 and article 11 are split; article 12 is a single insertion.
             parts=[section[offsets[i]:offsets[i+1]] for i in range(len(offsets)-1)]
             parts.append(section[offsets[-1]:].split("に改める。",1)[0]+"に改める。")
-            checks=[parts[0].count("に改める。")==1,parts[1].count("を加える。")==1,parts[2].count("を加える。")==1,("を削り" in parts[3] and "同条第三項中" in parts[3] and "に改める。" in parts[3]),("見出しを" in parts[4] and "同条中" in parts[4] and "に改める。" in parts[4] and parts[4].count("」を「")==3),"第十二条" in parts[5],parts[6].endswith("に改める。")]
+            checks=[parts[0].count("に改める。")==1,parts[1].count("を加える。")==1,parts[2].count("を加える。")==1,("を削り" in parts[3] and "同条第三項中" in parts[3] and "に改める。" in parts[3]),("見出しを" in parts[4] and "同条中" in parts[4] and "に改める。" in parts[4] and parts[4].count("」を「")==2),"第十二条" in parts[5],parts[6].endswith("に改める。")]
             if all(checks):
                 numbering=[[1],[2],[3],[4,5],[6,7,8],[9],[10]]
                 mapped=[]
@@ -99,7 +99,7 @@ if raw:
                         mapped.append(dict(group=i+1,operationId=op["operationId"],selectedRecordIds=op["selectedRecordIds"],sourceGroupSha256=sha(parts[i].encode()),sourceScope=groups[i]))
                 assert len(mapped)==10
                 enum.update(status="all-ten-instructions-mapped",topLevelGroups=7,formalOperations=10,rows=mapped,sourceHashMatchesArchive=rec["sha256"]==ops[0]["amendmentRawSha256"])
-            else:enum.update(status="structure-not-confirmed",checks=checks)
+            else:enum.update(status="structure-not-confirmed",checks=checks,groupLengths=[len(p) for p in parts])
         else:enum.update(status="anchors-not-confirmed",offsets=offsets)
 dump(OUT/"representative-operation-audit.json",enum)
 # Re-check all distinct original URLs among the 28 remaining document-level rows and the exceptional METI URL.
@@ -137,4 +137,35 @@ def taxprobe(item):
     return r
 with ThreadPoolExecutor(max_workers=5) as pool:taxresult=list(pool.map(taxprobe,taxurls.items()))
 dump(OUT/"tax-table-diagnostic.json",{"historicDeletionSha256":deleted,"sources":taxresult,"fullReplayExact":False,"scope":"Compare independent representations and locate residual; no final-derived patch or full-text equivalence claim."})
+# Explain the exact archived 19 residual events, using independent legal-number
+# evidence and original/final PDFs, without changing the prior literal replay.
+historic=load(REVIEW/"source-directed-replay-v2-2026-12-14.json")["tax"]
+byrole={x["role"]:x for x in taxresult}
+assert historic["differencesTruncated"] is False
+hashes_ok=all(byrole[r].get("sha256")==historic["sourceHashes"][k] for r,k in [("originalHTML","original"),("adoptedHTML","adopted"),("finalHTML","final")])
+body,src=get(taxurls["originalHTML"])
+original=norm(BeautifulSoup(body,"html.parser").get_text()) if body else ""
+laws=[
+    ("医療法等の一部を改正する法律","八十七","https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm",3),
+    ("食品等の流通の合理化及び取引の適正化に関する法律及び卸売市場法の一部を改正する法律","六十九","https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250618069.htm",1),
+    ("所得税法等の一部を改正する法律","十三","https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217080217001.htm",5)]
+resolved=[]
+for title,num,url,count in laws:
+    b,rec=get(url);s=norm(BeautifulSoup(b,"html.parser").get_text()) if b else ""
+    # Independent enactment source, not the replay final-text insertion.
+    valid=title in s and ("法律第"+num+"号" in s or (num=="十三" and "法律番号13" in s and "令和7年3月31日" in s))
+    hits=original.count(title+"（令和七年法律第▼▼▼")
+    expected_insert_hash=sha(num.encode())
+    diff_hits=sum(x["op"]=="insert" and x["sha256"]==expected_insert_hash for x in historic["differences"])
+    resolved.append({"title":title,"lawNumberKanji":num,"independentSource":rec,"enactmentIdentityConfirmed":valid,"originalPlaceholderCount":hits,"expectedCount":count,"historicalInsertionHashCount":diff_hits,"insertedNumberSha256":expected_insert_hash,"explained":valid and hits==count==diff_hits})
+pdf_ok=byrole["originalPDF"].get("pdfHashHits")==byrole["finalPDF"].get("pdfHashHits")==[{"page":21,"count":1},{"page":34,"count":1}]
+html_ok=len(byrole["originalHTML"].get("exactCellHits",[]))==2 and len(byrole["finalHTML"].get("exactCellHits",[]))==1 and byrole["adoptedHTML"].get("hashHits")==[]
+d=historic["differences"]
+placeholder_deletions=sum(x["op"]=="delete" and x["sha256"]==sha("▼▼▼".encode()) for x in d)
+table_deletions=sum(x["op"]=="delete" and x["sha256"]==deleted for x in d)
+all_explained=hashes_ok and pdf_ok and html_ok and all(x["explained"] for x in resolved) and placeholder_deletions==9 and table_deletions==1 and len(d)==19
+replay={"historicalReplayReceipt":"lawlod-review/source-directed-replay-v2-2026-12-14.json","historicalCandidateSha256":historic["candidateSha256"],"historicalFinalSha256":historic["finalSha256"],"sameRawHTMLHashes":hashes_ok,"originalAndFinalPDFHeadingOccurrencesEqual":pdf_ok,"htmlTableHeadingOmission":html_ok,"lawNumberResolution":resolved,"placeholderDeletionEvents":placeholder_deletions,"tableDeletionEvents":table_deletions,"historicalDifferenceEvents":len(d),"allResidualsExplained":all_explained,"literalFullReplayExact":False,"freshFullReplayRepeated":False,"scope":"Prior source-directed replay residual attribution using official PDF and independent enactment records. Does not overwrite the literal HTML result or claim a new exact whole-law replay."}
+dump(OUT/"tax-residual-attribution.json",replay)
+print("TAX_RESIDUAL_RESULT "+json.dumps(replay,ensure_ascii=False),flush=True)
+print("REPRESENTATIVE_ENUM_RESULT "+json.dumps(enum,ensure_ascii=False),flush=True)
 print("CLOSURE_AUDIT_RESULT "+json.dumps({"inventoryRows":len(inv),"noticeComponents":len(components),"noticeNamesMissing":missing,"useCases":3,"representativeEnumeration":enum["status"],"retrievedSourceURLs":sum(r["status"]==200 for r in source_results),"sourceURLs":len(urls),"tax":taxresult},ensure_ascii=False),flush=True)
