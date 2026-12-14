@@ -1,0 +1,25 @@
+name: Verify session 222 original and promulgated text cohort
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lawlod-review/compare_session222.py'
+      - '.github/workflows/lawlod-session-222.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install beautifulsoup4==4.14.3
+      - run: python3 lawlod-review/compare_session222.py "$RUNNER_TEMP/session-222-comparison.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: session-222-comparison
+          path: ${{ runner.temp }}/session-222-comparison.json
+          retention-days: 14
