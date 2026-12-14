@@ -56,6 +56,15 @@ def strip_final(t,title):
     return v
 def doclinks(b,u):
     return [urllib.parse.urljoin(u,a["href"]) for a in soup(b).select("a[href]") if re.search(r"/houan/[^/]+\.htm$",a["href"],re.I)]
+def try_house(url):
+    errors=[]
+    for u in dict.fromkeys([url,url.replace("/Internet/","/internet/"),url.replace("/internet/","/Internet/")]):
+        try:
+            b,r=get(u);return b,r,errors
+        except Exception as e:
+            errors.append({"url":u,"errorType":type(e).__name__,"httpStatus":getattr(e,"code",None),"error":str(e)[:120]})
+            if getattr(e,"code",None)!=404:break
+    return None,None,errors
 def one(r,final_rows):
     out={"billId":r["billId"],"title":r["title"],"priorPublished":r["published"],"priorLawNumber":r["lawNumber"],"comparisonStatus":"not-attempted"}
     try:
@@ -65,39 +74,51 @@ def one(r,final_rows):
         out["houseResult"]=d["衆議院審議終了年月日／衆議院審議結果"].split("／")[-1].strip()
         out["senateResult"]=d["参議院審議終了年月日／参議院審議結果"].split("／")[-1].strip()
         out["promulgationField"]=d.get("公布年月日／法律番号","")
-        # Find exact title in the promulgation index; law number if available.
-        # The official promulgation index is an anchor list, not necessarily a table.
-        # Cross-check exact date/number from progress when recorded; title alone
-        # can be ambiguous or be formatted as part of an index row.
         pm=re.search(r"令和\s*8年\s*(\d+)月\s*(\d+)日\s*／\s*(\d+)",out["promulgationField"])
         expected=None
         if pm:
             month,day,num=map(int,pm.groups())
             expected=f"2222026{month:02d}{day:02d}{num:03d}.htm"
+            out["observedLawNumber"]=num;out["observedPromulgationDate"]=f"2026-{month:02d}-{day:02d}"
         candidates=[(title,u) for title,u in final_rows if (expected and u.lower().endswith("/"+expected)) or key(r["title"].removesuffix("案"))==key(title)]
         finals=sorted({u for title,u in candidates})
         out["finalIndexMatches"]=len(finals)
-        out["finalIndexLawLinks"]=len(finals)
         if not finals and expected:
-            finals=[urllib.parse.urljoin(FINAL,expected)]
-            out["finalLocatorMethod"]="official progress date/law number; candidate direct URL, verify body title and law number"
+            finals=[urllib.parse.urljoin(FINAL,expected)];out["finalLocatorMethod"]="official progress date/law number; candidate direct URL, verify body title"
         elif len(finals)==1:out["finalLocatorMethod"]="official promulgation index anchor"
-        if len(finals)!=1:out["comparisonStatus"]="no-unique-promulgated-text-locator";return out
-        out["finalIndexMatchTitle"]=[title for title,u in candidates if u==finals[0]]
-        if expected:assert finals[0].lower().endswith("/"+expected),"law number/date conflict"
-        ob,rr=get(r["textIndexUrl"]);out["textIndex"]=rr
-        orig=sorted(set(doclinks(ob,r["textIndexUrl"])))
+        if expected and finals:assert finals[0].lower().endswith("/"+expected),"law number/date conflict"
+        # Always inspect original text, even when final is not yet available.
+        ob,rr,err=try_house(r["textIndexUrl"]);out["textIndexErrors"]=err
+        orig=[]
+        if ob:
+            out["textIndex"]=rr
+            orig=sorted(set(doclinks(ob,r["textIndexUrl"])))
+            out["originalIndexMatches"]=len(orig)
         if not orig:
             if "/houan/" in r["textIndexUrl"]:orig=[r["textIndexUrl"]]
             elif re.search(r"/honbun/g222(?:05|06|09)\d{3}\.htm$",r["textIndexUrl"],re.I):
-                orig=[r["textIndexUrl"].replace("/honbun/","/honbun/houan/")]
+                orig=[r["textIndexUrl"].replace("/honbun/","/honbun/houan/").replace("/Internet/","/internet/")]
                 out["originalLocatorMethod"]="official text-index bill ID; candidate direct original URL, verify body title"
-        if len(orig)!=1:out["comparisonStatus"]="no-unique-original-link";return out
-        a,ap=get(orig[0]);f,fp=get(finals[0]);out.update(original=ap,final=fp)
-        actual_title=soup(f).title
-        assert actual_title and key(r["title"].removesuffix("案")) in key(actual_title.get_text()),"final title mismatch"
-        at=soup(a).title
-        assert at and key(r["title"]) in key(at.get_text()),"original title mismatch"
+        a=None;f=None
+        if len(orig)==1:
+            a,ap,ae=try_house(orig[0]);out["originalErrors"]=ae
+            if a:
+                at=soup(a).title
+                if not at or key(r["title"]) not in key(at.get_text()):out["originalStatus"]="title-mismatch";a=None
+                else:out["original"]=ap;out["originalStatus"]="retrieved-title-confirmed"
+            else:out["originalStatus"]="not-retrieved"
+        else:out["originalStatus"]="no-unique-original-locator"
+        if len(finals)==1:
+            f,fp,fe=try_house(finals[0]);out["finalErrors"]=fe
+            if f:
+                actual_title=soup(f).title
+                if not actual_title or key(r["title"].removesuffix("案")) not in key(actual_title.get_text()):out["finalStatus"]="title-mismatch";f=None
+                else:out["final"]=fp;out["finalStatus"]="retrieved-title-confirmed"
+            else:out["finalStatus"]="not-retrieved"
+        else:out["finalStatus"]="no-unique-promulgated-text-locator"
+        if not a or not f:
+            out["comparisonStatus"]="both-texts-unavailable" if not a and not f else "original-only" if a else "final-only"
+            return out
         x=strip_original(text(a),r["title"]);y=strip_final(text(f),r["title"])
         out.update(originalNormalizedLength=len(x),finalNormalizedLength=len(y),originalNormalizedSha256=sha(x.encode()),finalNormalizedSha256=sha(y.encode()))
         if not x or not y:out["comparisonStatus"]="empty-boundary-extraction";return out
@@ -108,7 +129,6 @@ def one(r,final_rows):
         out["sharedPrefixLength"]=n
         if x!=y:
             print("BOUNDARY_DIAGNOSTIC "+json.dumps({"billId":r["billId"],"originalStart":x[:50],"finalStart":y[:50],"originalEnd":x[-60:],"finalEnd":y[-60:],"firstDifferenceOriginal":x[max(0,n-15):n+50],"firstDifferenceFinal":y[max(0,n-15):n+50]},ensure_ascii=False),flush=True)
-        # No full raw legal body or personal data; no causal claims from strings.
         return out
     except Exception as e:
         out.update(comparisonStatus="retrieval-or-extraction-error",errorType=type(e).__name__,error=str(e)[:200]);return out
