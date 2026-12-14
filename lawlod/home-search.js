@@ -1,0 +1,1 @@
+'use strict';(()=>{const f=document.querySelector('#home-search'),q=document.querySelector('#home-q');f.addEventListener('submit',e=>{e.preventDefault();location.href='explorer.html#q='+encodeURIComponent(q.value)});})();

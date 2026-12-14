@@ -1,0 +1,101 @@
+{
+  "fullReplayExact": false,
+  "historicDeletionSha256": "8f33beac9557be0cda9c22b131061f60145e020fe878c249c61f6a00a083b3a5",
+  "scope": "Compare independent representations and locate residual; no final-derived patch or full-text equivalence claim.",
+  "sources": [
+    {
+      "bytes": 4695532,
+      "exactCellHits": [
+        {
+          "cell": 0,
+          "colspan": "1",
+          "row": 3,
+          "rowspan": "1",
+          "table": 15
+        },
+        {
+          "cell": 0,
+          "colspan": "1",
+          "row": 3,
+          "rowspan": "1",
+          "table": 30
+        }
+      ],
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm",
+      "hashHits": [
+        22644,
+        35002
+      ],
+      "role": "originalHTML",
+      "sha256": "6a6f8b8ecb0f0888819c3e823a8bd6094c4bec59db6e7e85bd59237981f6357c",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm"
+    },
+    {
+      "bytes": 11756,
+      "exactCellHits": [],
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+      "hashHits": [],
+      "role": "adoptedHTML",
+      "sha256": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm"
+    },
+    {
+      "bytes": 2853695,
+      "exactCellHits": [
+        {
+          "cell": 0,
+          "colspan": "1",
+          "row": 3,
+          "rowspan": "1",
+          "table": 15
+        }
+      ],
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331013.htm",
+      "hashHits": [
+        22641
+      ],
+      "role": "finalHTML",
+      "sha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    {
+      "bytes": 1061056,
+      "finalURL": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/pdf/t0802170012170.pdf",
+      "pdfHashHits": [
+        {
+          "count": 1,
+          "page": 21
+        },
+        {
+          "count": 1,
+          "page": 34
+        }
+      ],
+      "role": "originalPDF",
+      "sha256": "2fc03912a1873d442195333be02b2687181af88d8f5e5be4556229d248d964f1",
+      "status": 200,
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/pdf/t0802170012170.pdf"
+    },
+    {
+      "bytes": 1055158,
+      "finalURL": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/pdf/s0802170012170.pdf",
+      "pdfHashHits": [
+        {
+          "count": 1,
+          "page": 21
+        },
+        {
+          "count": 1,
+          "page": 34
+        }
+      ],
+      "role": "finalPDF",
+      "sha256": "b7ece515b26e3b6b54c3bef536c0be8ede3a936fdaea288819a221a9bfd46b97",
+      "status": 200,
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/pdf/s0802170012170.pdf"
+    }
+  ]
+}

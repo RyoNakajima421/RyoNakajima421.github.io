@@ -1,0 +1,68 @@
+{
+  "allResidualsExplained": true,
+  "freshFullReplayRepeated": false,
+  "historicalCandidateSha256": "578b17ad763b9b02eea6bf2e5c01a3c9fdc7a307e7cebbaa08272fbef056e787",
+  "historicalDifferenceEvents": 19,
+  "historicalFinalSha256": "c23fc9eb778ec048506f94321ab29854e462946bfadc061f005742a4e70feeab",
+  "historicalReplayReceipt": "lawlod-review/source-directed-replay-v2-2026-12-14.json",
+  "htmlTableHeadingOmission": true,
+  "lawNumberResolution": [
+    {
+      "enactmentIdentityConfirmed": true,
+      "expectedCount": 3,
+      "explained": true,
+      "historicalInsertionHashCount": 3,
+      "independentSource": {
+        "bytes": 432054,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm",
+        "sha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+      },
+      "insertedNumberSha256": "b5e449c83529c5a300539e6d899c5968f25028b29a94f5c796128f7a541d5100",
+      "lawNumberKanji": "八十七",
+      "originalPlaceholderCount": 3,
+      "title": "医療法等の一部を改正する法律"
+    },
+    {
+      "enactmentIdentityConfirmed": true,
+      "expectedCount": 1,
+      "explained": true,
+      "historicalInsertionHashCount": 1,
+      "independentSource": {
+        "bytes": 130442,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250618069.htm",
+        "sha256": "8d9b493dae9fde4e3cddab645c78d31e0555d20f316fc84774bf34cd49b77fc8",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250618069.htm"
+      },
+      "insertedNumberSha256": "9d944a73c9cec48d82772c5a616cbb05a003e4799a1807c125c15a4962c9a5b2",
+      "lawNumberKanji": "六十九",
+      "originalPlaceholderCount": 1,
+      "title": "食品等の流通の合理化及び取引の適正化に関する法律及び卸売市場法の一部を改正する法律"
+    },
+    {
+      "enactmentIdentityConfirmed": true,
+      "expectedCount": 5,
+      "explained": true,
+      "historicalInsertionHashCount": 5,
+      "independentSource": {
+        "bytes": 17413,
+        "finalURL": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217080217001.htm",
+        "sha256": "710016d0b1b58b8d899f5194d78523eb06277b906475f20c0ea4ed8535ef53fe",
+        "status": 200,
+        "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217080217001.htm"
+      },
+      "insertedNumberSha256": "a91b9ac3ed0dfdc450f45fb2b83046ce5a9a8ec70b9cdde20825a99c1b41fb9c",
+      "lawNumberKanji": "十三",
+      "originalPlaceholderCount": 5,
+      "title": "所得税法等の一部を改正する法律"
+    }
+  ],
+  "literalFullReplayExact": false,
+  "originalAndFinalPDFHeadingOccurrencesEqual": true,
+  "placeholderDeletionEvents": 9,
+  "sameRawHTMLHashes": true,
+  "scope": "Prior source-directed replay residual attribution using official PDF and independent enactment records. Does not overwrite the literal HTML result or claim a new exact whole-law replay.",
+  "tableDeletionEvents": 1
+}

@@ -10186,6 +10186,42 @@
     ]
   },
   {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill/222-%E8%A1%86%E6%B3%95-2",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "222-衆法-2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/egov_audit_source": [
+      {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_data/402AC1000000049_20261118_508AC1000000081"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/508AC1000000081"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/official_listing": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/kaiji222.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/progress_document": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE374A.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgation_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE374A.htm"
+      }
+    ]
+  },
+  {
     "@id": "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-328d06b3ef7d61862195",
     "@type": [
       "https://ryonakajima421.github.io/lawlod/id/_change"

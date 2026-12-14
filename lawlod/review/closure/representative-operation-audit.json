@@ -1,0 +1,86 @@
+{
+  "formalOperations": 10,
+  "rows": [
+    {
+      "group": 1,
+      "operationId": "211-衆法-13-H-OP01",
+      "selectedRecordIds": "211-衆法-13-H6-3592726d655164fd7a57",
+      "sourceGroupSha256": "73196aca3c54ff3430564d79a4c95c9c6dac77fc32afc26c93dc88b40126dc39",
+      "sourceScope": "題名及び本則（第十一条を除く。）中"
+    },
+    {
+      "group": 2,
+      "operationId": "211-衆法-13-H-OP02",
+      "selectedRecordIds": "211-衆法-13-H6-59ef1991788524bb18db",
+      "sourceGroupSha256": "329f505faef8f5d20e29c97965164ab51446349b0c10c6d0ec88d5d66ac8c8da",
+      "sourceScope": "第一条中"
+    },
+    {
+      "group": 3,
+      "operationId": "211-衆法-13-H-OP03",
+      "selectedRecordIds": "211-衆法-13-H6-7973d374b553c0efc5e5",
+      "sourceGroupSha256": "380f9d6288df2eda9744839b19bdacb5d5330ecbf1f40436f1909f17defe3763",
+      "sourceScope": "第六条第二項中"
+    },
+    {
+      "group": 4,
+      "operationId": "211-衆法-13-H-OP04",
+      "selectedRecordIds": "211-衆法-13-H6-9b104d2e428968bc5e31",
+      "sourceGroupSha256": "743ac73f8dbc247b94b35054d6f81b2f0d5b4067c4a70a891071f17704b01cde",
+      "sourceScope": "第十条第一項中"
+    },
+    {
+      "group": 4,
+      "operationId": "211-衆法-13-H-OP05",
+      "selectedRecordIds": "211-衆法-13-H6-7973d374b553c0efc5e5",
+      "sourceGroupSha256": "743ac73f8dbc247b94b35054d6f81b2f0d5b4067c4a70a891071f17704b01cde",
+      "sourceScope": "第十条第一項中"
+    },
+    {
+      "group": 5,
+      "operationId": "211-衆法-13-H-OP06",
+      "selectedRecordIds": "211-衆法-13-H6-3592726d655164fd7a57",
+      "sourceGroupSha256": "df488a8a7dd504aca1e52d4bd583b72b303bc745f779dafd91f6345f7aaae1a2",
+      "sourceScope": "第十一条の見出しを"
+    },
+    {
+      "group": 5,
+      "operationId": "211-衆法-13-H-OP07",
+      "selectedRecordIds": "211-衆法-13-H6-3592726d655164fd7a57",
+      "sourceGroupSha256": "df488a8a7dd504aca1e52d4bd583b72b303bc745f779dafd91f6345f7aaae1a2",
+      "sourceScope": "第十一条の見出しを"
+    },
+    {
+      "group": 5,
+      "operationId": "211-衆法-13-H-OP08",
+      "selectedRecordIds": "211-衆法-13-H6-3592726d655164fd7a57",
+      "sourceGroupSha256": "df488a8a7dd504aca1e52d4bd583b72b303bc745f779dafd91f6345f7aaae1a2",
+      "sourceScope": "第十一条の見出しを"
+    },
+    {
+      "group": 6,
+      "operationId": "211-衆法-13-H-OP09",
+      "selectedRecordIds": "211-衆法-13-H6-328d06b3ef7d61862195|211-衆法-13-H6-860b0fb2093a1ff358b8",
+      "sourceGroupSha256": "246760eb67d184ea5fc7a9a1a304254b81e24e82ab548cff205d8442f282db9a",
+      "sourceScope": "本則に次の一条を加える。"
+    },
+    {
+      "group": 7,
+      "operationId": "211-衆法-13-H-OP10",
+      "selectedRecordIds": "211-衆法-13-H6-3592726d655164fd7a57",
+      "sourceGroupSha256": "29daf694ca39086c3176cd0f7c446ad3773d8d76c85642e8a6b6903b438de4e1",
+      "sourceScope": "附則第三条中"
+    }
+  ],
+  "source": {
+    "bytes": 6991,
+    "finalURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm",
+    "sha256": "f3968f082613dd92a8c834e91342aa9a0ede30f70733dddb6cc59618471ed5dc",
+    "status": 200,
+    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm"
+  },
+  "sourceHashMatchesArchive": true,
+  "status": "all-ten-instructions-mapped",
+  "topLevelGroups": 7,
+  "wholeLawReplayRepeated": false
+}

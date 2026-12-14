@@ -1,17 +1,27 @@
 {
   "baseUrl": "https://ryonakajima421.github.io/lawlod/",
+  "closureAudit": {
+    "baseManifestSha256": "1223f30127cd34191871df2052c9eccd9a6f82a2950b9e95da4ae8f7517bb156",
+    "documentURLsAttempted": 21,
+    "documentURLsRetrieved": 18,
+    "fixedBaseInventoryRows": 24790,
+    "humanTesting": "not-measured",
+    "literalTaxReplayExact": false,
+    "operationAuditStatus": "all-ten-instructions-mapped",
+    "taxResidualsExplained": true
+  },
   "counts": {
-    "bills": 256,
+    "bills": 257,
     "changes": 95,
     "components": 137,
-    "coreTriples": 3315,
-    "identifierPages": 8212,
-    "mainTriples": 4645,
+    "coreTriples": 3321,
+    "identifierPages": 8213,
+    "mainTriples": 4652,
     "reasonLinks": 213,
     "referenceTriples": 49002,
     "sources": 401
   },
-  "edition": "R6.11-public-projection-4-research-ui-1",
+  "edition": "R6.11-public-projection-4-research-ui-2",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -37,32 +47,32 @@
       "sha256": "48a6819fb4463483db8c6098334fedb031420d81c6df4b13fd9f0353a7f4fc78"
     },
     "LICENSE-DATA.md": {
-      "bytes": 1780,
-      "sha256": "2f83f8e11ea9106f053ee88085b927bac345b83d776152c4101e927604ea4ff2"
+      "bytes": 2148,
+      "sha256": "c56aac01b77016f927fb899bef3216b31548bd338e49012401bad448b1657e91"
     },
     "README.md": {
-      "bytes": 1493,
-      "sha256": "f662e90447c4f88768ce03cb8dfd83187439079279113b7fb1354522c9aaafdb"
+      "bytes": 2147,
+      "sha256": "2fe92d19eda3d9d354ed56e5a6c3f4bd3cf6d0951a7cb58607c898a04c7dabc1"
     },
     "UPDATE_GUIDE.md": {
-      "bytes": 4556,
-      "sha256": "f23052320216486ea6ca0a7209f64241bd0101cccb135a31d223b3e52be2ff55"
+      "bytes": 4842,
+      "sha256": "263d61a2d2233d03c0bc7bde3df7184022d25a8163f3b5c900ba1952807d4006"
     },
     "about-ui.html": {
       "bytes": 3901,
       "sha256": "274be29beacb4994420c814d983642c25337b2c9cd247be911b6cca32e247602"
     },
     "api/v1/catalog.json": {
-      "bytes": 2435,
-      "sha256": "ad2926f166268b75ce96419f0fd0aae1c5ad8f94c91b0821d14b324e97cdac4f"
+      "bytes": 3029,
+      "sha256": "a93b38613d9be2e06da741458fff2a4f922a00c4f205ef396a355ed9f022fc74"
     },
     "bill_links.csv": {
-      "bytes": 258400,
-      "sha256": "6918d8b443b655c40eebbf4003db8e67b43c1a85b078322e5bd569f1f8f1b3d0"
+      "bytes": 259248,
+      "sha256": "f777b0a522faf81635d13e4d6a8f95af16b6173d6bb8931955972543c5ed35bd"
     },
     "bills.csv": {
-      "bytes": 47912,
-      "sha256": "144f513f864306850c753c6f36edbe1c95ebef1e9d6f9390f0ce2136c9b2521f"
+      "bytes": 48098,
+      "sha256": "642e1c12c33c64703bd362bc0f5d6ff8c64ee97ea9307c24432b821cccc93bc8"
     },
     "cases.html": {
       "bytes": 5250,
@@ -77,12 +87,12 @@
       "sha256": "a05d2ab487ccdb6a4d68adf379f8d635e1847d1f2093a429a0c77b82c67f3338"
     },
     "core.nt": {
-      "bytes": 692079,
-      "sha256": "cee7095cba9727fa9ef5243064941ab168ed5426b4157778abfe41b296528fad"
+      "bytes": 693334,
+      "sha256": "36d6fbb598f2a8ecf345ba61d470d2a058b0804f9395cb5a49e6364848143b45"
     },
     "data.html": {
-      "bytes": 5029,
-      "sha256": "538a04addd41d8792574eb91e610b5eb009eb66a0c62f23c4a5498f76be142e2"
+      "bytes": 5665,
+      "sha256": "178a513b34c1aee2cabf4acbe082a57425692d396b6a6594044c55ca4d055228"
     },
     "exam-links.csv": {
       "bytes": 459,
@@ -97,8 +107,12 @@
       "sha256": "feb45e8fc0b8c8d0c0baf364fd537e8bc9892818c417128f6affe437805c1305"
     },
     "explorer.js": {
-      "bytes": 2608,
-      "sha256": "f0302937291b91741ac6be9c079b828585c8b924399680b550abde7834e2f08b"
+      "bytes": 2768,
+      "sha256": "69d1310513b3a7dc1f4bba46db2aedd9f445f705c934c8ab37f9241106592d70"
+    },
+    "home-search.js": {
+      "bytes": 222,
+      "sha256": "e1c52a51057159c8b74ab14b5eef3f4d230c8b1c12c564c3618eac2fd56e200c"
     },
     "id/_base_law/data.jsonld": {
       "bytes": 151,
@@ -3771,6 +3785,18 @@
     "id/bill/221-閣法-9/index.html": {
       "bytes": 6006,
       "sha256": "1a95d088084ddeaa2400e0595e43f6c7cce3a27098b53b0628bd664a32f503cb"
+    },
+    "id/bill/222-衆法-2/data.jsonld": {
+      "bytes": 1194,
+      "sha256": "2dcc9ebcfb26e25f4f810df151b6fdb0b5a377acd2dad17e9f346cf90872e1ff"
+    },
+    "id/bill/222-衆法-2/data.ttl": {
+      "bytes": 1385,
+      "sha256": "5a442b2b3df01fb585fe5b4ee95fdaf2fef84ccafce3a5b596b979c2d5a2af5f"
+    },
+    "id/bill/222-衆法-2/index.html": {
+      "bytes": 1529,
+      "sha256": "2d18af73945e743f536f7bed2a13f42873f3136c7fe4251d76be58d0d9ab9d37"
     },
     "id/bill/data.jsonld": {
       "bytes": 440,
@@ -98645,16 +98671,16 @@
       "sha256": "308c9d07c630478a2381945eef5fb7c08b46e608787756d98dcb23ae6608fb5c"
     },
     "index.html": {
-      "bytes": 4056,
-      "sha256": "7efcfda25f4c7a59e2d3a5045739d6c9cd59c807a40288509c527e18877dc503"
+      "bytes": 4740,
+      "sha256": "a46c9e16660b9e1b4a4c29aafaaa5f24fa6e03549377ecb905f477114c69f1a2"
     },
     "law-amendment-linked.jsonld": {
-      "bytes": 824056,
-      "sha256": "50f247625b6d3579488a61fb6e9547e0f7f3bf86cab3f975e5e92faf6dc5e006"
+      "bytes": 825248,
+      "sha256": "06409a1c1f3ec3f43143fc3bb2e143c711fc4b2f234289abb7fee784d1c05727"
     },
     "law-amendment-linked.ttl": {
-      "bytes": 956244,
-      "sha256": "4348c65e2195acc5b62175159147c2e07c9b04ca1de259f171f6f748032cf801"
+      "bytes": 957629,
+      "sha256": "0be12e1a35518616cee8c5187ab860588ef8763a00f559c62f86a2a0d43f4612"
     },
     "links.csv": {
       "bytes": 145905,
@@ -98665,8 +98691,8 @@
       "sha256": "20955e048cf16721d8fd24dd5771c187e3843980a1e76c2378f7c5bf1d45169d"
     },
     "quality.html": {
-      "bytes": 5610,
-      "sha256": "abb1cf42ddc68f643e734172ea65a2ad238e86a6950597042c5033f65582c0a8"
+      "bytes": 6277,
+      "sha256": "5b36c4a48a1cc77c3990b1793f3d1ed2c64ba679be4f62f32d844e59ec97cba6"
     },
     "readable-changes.csv": {
       "bytes": 82956,
@@ -98964,6 +98990,10 @@
       "bytes": 6582,
       "sha256": "bb32b58c74a0a86afd5defef389cd78e8ac6e49100bac2aed231513490e9c29b"
     },
+    "review/APPEND-CITATION.md": {
+      "bytes": 325,
+      "sha256": "7dd4a071ca77fbd94b11d91058b977e44c07dd04bbbcb53415f12d5b8fe501c6"
+    },
     "review/CLASSIFICATION.md": {
       "bytes": 2413,
       "sha256": "a8b1bcd6fa8fec80998c7773f0bc6db55c887255c2c9138f338de0a9d5d061ca"
@@ -98971,6 +99001,50 @@
     "review/RELATED_WORK.md": {
       "bytes": 3238,
       "sha256": "a49dfb6358a776f28da030769f6db9f6252cad9482eddf5a19b3e9f5d6c90f72"
+    },
+    "review/append-222-receipt.json": {
+      "bytes": 1824,
+      "sha256": "2948eef4252341f4beea40094897db882415b00a645bed94dc8795c854728863"
+    },
+    "review/closure/distribution-license-inventory.csv": {
+      "bytes": 6741672,
+      "sha256": "56880569006048af0cc7e49d4bd9413ea3f8cac2907f2450f0797fb1e0f465a1"
+    },
+    "review/closure/document-followup-2026-12-14.json": {
+      "bytes": 25794,
+      "sha256": "e605048bf2ac9ba6330f21ecb1e3f04083e058d96771a1a792766d5c5c58cc15"
+    },
+    "review/closure/index.html": {
+      "bytes": 3972,
+      "sha256": "22715577b22a2f083e8cdcae734c0bab07252ae02fdd5716b672964618397244"
+    },
+    "review/closure/license-audit.json": {
+      "bytes": 3479,
+      "sha256": "8a6b4bac6ce618d351c7c6c897331e91f0b273ab484a758a21f9c743e9815edf"
+    },
+    "review/closure/representative-operation-audit.json": {
+      "bytes": 3456,
+      "sha256": "463b3bb54b0d3fe5d78cf43b759e67319b5c25a8592d1764a5654e05b935d11f"
+    },
+    "review/closure/residual-url-audit.json": {
+      "bytes": 8146,
+      "sha256": "dcb2762e6c05080b8b06c28bb8146729e2af553eee22d8fe5cd6b9e7ec2a6974"
+    },
+    "review/closure/role-use-examples.json": {
+      "bytes": 8211,
+      "sha256": "0b2c19faf42945099599200c14f0141991791fa9f7313315ca71c6cedb04d9f5"
+    },
+    "review/closure/submission-draft.md": {
+      "bytes": 5217,
+      "sha256": "e649a7e9b239925b82b2bbbb7b511fc7f672e7c43344023b08a33a4684a498db"
+    },
+    "review/closure/tax-residual-attribution.json": {
+      "bytes": 3182,
+      "sha256": "7bbb28a0dad1934b3ac78348596be97fb511135bea63d1c315bb9f87ac1eedc2"
+    },
+    "review/closure/tax-table-diagnostic.json": {
+      "bytes": 3073,
+      "sha256": "f42fbdafca2fbee8b3be65b341ee26570d330dada7bc6abc1ddd52fc889667a0"
     },
     "review/evaluation-record-template.csv": {
       "bytes": 186,
@@ -99005,8 +99079,8 @@
       "sha256": "f1d54fe1b88151edb16316047e6dce6478c9c5b98d5e77cee6814fa9215d23fb"
     },
     "review/index.html": {
-      "bytes": 3928,
-      "sha256": "958ba14cdeeb9e237ee7375144bb8643d0d660647132e1d5dadc1dc82a026c35"
+      "bytes": 4112,
+      "sha256": "980b192396bea999a52f581bfdb676a93aa6cde24f58a8b12212d0dfff3a0f59"
     },
     "review/research.py": {
       "bytes": 7850,
@@ -99185,11 +99259,11 @@
       "sha256": "c20cdaed7a07123a16f5b3828dc07315d3aed4fcf6b3cd356391d43176bfdc21"
     },
     "verify_release.py": {
-      "bytes": 1417,
-      "sha256": "9cd94e0a49514fb574583db657327256e4f9549971e81faaa3b9f2cdba834a0e"
+      "bytes": 1434,
+      "sha256": "4dbe0e94c759feff494c1f47d7aea5a4c85ac596c046e2c72ecae4e60c1e7ded"
     }
   },
-  "previousManifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "previousManifestSha256": "1223f30127cd34191871df2052c9eccd9a6f82a2950b9e95da4ae8f7517bb156",
   "researchSupplement": {
     "additionalSourceAwareReplayExact": 1,
     "changeSpeechPairs": 167,
@@ -99220,6 +99294,13 @@
     "storedExcerptAvailableLinks": 178,
     "v3FullSourceReviewOutstanding": 204,
     "v3FullSourceReviewedLinks": 9
+  },
+  "reviewedAppend": {
+    "billId": "222-衆法-2",
+    "publicationAuthorized": true,
+    "scope": "partial-session-ledger-only; no amendment-reason claim",
+    "sourceReceipt": "review/append-222-receipt.json",
+    "status": "public-projection"
   },
   "uiCandidate": {
     "changedHtmlOrJsFiles": 100,

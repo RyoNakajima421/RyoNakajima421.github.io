@@ -1,0 +1,44 @@
+{
+  "addedCoreTriples": 6,
+  "addedMainTriples": 7,
+  "affectedLawId": "402AC1000000049",
+  "amendingLawId": "508AC1000000081",
+  "appendAndBuildSeconds": 2.24,
+  "baseManifestSha256": "1223f30127cd34191871df2052c9eccd9a6f82a2950b9e95da4ae8f7517bb156",
+  "counts": {
+    "bills": 257,
+    "changes": 95,
+    "components": 137,
+    "coreTriples": 3321,
+    "identifierPages": 775,
+    "mainTriples": 4652,
+    "reasonLinks": 213,
+    "sources": 401
+  },
+  "directAmendingLawAPIStatus": "404 in preceding run",
+  "oldMainAndCoreTriplesPreserved": true,
+  "oldRowsPreserved": true,
+  "publicationAuthorized": false,
+  "releaseScopeGuard": {
+    "baseIdentifierPages": 8212,
+    "candidateIdentifierPages": 775,
+    "completeSiteEligible": false,
+    "missingIdentifierPages": 7438,
+    "missingIdentifierPathSha256": "2efb0b2934c2da86306169ee62705724eee188470d8a00f35033110aca2afef7",
+    "missingReleaseFeatures": [
+      "api/v1/catalog.json",
+      "data.html",
+      "explorer.html",
+      "quality.html",
+      "reference-graph.nt"
+    ],
+    "newIdentifierPages": 1,
+    "retainedIdentifierPages": 774
+  },
+  "scope": "One official partial-session bill ledger entry; no amended result observed, not a textual identity assertion. Direct amending-law API returned 404; affected-law revision ID confirms relationship, not direct amending-law text. No amendment-reason entry added. Source URLs and independently written metadata only. AI review, not independent human certification.",
+  "sourceApi": "https://laws.e-gov.go.jp/api/2/law_data/402AC1000000049_20261118_508AC1000000081",
+  "sourceCheckSeconds": 2.13,
+  "sourceProgressSha256": "2fc13486d198c7a27f7d80efce336f51b9b8b07e40a91a8233a115fa8da4e7d1",
+  "sourceResponseSha256": "795a80b430a8005890b58ead2a6c3dd4582935a803665cee66cb4c403a0dae5f",
+  "status": "passed"
+}

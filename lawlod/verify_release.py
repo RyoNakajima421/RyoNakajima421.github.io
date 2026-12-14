@@ -8,7 +8,7 @@ for n,v in m['files'].items():
 def rows(n):
  with (r/n).open(encoding='utf-8',newline='') as f:return list(csv.DictReader(f))
 b,c,s,l=map(rows,['bills.csv','changes.csv','sources.csv','links.csv'])
-assert list(map(len,(b,c,s,l)))==[256,95,401,498]
+assert list(map(len,(b,c,s,l)))==[m['counts']['bills'],95,401,498]
 B={x['billId'] for x in b};C={x['changeId'] for x in c};S={x['sourceId'] for x in s}
 assert all(x['billId'] in B for x in c) and all(x['changeId'] in C and x['sourceId'] in S for x in l)
 assert sum(x['role']=='reason' for x in l)==213

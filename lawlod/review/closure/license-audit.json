@@ -1,0 +1,122 @@
+{
+  "bundledEngine": {
+    "license": "MIT OR Apache-2.0",
+    "name": "oxigraph",
+    "version": "0.5.14"
+  },
+  "categories": {
+    "license-text": 2,
+    "project-code": 26,
+    "project-edited-data-documentation": 24755,
+    "third-party-bundled": 7
+  },
+  "conservativeSourceComponentCount": 213,
+  "inventoryRows": 24790,
+  "manifestSha256": "1223f30127cd34191871df2052c9eccd9a6f82a2950b9e95da4ae8f7517bb156",
+  "namesNotFoundInNotice": [],
+  "pythonEnvironment": [
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "licenseExpression": null,
+      "licenseMetadata": "BSD-3-Clause",
+      "name": "rdflib",
+      "noticeFiles": [
+        "rdflib-7.5.0.dist-info/LICENSE"
+      ],
+      "version": "7.5.0"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "licenseExpression": null,
+      "licenseMetadata": null,
+      "name": "pyparsing",
+      "noticeFiles": [],
+      "version": "3.1.1"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "licenseExpression": null,
+      "licenseMetadata": "MIT License",
+      "name": "beautifulsoup4",
+      "noticeFiles": [
+        "beautifulsoup4-4.14.3.dist-info/licenses/AUTHORS",
+        "beautifulsoup4-4.14.3.dist-info/licenses/LICENSE"
+      ],
+      "version": "4.14.3"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "licenseExpression": "MIT",
+      "licenseMetadata": null,
+      "name": "soupsieve",
+      "noticeFiles": [
+        "soupsieve-4.1.5.dist-info/licenses/LICENSE.md"
+      ],
+      "version": "4.1.5"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "licenseExpression": null,
+      "licenseMetadata": null,
+      "name": "typing-extensions",
+      "noticeFiles": [],
+      "version": "4.10.0"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [],
+      "licenseExpression": "Apache-2.0",
+      "licenseMetadata": null,
+      "name": "playwright",
+      "noticeFiles": [
+        "playwright-1.56.0.dist-info/licenses/LICENSE",
+        "playwright/driver/LICENSE",
+        "playwright/driver/package/LICENSE",
+        "playwright/driver/package/NOTICE",
+        "playwright/driver/package/ThirdPartyNotices.txt"
+      ],
+      "version": "1.56.0"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "licenseExpression": null,
+      "licenseMetadata": "MIT",
+      "name": "pyee",
+      "noticeFiles": [
+        "pyee-13.0.1.dist-info/licenses/LICENSE"
+      ],
+      "version": "13.0.1"
+    },
+    {
+      "distributedInLawLOD": false,
+      "licenseClassifiers": [],
+      "licenseExpression": "MIT AND PSF-2.0",
+      "licenseMetadata": null,
+      "name": "greenlet",
+      "noticeFiles": [
+        "greenlet-3.5.6.dist-info/licenses/LICENSE",
+        "greenlet-3.5.6.dist-info/licenses/LICENSE.PSF"
+      ],
+      "version": "3.5.6"
+    }
+  ],
+  "scope": "Automated inventory and actual package metadata; not a legal opinion or exact binary SBOM. External URIs are references, not relicensed contents."
+}

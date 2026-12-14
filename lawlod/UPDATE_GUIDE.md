@@ -30,3 +30,6 @@ python tools/research_reuse.py . ../reuse-study-recheck
 
 ## V3・V4 の新規会期・研究拡張
 第222回国会の実際の資料取得とe-Gov改正版本文取得を実施しました。旧台帳と別の観測データであり、新規採択修正理由を認定したものではありません。現在の研究成果・再利用手順は research-v4/index.html と research-v4/QUICKSTART.md を参照。V3の再現は固定したV3版を入力にします。従来の8表の再生成は現行版でも有効です。
+
+## 第222回会期の追加
+旧版の記録は固定版に関するものです。現公開版は257法案・95変更。部分収録1法案を追加し、主RDF・構造RDFを再生成。採択修正理由の新規認定はありません。review/append-222-receipt.json を参照。

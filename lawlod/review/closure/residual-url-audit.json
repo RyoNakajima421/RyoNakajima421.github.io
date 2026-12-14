@@ -1,0 +1,182 @@
+{
+  "distinctURLs": 21,
+  "documentLinkRows": 28,
+  "retrieved": 18,
+  "rows": [
+    {
+      "bytes": 112199,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/",
+      "fullMeaningReviewed": false,
+      "sha256": "9f68ca7c6fb4fb0770106d4306ad260ac78e88300093e39579b3637718078532",
+      "status": 200,
+      "url": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/"
+    },
+    {
+      "status": 403,
+      "url": "https://www.jimin.jp/news/information/211748.html"
+    },
+    {
+      "status": 403,
+      "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251104001.html"
+    },
+    {
+      "status": 403,
+      "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+    },
+    {
+      "bytes": 135958,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.mhlw.go.jp/stf/newpage_37081.html",
+      "fullMeaningReviewed": false,
+      "sha256": "7e17bbacbe29b344b885431e4ef71b167c444f85818f3f4a86605b227ebd6f19",
+      "status": 200,
+      "url": "https://www.mhlw.go.jp/stf/newpage_37081.html"
+    },
+    {
+      "bytes": 47045,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html",
+      "fullMeaningReviewed": false,
+      "sha256": "f68066bed30cc1400f56ed0aba6624a89f92db29803c57bf8394adff22c8120f",
+      "status": 200,
+      "url": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html"
+    },
+    {
+      "bytes": 32052,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html",
+      "fullMeaningReviewed": false,
+      "sha256": "bdf5013ffbdfc14fc63744595d73c0dc858734926e6ebe2fdcd12529c84174d0",
+      "status": 200,
+      "url": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html"
+    },
+    {
+      "bytes": 201282,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "15ba8cc00d312807e6661515a1e830bd7a6308078b166af467af09c130f8d388",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm"
+    },
+    {
+      "bytes": 115957,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "58c9f3c3c55e4e105dfaab93cd6cd594dfd906f6cad5fc647ffec7e9bb5c007e",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm"
+    },
+    {
+      "bytes": 273163,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "126e5b416d399a2b3439d286b2fc084d1dee08851058f3e0277947bd96e9b023",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
+    },
+    {
+      "bytes": 11756,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm"
+    },
+    {
+      "bytes": 7656,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "9323c5256c1431762334653e9b8cf8af2681c908d314b36a19950407bbcb247b",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm"
+    },
+    {
+      "bytes": 10731,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "195859cfc004efacce77bb06bb59f18f3443fc7738d8ea12590ade4ae321e4c5",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm"
+    },
+    {
+      "bytes": 139917,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "22a72d8d575f11ed08cabb5466d4e572c1a9f8df360bfc5e57a3142f2526536d",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm"
+    },
+    {
+      "bytes": 107173,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "8c258b088ddccddeb73fd63b7d472d0181306bd5da168c3b8f350dc9bcc1cf22",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+    },
+    {
+      "bytes": 173438,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "fca4b34f98458a9d17084533ee5fcd04174f9e44a3eb561d4989da40f91b7f12",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm"
+    },
+    {
+      "bytes": 280934,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "24ead85c4064bc399f9a7f017a3358a67f99616552647fc8d4b2bca6bce583ee",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm"
+    },
+    {
+      "bytes": 88711,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "f2c3bba8422b6971f10ac47d0ff07e6fac71fd141e26b75a678dabbe35cda07e",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm"
+    },
+    {
+      "bytes": 231592,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "cd0c0c944e81327a034b426bf5b2f035923feed1f63ec53e3d1e21f893b0aaee",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm"
+    },
+    {
+      "bytes": 12346,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "6eb129701270f263ea6e817b7505677b27b36eacedc05e297d59752cbce3efed",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm"
+    },
+    {
+      "bytes": 9612,
+      "contentType": "HTML-or-other",
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm",
+      "fullMeaningReviewed": false,
+      "sha256": "1206819ac3753290ef3a6fa95b70e541c0e157f0f6346a73fe1d5ec5b8747791",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm"
+    }
+  ],
+  "scope": "HTTP retrieval and fingerprints, not semantic certification; existing targeted judgments preserved"
+}

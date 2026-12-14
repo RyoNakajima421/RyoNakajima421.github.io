@@ -1,0 +1,124 @@
+{
+  "education": {
+    "rows": [
+      {
+        "assessment": "package-explanation",
+        "changeId": "217-kaku-9-class-size",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-class-size",
+        "finding": "大臣合意の目標と必要措置を法定し勤務環境改善を計画的に進める趣旨の修正として35人学級への措置を説明。",
+        "limit": "35人・開始年度を選んだ固有の理由は別。",
+        "recordScope": "package-explicit",
+        "speechID": "121705124X01320250514_002",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+        "title": "公立中学校の35人学級に向けた措置を明記"
+      },
+      {
+        "assessment": "individual-explanation",
+        "changeId": "217-kaku-9-management",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-management",
+        "finding": "学校全体の仕事と生活の調和には校長等の管理職の役割が重要なため、管理職・教育委員会の業務管理の実効性向上を検討すると説明。",
+        "limit": "具体的措置は未確定。",
+        "recordScope": "individual",
+        "speechID": "121705124X01320250514_002",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+        "title": "学校管理職と教育委員会の業務管理を検討"
+      },
+      {
+        "assessment": "context-only",
+        "changeId": "217-kaku-9-start",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-start",
+        "finding": "大臣合意の目標・必要措置を法定する修正全体の目的と各条項の内容を説明。",
+        "limit": "公布日施行を選んだ直接理由はこの発言では述べない。",
+        "recordScope": "context",
+        "speechID": "121705124X01320250514_002",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+        "title": "追加された第3〜5条を公布日施行に"
+      },
+      {
+        "assessment": "package-explanation",
+        "changeId": "217-kaku-9-work-survey",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-work-survey",
+        "finding": "大臣合意の目標と措置を法定して計画的に勤務環境を改善する修正の一環として勤務状況調査を明記すると説明。",
+        "limit": "調査の固有理由は別の発言で確認。",
+        "recordScope": "individual",
+        "speechID": "121705124X01320250514_002",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+        "title": "処遇の見直しに教員の勤務状況の調査を追加"
+      },
+      {
+        "assessment": "package-explanation",
+        "changeId": "217-kaku-9-working-hours",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-working-hours",
+        "finding": "大臣合意を法定し実効性を高める修正の一環として平均30時間目標と具体的な業務削減策を説明。",
+        "limit": "30時間・令和11年度という数値期限の選択理由は別。",
+        "recordScope": "package-explicit",
+        "speechID": "121705124X01320250514_002",
+        "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+        "title": "教員の時間外在校等時間に平均30時間程度の目標"
+      }
+    ],
+    "task": "Compare explanation scopes in one teacher-reform speech"
+  },
+  "journalism": {
+    "rows": [
+      {
+        "changeId": "217-kaku-1-correction",
+        "question": "2025年修正の上乗せ特例を早期申告者・決定を受けた者に拡張した固有の追加理由、5年の起算日・期限選択は未確認。後年度の説明であり直接理由にしない。",
+        "sources": "https://kokkai.ndl.go.jp/simple/txt/122104376X00320260306/46|https://kokkai.ndl.go.jp/simple/txt/122104376X00320260306/48"
+      },
+      {
+        "changeId": "217-kaku-1-pension-withholding",
+        "question": "公式本文の代替表示とQ&A紙面で制度上の適用日・37万円、30万円の加算を確認。正規URL直接取得・生原本保存は未達。具体額と日の選択理由は確認されず、成立後の説明は立法理由としない。",
+        "sources": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html|https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf#page=5|https://www.nta.go.jp/users/gensen/2025kiso/index.htm"
+      },
+      {
+        "changeId": "217-kaku-1-year-end",
+        "question": "後藤提出者の年末調整方式選択理由を確認。2026年3月6日青木政府参考人48は2025・26年の12月1日以降の年末調整と事務負担を結び付けた後年説明。12月1日そのものと他候補の比較・当初の選定理由は未確認。",
+        "sources": "https://kokkai.ndl.go.jp/simple/txt/121714370X00420250325/184|https://kokkai.ndl.go.jp/simple/txt/121714370X00420250325/186|https://kokkai.ndl.go.jp/simple/txt/122104376X00320260306/48"
+      }
+    ],
+    "task": "Locate unresolved tax questions with official source pointers"
+  },
+  "legalResearch": {
+    "rows": [
+      {
+        "billURI": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-47",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2",
+        "examAnswerRegraded": "false",
+        "examURI": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29",
+        "examYear": "2015",
+        "itemIssueMentionsParentalAuthority": "true",
+        "itemIssueURIs": "http://ds.rois.ac.jp/barexam/resource/内縁への類推|http://ds.rois.ac.jp/barexam/resource/姻族関係|http://ds.rois.ac.jp/barexam/resource/婚姻解消の効果|http://ds.rois.ac.jp/barexam/resource/復氏|http://ds.rois.ac.jp/barexam/resource/親権者の指定",
+        "lawRevisionId": "129AC0000000089_20260401_506AC0000000033",
+        "mainEnforcementDate": "2026-04-01",
+        "officialQuestionSource": "https://www.moj.go.jp/jinji/shihoushiken/jinji08_00113.html",
+        "record": "https://ryonakajima421.github.io/lawlod/id/external-education/_e-exam-2015-29-3",
+        "recordScope": "individual",
+        "relationStatus": "external-identities-verified-thematic-and-legal-review-required",
+        "statementLiteralMentionsParentalAuthority": "true",
+        "statementURI": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_stmt_3",
+        "tfURI": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_TFQuestion_3"
+      },
+      {
+        "billURI": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-47",
+        "changeURI": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2",
+        "examAnswerRegraded": "false",
+        "examURI": "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32",
+        "examYear": "2017",
+        "itemIssueMentionsParentalAuthority": "false",
+        "itemIssueURIs": "http://ds.rois.ac.jp/barexam/resource/単純承認の擬制|http://ds.rois.ac.jp/barexam/resource/放棄の効果|http://ds.rois.ac.jp/barexam/resource/熟慮期間の起算点|http://ds.rois.ac.jp/barexam/resource/相続の承認・放棄",
+        "lawRevisionId": "129AC0000000089_20260401_506AC0000000033",
+        "mainEnforcementDate": "2026-04-01",
+        "officialQuestionSource": "https://www.moj.go.jp/jinji/shihoushiken/jinji08_00145.html",
+        "record": "https://ryonakajima421.github.io/lawlod/id/external-education/_e-exam-2017-32-4",
+        "recordScope": "individual",
+        "relationStatus": "external-identities-verified-thematic-and-legal-review-required",
+        "statementLiteralMentionsParentalAuthority": "true",
+        "statementURI": "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_stmt_4",
+        "tfURI": "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_TFQuestion_4"
+      }
+    ],
+    "task": "Find law-revision and old-exam identifier bridges without regrading answers"
+  },
+  "scope": "Author-assisted executable examples, not user testing"
+}
