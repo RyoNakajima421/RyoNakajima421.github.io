@@ -78,16 +78,26 @@ def one(r,final_rows):
         finals=sorted({u for title,u in candidates})
         out["finalIndexMatches"]=len(finals)
         out["finalIndexLawLinks"]=len(finals)
-        if len(finals)!=1:out["comparisonStatus"]="no-unique-promulgated-text-in-official-index";return out
+        if not finals and expected:
+            finals=[urllib.parse.urljoin(FINAL,expected)]
+            out["finalLocatorMethod"]="official progress date/law number; candidate direct URL, verify body title and law number"
+        elif len(finals)==1:out["finalLocatorMethod"]="official promulgation index anchor"
+        if len(finals)!=1:out["comparisonStatus"]="no-unique-promulgated-text-locator";return out
         out["finalIndexMatchTitle"]=[title for title,u in candidates if u==finals[0]]
         if expected:assert finals[0].lower().endswith("/"+expected),"law number/date conflict"
         ob,rr=get(r["textIndexUrl"]);out["textIndex"]=rr
         orig=sorted(set(doclinks(ob,r["textIndexUrl"])))
         if not orig:
-            # Some text index URLs already point at legal text.
             if "/houan/" in r["textIndexUrl"]:orig=[r["textIndexUrl"]]
+            elif re.search(r"/honbun/g222(?:05|06|09)\d{3}\.htm$",r["textIndexUrl"],re.I):
+                orig=[r["textIndexUrl"].replace("/honbun/","/honbun/houan/")]
+                out["originalLocatorMethod"]="official text-index bill ID; candidate direct original URL, verify body title"
         if len(orig)!=1:out["comparisonStatus"]="no-unique-original-link";return out
         a,ap=get(orig[0]);f,fp=get(finals[0]);out.update(original=ap,final=fp)
+        actual_title=soup(f).title
+        assert actual_title and key(r["title"].removesuffix("案")) in key(actual_title.get_text()),"final title mismatch"
+        at=soup(a).title
+        assert at and key(r["title"]) in key(at.get_text()),"original title mismatch"
         x=strip_original(text(a),r["title"]);y=strip_final(text(f),r["title"])
         out.update(originalNormalizedLength=len(x),finalNormalizedLength=len(y),originalNormalizedSha256=sha(x.encode()),finalNormalizedSha256=sha(y.encode()))
         if not x or not y:out["comparisonStatus"]="empty-boundary-extraction";return out
@@ -96,7 +106,9 @@ def one(r,final_rows):
         n=0
         while n<min(len(x),len(y)) and x[n]==y[n]:n+=1
         out["sharedPrefixLength"]=n
-        # No raw legal body or personal data; no causal claims from strings.
+        if x!=y:
+            print("BOUNDARY_DIAGNOSTIC "+json.dumps({"billId":r["billId"],"originalStart":x[:50],"finalStart":y[:50],"originalEnd":x[-60:],"finalEnd":y[-60:],"firstDifferenceOriginal":x[max(0,n-15):n+50],"firstDifferenceFinal":y[max(0,n-15):n+50]},ensure_ascii=False),flush=True)
+        # No full raw legal body or personal data; no causal claims from strings.
         return out
     except Exception as e:
         out.update(comparisonStatus="retrieval-or-extraction-error",errorType=type(e).__name__,error=str(e)[:200]);return out
