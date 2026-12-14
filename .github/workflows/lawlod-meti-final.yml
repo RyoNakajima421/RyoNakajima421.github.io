@@ -1,0 +1,75 @@
+name: Final METI source retrieval and archive evidence
+on:
+  push:
+    paths:
+      - '.github/workflows/lawlod-meti-final.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: python3 -m pip install beautifulsoup4==4.14.3
+      - name: Verify original and public archival representations
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,urllib.request,urllib.error,datetime,concurrent.futures,re
+          from bs4 import BeautifulSoup
+          from pathlib import Path
+          u="https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+          targets={
+             "original":u,
+             "english":"https://www.meti.go.jp/english/speeches/press_conferences/2025/1107001.html",
+             "warp-latest":"https://warp.ndl.go.jp/web/latest/"+u,
+             "warp-timegate":"https://warp.ndl.go.jp/collections/"+u,
+             "warp-timemap":"https://warp.ndl.go.jp/collections/timemap/"+u,
+             "warp-dated":"https://warp.ndl.go.jp/web/20251201000000/"+u,
+             "wayback-availability":"https://archive.org/wayback/available?url="+urllib.parse.quote(u,safe="")+"&timestamp=20251201"
+          }
+          def get(item):
+              label,url=item
+              rec={"label":label,"requestedURL":url}
+              try:
+                  headers={"User-Agent":"LawLOD provenance verification/1.0","Accept-Encoding":"identity"}
+                  if label=="warp-timegate":headers["Accept-Datetime"]="Mon, 01 Dec 2025 00:00:00 GMT"
+                  with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=18) as r:
+                      b=r.read(3000001)
+                      assert len(b)<=3000000
+                      rec.update(status=r.status,finalURL=r.geturl(),bytes=len(b),sha256=hashlib.sha256(b).hexdigest(),mediaType=r.headers.get("Content-Type",""),mementoDatetime=r.headers.get("Memento-Datetime"))
+                      if label=="wayback-availability":
+                          rec["snapshot"]=json.loads(b).get("archived_snapshots",{}).get("closest")
+                      elif label=="warp-timemap":
+                          rec["timemapPreview"]=b.decode("utf-8",errors="replace")[:1800]
+                      else:
+                          soup=BeautifulSoup(b,"html.parser")
+                          for tag in soup(["script","style","noscript"]):tag.decompose()
+                          text=re.sub(r"\s+","",soup.get_text(" ",strip=True))
+                          # Distinguish exact Japanese conference page from English excerpt,
+                          # archive frame, error page, or generic fuel-policy description.
+                          markers=["赤澤経済産業大臣の閣議後記者会見の概要","2025年11月7日","18時21分","18時37分","ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充","12月31日","4月1日","11月13日","11月27日","12月11日","25.1円","17.1円","流通の混乱を抑制するため","配送体制の確保や在庫の平準化","ガソリンスタンドへの支援","最終更新日：2025年11月7日"]
+                          rec["markers"]={m:m in text for m in markers}
+                          rec["japaneseConferenceContentVerified"]=all(rec["markers"].values())
+                          rec["textSha256"]=hashlib.sha256(text.encode()).hexdigest()
+                          rec["textCharacters"]=len(text)
+                          if label.startswith("warp") and not rec["japaneseConferenceContentVerified"]:
+                              rec["frameURLs"]=[urllib.parse.urljoin(r.geturl(),f.get("src","")) for f in soup.find_all(["iframe","frame"]) if f.get("src")][:5]
+              except urllib.error.HTTPError as e:rec["status"]=e.code
+              except Exception as e:rec["status"]=type(e).__name__;rec["error"]=str(e)[:200]
+              return rec
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:rows=list(ex.map(get,targets.items()))
+          # Only follow an archive's published public snapshot link, not a proxy to a blocked origin.
+          snapshot=next((x.get("snapshot") for x in rows if x["label"]=="wayback-availability"),None)
+          if snapshot and snapshot.get("available") and snapshot.get("url","").startswith(("https://web.archive.org/","http://web.archive.org/")):
+              rows.append(get(("wayback-snapshot",snapshot["url"].replace("http://","https://",1))))
+          frames=[f for x in rows for f in x.get("frameURLs",[]) if f.startswith("https://warp.ndl.go.jp/") and "meti.go.jp" in f]
+          if frames:rows.append(get(("warp-public-frame",frames[0])))
+          result={"observedAt":datetime.datetime.now(datetime.timezone.utc).isoformat(),"originalURL":u,"observations":rows,"directOriginalVerified":any(x["label"]=="original" and x.get("japaneseConferenceContentVerified") for x in rows),"archivedOriginalContentVerified":any(x["label"].startswith(("warp-","wayback-")) and x.get("japaneseConferenceContentVerified") for x in rows),"scope":"Hash and content markers, no raw copyrighted source republication. A public archival copy is not a live-origin HTTP success."}
+          Path("meti-final-receipt.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
+          print("METI_FINAL_RESULT "+json.dumps(result,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: meti-final-receipt
+          path: meti-final-receipt.json
