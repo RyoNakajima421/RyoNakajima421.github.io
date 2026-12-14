@@ -17,7 +17,7 @@
 "16","Usefulness","代表法案の全操作網羅性","verified","代表211-衆法-13の採択修正案を独立取得し、7指示群10操作すべて照合。全28法案の網羅性認定ではない。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49318694407"
 "17","Usefulness","独立第三者査読","external","作者支援AIによる判定のみ。第三者査読の完了なし。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/issues/1"
 "18","Usefulness","全文再構成の不一致の説明","verified","所得税法案の旧残差19イベントを公式PDFと独立法律番号資料で全件説明。厳密HTML一致・新規全文再実行ではない。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49318694407"
-"19","Usefulness","残存理由資料の確認","partial","35残存リンクを追加評価し全213に判定。元資料24/25種類取得、関連国会発言12/12全文取得（17リンク）、過去版法令API2件のハッシュ一致、署名入り六党合意書3頁を直接取得・確認。経産省2025年11月7日会見は403、検索収録の該当内容を確認。元資料の全件取得・全文意味査読・独立人間査読とは区別。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49323042575"
+"19","Usefulness","残存理由資料の確認","verified","残存35理由リンクの評価を整備し全213リンクに判定。登録原資料25種類は24種類の原URL直接取得と1種類の元ページ保存原本取得で全件確認。経産省2025年11月7日会見のWARP・Internet Archive両保存版をHTTP 200で取得し16条件に一致、冒頭発言から最終回答までの正規化本文が同一ハッシュで一致。現行経産省サーバーは403のため直接取得は24/25のまま。全原資料の全文意味査読・独立人間査読・因果認定とは区別。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49325766785"
 "20","Accessibility","公開ZIP","verified","匿名取得した全24790ファイルの検証に成功。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49313065935"
 "21","Accessibility","RDF・JSON-LD・CSV","verified","整合性・グラフ等価性検証。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49313065935"
 "22","Accessibility","SPARQL","verified","理由クエリおよび研究再現。","https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49313065935"
