@@ -167,4 +167,4 @@ setInitial();filter();
 })();
 """
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("base",type=Path);p.add_argument("out",type=Path);p.add_argument("review",type=Path);a=p.parse_args();main(a.base,a.out,a.review)
+    p=argparse.ArgumentParser();p.add_argument("base",type=Path);p.add_argument("out",type=Path);p.add_argument("review",type=Path);args=p.parse_args();main(args.base,args.out,args.review)
