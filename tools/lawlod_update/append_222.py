@@ -40,7 +40,32 @@ assert set(g0)<=set(g1) and set(m0)<=set(m1)
 out=pathlib.Path("append-222-candidate")
 counts=r.build(new,out,{"inputManifestSha256":basehash,"mode":"reviewed-append","deltaSha256":review["deltaSha256"],"scopeNote":review["scopeNote"]})
 r.verify_manifest(out)
+# A data-only rebuild must never be mistaken for the complete deployable site.
+# Compare actual manifest-backed URI paths, not just graph counts.
+def release_scope(base_dir, candidate_dir):
+    old=json.loads((base_dir/"publication-manifest.json").read_bytes())
+    new=json.loads((candidate_dir/"publication-manifest.json").read_bytes())
+    def identifier_pages(m):
+        return {p for p in m["files"] if p.startswith("id/") and p.endswith("/index.html")}
+    before=identifier_pages(old)
+    after=identifier_pages(new)
+    missing=sorted(before-after)
+    new_pages=sorted(after-before)
+    required={"index.html","explorer.html","data.html","quality.html","reference-graph.nt","api/v1/catalog.json"}
+    missing_features=sorted(required-set(new["files"]))
+    # This is a negative release test; passing data invariants is not deployment approval.
+    return dict(baseIdentifierPages=len(before),candidateIdentifierPages=len(after),
+                retainedIdentifierPages=len(before&after),missingIdentifierPages=len(missing),
+                missingIdentifierPathSha256=hashlib.sha256("\\n".join(missing).encode("utf-8")).hexdigest(),
+                newIdentifierPages=len(new_pages),missingReleaseFeatures=missing_features,
+                completeSiteEligible=not missing and not missing_features)
+scope_guard=release_scope(root,out)
+assert scope_guard["baseIdentifierPages"]==8212,scope_guard
+assert scope_guard["candidateIdentifierPages"]==counts["identifierPages"],scope_guard
+assert scope_guard["missingIdentifierPages"]>0 and not scope_guard["completeSiteEligible"],scope_guard
+assert "reference-graph.nt" in scope_guard["missingReleaseFeatures"],scope_guard
 assert counts["bills"]==257 and counts["changes"]==95 and counts["reasonLinks"]==213
 receipt=dict(status="passed",counts=counts,oldRowsPreserved=True,oldMainAndCoreTriplesPreserved=True,addedMainTriples=len(m1)-len(m0),addedCoreTriples=len(g1)-len(g0),affectedLawId=info["law_id"],amendingLawId="508AC1000000081",directAmendingLawAPIStatus="404 in preceding run",sourceResponseSha256=hashlib.sha256(body).hexdigest(),baseManifestSha256=basehash,sourceProgressSha256=obs["progressSha256"],sourceApi=api,sourceCheckSeconds=round(fetchSeconds,3),appendAndBuildSeconds=round(time.perf_counter()-begin,3),publicationAuthorized=False,scope=review["scopeNote"])
+receipt["releaseScopeGuard"]=scope_guard
 r.dump(pathlib.Path("append-222-receipt.json"),receipt)
 print("APPEND_222_RESULT",json.dumps(receipt,ensure_ascii=False))
