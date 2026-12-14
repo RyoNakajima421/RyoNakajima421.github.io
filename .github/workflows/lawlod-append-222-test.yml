@@ -1,0 +1,25 @@
+name: Actual new-session candidate append test
+on:
+  push:
+    paths:
+      - 'tools/lawlod_update/append_222.py'
+      - '.github/workflows/lawlod-append-222-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: python3 -m pip install rdflib==7.5.0
+      - run: python3 tools/lawlod_update/append_222.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: append-222-review-and-receipt
+          path: |
+            append-222-receipt.json
+            append-222-delta/
+            append-222-candidate/rebuild-result.json
+            append-222-candidate/publication-manifest.json
