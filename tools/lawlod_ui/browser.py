@@ -53,7 +53,7 @@ def main(root,shots):
             page.locator("#search").fill("NO-MATCH-PRIVATE-TEST")
             expect(page.locator("#empty")).to_be_visible();expect(page.locator("#count")).to_have_text("0件（全95件）")
             check("Zero results guide",page.locator("#empty").is_visible())
-            page.locator("#reset").click();page.locator(".pick").nth(0).check();page.locator(".pick").nth(1).check();page.locator(".pick").nth(2).check()
+            page.locator("#reset").click();page.locator(".pick").nth(0).check();page.locator(".pick").nth(1).check();page.locator(".pick").nth(2).click()
             check("Comparison maximum two enforced",page.locator(".pick:checked").count()==2)
             page.locator("#compare").click()
             check("Comparison displays two records",page.locator("#comparison article").count()==2)
