@@ -21,7 +21,7 @@
     "referenceTriples": 49002,
     "sources": 401
   },
-  "edition": "R6.11-public-projection-4-research-ui-2",
+  "edition": "R6.11-public-projection-4-research-ui-3",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -63,8 +63,8 @@
       "sha256": "274be29beacb4994420c814d983642c25337b2c9cd247be911b6cca32e247602"
     },
     "api/v1/catalog.json": {
-      "bytes": 3029,
-      "sha256": "a93b38613d9be2e06da741458fff2a4f922a00c4f205ef396a355ed9f022fc74"
+      "bytes": 3402,
+      "sha256": "b62c49d9d69245c0757010a3786ba50f60256d22da01b855f0bc64091e9a236a"
     },
     "bill_links.csv": {
       "bytes": 259248,
@@ -98691,8 +98691,8 @@
       "sha256": "20955e048cf16721d8fd24dd5771c187e3843980a1e76c2378f7c5bf1d45169d"
     },
     "quality.html": {
-      "bytes": 6277,
-      "sha256": "5b36c4a48a1cc77c3990b1793f3d1ed2c64ba679be4f62f32d844e59ec97cba6"
+      "bytes": 6472,
+      "sha256": "f8888cc3b45d2c4954f1cebe7ab692f6e2b0d04cb6df0c1bf366e957a2642d1d"
     },
     "readable-changes.csv": {
       "bytes": 82956,
@@ -99015,8 +99015,8 @@
       "sha256": "e605048bf2ac9ba6330f21ecb1e3f04083e058d96771a1a792766d5c5c58cc15"
     },
     "review/closure/index.html": {
-      "bytes": 3972,
-      "sha256": "22715577b22a2f083e8cdcae734c0bab07252ae02fdd5716b672964618397244"
+      "bytes": 4163,
+      "sha256": "5040be4b2dbb5103d6c2a60adadb427e8894d1c2bc9b34f947dfd491d1727235"
     },
     "review/closure/license-audit.json": {
       "bytes": 3479,
@@ -99079,8 +99079,8 @@
       "sha256": "f1d54fe1b88151edb16316047e6dce6478c9c5b98d5e77cee6814fa9215d23fb"
     },
     "review/index.html": {
-      "bytes": 4112,
-      "sha256": "980b192396bea999a52f581bfdb676a93aa6cde24f58a8b12212d0dfff3a0f59"
+      "bytes": 4300,
+      "sha256": "fb457e4e128971832e6fc1c7c6a295b4fe6cd53ced990491b712a173390674fb"
     },
     "review/research.py": {
       "bytes": 7850,
@@ -99097,6 +99097,38 @@
     "review/session222-source-comparison-2026-12-14.json": {
       "bytes": 49521,
       "sha256": "47567660f89609f0d57baf2e7a63c9efbd7820c7a864b3cc9129f1bc9a42b330"
+    },
+    "review/source-audit-2026-12-15/fuel-agreement.md": {
+      "bytes": 3165,
+      "sha256": "1b9c8ecad26c81e4c5be4f50181943952b735380bbfdc21ddfcf6750aaa352ad"
+    },
+    "review/source-audit-2026-12-15/graph-catalog.jsonld": {
+      "bytes": 822,
+      "sha256": "ff125eea337a7ee12291d526a5fd69c928c9ddf40c37d3950eba00336230c3ad"
+    },
+    "review/source-audit-2026-12-15/index.html": {
+      "bytes": 18947,
+      "sha256": "0a125bc1da9f2f1f7a93a011db856f0519b086641a707af33a56719d8bce0af4"
+    },
+    "review/source-audit-2026-12-15/requirements.txt": {
+      "bytes": 39,
+      "sha256": "18aad957a45ffd0ef994054b7dcf9ed3a50f58d3828865b4455afa90361a8838"
+    },
+    "review/source-audit-2026-12-15/source-review.csv": {
+      "bytes": 21141,
+      "sha256": "a2237c6d75b180caeda4b37f1d0a77688e9d61ab6d7033c80bf645e9cdf0bb96"
+    },
+    "review/source-audit-2026-12-15/source-review.json": {
+      "bytes": 101750,
+      "sha256": "652a6a191a988eac86e7077edae7e0844e5eec383b4276a8aa99d9636c837a72"
+    },
+    "review/source-audit-2026-12-15/source-review.nt": {
+      "bytes": 100136,
+      "sha256": "8cbf91c1e55a705f853f7195f21033dbb501fcfbe79a7cea69e120c0ac874a75"
+    },
+    "review/source-audit-2026-12-15/source_audit.py": {
+      "bytes": 11834,
+      "sha256": "df4bd1b5eeeeff43b44cd21eead8d04e4d44e8d1971e575029bb8a38d9901bf1"
     },
     "review/source-directed-replay-v2-2026-12-14.json": {
       "bytes": 13378,
@@ -99263,7 +99295,7 @@
       "sha256": "4dbe0e94c759feff494c1f47d7aea5a4c85ac596c046e2c72ecae4e60c1e7ded"
     }
   },
-  "previousManifestSha256": "1223f30127cd34191871df2052c9eccd9a6f82a2950b9e95da4ae8f7517bb156",
+  "previousManifestSha256": "5869fe4196f3c30d30f6d9e84deba7beb122d682ac0f54b3ee097e9e3c9595c0",
   "researchSupplement": {
     "additionalSourceAwareReplayExact": 1,
     "changeSpeechPairs": 167,
@@ -99301,6 +99333,24 @@
     "scope": "partial-session-ledger-only; no amendment-reason claim",
     "sourceReceipt": "review/append-222-receipt.json",
     "status": "public-projection"
+  },
+  "strictSourceSupplement": {
+    "all213HaveAssessment": true,
+    "baseManifestSha256": "5869fe4196f3c30d30f6d9e84deba7beb122d682ac0f54b3ee097e9e3c9595c0",
+    "causalCertification": false,
+    "distinctAlternateSpeeches": 12,
+    "distinctRegisteredURLs": 25,
+    "independentHumanReview": false,
+    "originalDocumentsNotAllFullSemanticReview": true,
+    "reasonLinks": 213,
+    "registeredURLsRetrieved": 24,
+    "retrievedExactAlternateSpeeches": 12,
+    "signedAgreementDirectHTTPStatus": 200,
+    "signedAgreementImagePagesReviewed": 3,
+    "supplementalAssessedLinks": 35,
+    "supplementalLinksAllAlternateSpeechesRetrieved": 17,
+    "supplementalLinksWithExactSpeechAlternatives": 17,
+    "unchangedPriorFullSpeechLinks": 178
   },
   "uiCandidate": {
     "changedHtmlOrJsFiles": 100,

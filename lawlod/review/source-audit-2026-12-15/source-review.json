@@ -1,0 +1,1815 @@
+{
+  "additionalSourceObservations": {
+    "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008": {
+      "bodyAvailable": true,
+      "bytes": 90361,
+      "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008",
+      "mediaType": "application/json",
+      "revisionId": "330AC0000000104_20240401_506AC0000000008",
+      "sha256": "a792899cb136abea47bc1ecf90d26f3769fdd96f85a04f8158fbefe7c6aa03b4",
+      "status": 200,
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008"
+    },
+    "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008": {
+      "bodyAvailable": true,
+      "bytes": 156256,
+      "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008",
+      "mediaType": "application/json",
+      "revisionId": "332AC0000000055_20241001_506AC0000000008",
+      "sha256": "f7cdbd87c7d79a1052fc2c6e602668cb420a30d14e501095d8ed90040a04a4c1",
+      "status": 200,
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008"
+    },
+    "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008": {
+      "bytes": 800,
+      "extractedCharacters": 10,
+      "finalURL": "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008",
+      "mediaType": "text/html",
+      "normalizedTextSha256": "534eb744c8cd8bc2bb26ec9f966bebf7eeee4fe68f27e670dfbba4f920cbe87a",
+      "sha256": "d984761fd993755a45405911992cb80826830d21b38ade13fe8216a12910dad7",
+      "status": 200,
+      "url": "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008"
+    },
+    "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731": {
+      "bytes": 800,
+      "extractedCharacters": 10,
+      "finalURL": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731",
+      "mediaType": "text/html",
+      "normalizedTextSha256": "534eb744c8cd8bc2bb26ec9f966bebf7eeee4fe68f27e670dfbba4f920cbe87a",
+      "sha256": "d984761fd993755a45405911992cb80826830d21b38ade13fe8216a12910dad7",
+      "status": 200,
+      "url": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731"
+    },
+    "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf": {
+      "bytes": 54915,
+      "extractedCharacters": 0,
+      "finalURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+      "mediaType": "application/pdf",
+      "normalizedTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pages": 1,
+      "sha256": "704ba65cb8c13b17321cb0fa379e349341a6a4a85aa8c918570d212d77008095",
+      "status": 200,
+      "url": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf"
+    },
+    "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/": {
+      "bytes": 112199,
+      "extractedCharacters": 25618,
+      "finalURL": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/",
+      "mediaType": "text/html",
+      "normalizedTextSha256": "6a7e2407cc30a140daee3b41a7c671a4471d11bbd54fd613d8ccfc1a7209cc4b",
+      "sha256": "9f68ca7c6fb4fb0770106d4306ad260ac78e88300093e39579b3637718078532",
+      "status": 200,
+      "url": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/"
+    },
+    "https://storage2.jimin.jp/pdf/news/information/211748.pdf": {
+      "agreementMarkersPresent": true,
+      "bytes": 206244,
+      "extractedCharacters": 1370,
+      "finalURL": "https://storage2.jimin.jp/pdf/news/information/211748.pdf",
+      "mediaType": "application/pdf",
+      "normalizedTextSha256": "df5e34b06a0cd4e43b18aecd431e6e4edf18a11d88f91d185a3f5a5996e48ab1",
+      "pages": 3,
+      "sha256": "1604be1efb8cffceacb146bbac63871c478285f36100687e35386993126a3025",
+      "status": 200,
+      "url": "https://storage2.jimin.jp/pdf/news/information/211748.pdf"
+    },
+    "https://www.enecho.meti.go.jp/about/special/johoteikyo/zanteizeiritsu.html": {
+      "status": 403,
+      "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/zanteizeiritsu.html"
+    },
+    "https://www.hkd.meti.go.jp/hokno/20251204/data01.pdf": {
+      "status": 403,
+      "url": "https://www.hkd.meti.go.jp/hokno/20251204/data01.pdf"
+    },
+    "https://www.jimin.jp/news/information/211748.html": {
+      "bytes": 61319,
+      "extractedCharacters": 2359,
+      "finalURL": "https://www.jimin.jp/news/information/211748.html",
+      "mediaType": "text/html; charset=UTF-8",
+      "normalizedTextSha256": "5742f6fca7aff3f25a52bbde03644eaa319c4c84dbf8bb1ac6642f09518faf5c",
+      "sha256": "8a11af167191275db318d68221fbaffc9c7b5dc99f21298cb7f8aee22e937c50",
+      "status": 200,
+      "url": "https://www.jimin.jp/news/information/211748.html"
+    },
+    "https://www.meti.go.jp/speeches/kaiken/2025/20251104001.html": {
+      "status": 403,
+      "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251104001.html"
+    },
+    "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html": {
+      "status": 403,
+      "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+    },
+    "https://www.mhlw.go.jp/stf/newpage_37081.html": {
+      "bytes": 135958,
+      "extractedCharacters": 31809,
+      "finalURL": "https://www.mhlw.go.jp/stf/newpage_37081.html",
+      "mediaType": "text/html; charset=UTF-8",
+      "normalizedTextSha256": "1166a64c74b9672e8e4bab146df11e4a3268381724e3fc7697c848789d0e0f32",
+      "sha256": "7e17bbacbe29b344b885431e4ef71b167c444f85818f3f4a86605b227ebd6f19",
+      "status": 200,
+      "url": "https://www.mhlw.go.jp/stf/newpage_37081.html"
+    },
+    "https://www.mof.go.jp/public_relations/finance/202505/202505c.html": {
+      "bytes": 47046,
+      "extractedCharacters": 9949,
+      "finalURL": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html",
+      "mediaType": "text/html",
+      "normalizedTextSha256": "5a0a90d81aea0e37e487821312cb3afa3a0a3a7315941842bca1737c79c7c731",
+      "sha256": "6aaf85f13abca5841c9dfcc2822ce03fd1851a93bb8f374b6d9fd03cee8f0485",
+      "status": 200,
+      "url": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html"
+    },
+    "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html": {
+      "bytes": 32052,
+      "extractedCharacters": 4047,
+      "finalURL": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html",
+      "mediaType": "text/html",
+      "normalizedTextSha256": "d572f6cd514e473a21747b335f646ef2c7bab52ec53f3edfd79a9f9827b46a18",
+      "sha256": "bdf5013ffbdfc14fc63744595d73c0dc858734926e6ebe2fdcd12529c84174d0",
+      "status": 200,
+      "url": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html"
+    },
+    "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf": {
+      "bytes": 1254127,
+      "extractedCharacters": 31881,
+      "finalURL": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf",
+      "mediaType": "application/pdf",
+      "normalizedTextSha256": "234462c79719e90946ea2700558f9f3bc4c2caa843ce5b5e4197be00df8bc7d6",
+      "pages": 31,
+      "sha256": "af377dfb7700cb28a8c328bdb83916b148e9ff24bf2064e2be35c76bb793805b",
+      "status": 200,
+      "url": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf"
+    },
+    "https://www.nta.go.jp/users/gensen/2025kiso/index.htm": {
+      "bytes": 22581,
+      "extractedCharacters": 4187,
+      "finalURL": "https://www.nta.go.jp/users/gensen/2025kiso/index.htm",
+      "mediaType": "text/html",
+      "normalizedTextSha256": "d22e93131d69bb5e0e2f21ea1b1cc818ec1dbd9a0b8de8b54f74d937700c12a8",
+      "sha256": "5b1c39edc19e060ef7357b47e9e33873feece4cff13d74b709118c6628f950f1",
+      "status": 200,
+      "url": "https://www.nta.go.jp/users/gensen/2025kiso/index.htm"
+    },
+    "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm": {
+      "bytes": 201282,
+      "extractedCharacters": 91725,
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "108eb35590d8216de667347774d73e47d53c696349f66b111ce31645408bc1a1",
+      "sha256": "15ba8cc00d312807e6661515a1e830bd7a6308078b166af467af09c130f8d388",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm"
+    },
+    "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001821920251107002.htm": {
+      "bytes": 303979,
+      "extractedCharacters": 139579,
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001821920251107002.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "3b5d873ebd9270dc11dd017357e4ef09e6cdcabadebd573dd725c475b23e1817",
+      "sha256": "2bd39445fc5714b78a2125c8130de279feef713139defc620bb90b3a26a8f0d2",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/001821920251107002.htm"
+    },
+    "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm": {
+      "bytes": 115957,
+      "extractedCharacters": 50879,
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "dab7970e8ab4efeea4eca3acebf63a36c27a7622b6dbf19aa6383dd2919b6ba7",
+      "sha256": "58c9f3c3c55e4e105dfaab93cd6cd594dfd906f6cad5fc647ffec7e9bb5c007e",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm"
+    },
+    "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm": {
+      "bytes": 273163,
+      "extractedCharacters": 125112,
+      "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "554ae7803cc4a389567c42a702b8660a2489cc68a8153743a670a2c0dd8069a3",
+      "sha256": "126e5b416d399a2b3439d286b2fc084d1dee08851058f3e0277947bd96e9b023",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm": {
+      "bytes": 11756,
+      "extractedCharacters": 3343,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "4de466727ffde2ab5576c1048bfda767c4b1769d6a1567a6a4ae88c855f7e6b3",
+      "sha256": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm": {
+      "bytes": 7656,
+      "extractedCharacters": 847,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "e8ba9497c8f4358942eb668144e0ab4c23d30e7145de60f48163bd1cc622640d",
+      "sha256": "9323c5256c1431762334653e9b8cf8af2681c908d314b36a19950407bbcb247b",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm": {
+      "bytes": 10731,
+      "extractedCharacters": 1075,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "1f100d71219bacc7ea5a5b25293ff368f7a09ca64bae12b50582e5d6e47ab210",
+      "sha256": "195859cfc004efacce77bb06bb59f18f3443fc7738d8ea12590ade4ae321e4c5",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm": {
+      "bytes": 139917,
+      "extractedCharacters": 62639,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "6cb13a663ced371edbd3fcdc40e805665e7de418c897b3a318555ce3b9b24b3c",
+      "sha256": "22a72d8d575f11ed08cabb5466d4e572c1a9f8df360bfc5e57a3142f2526536d",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm": {
+      "bytes": 107173,
+      "extractedCharacters": 46981,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "3fcf7cce14f5f60aedca6dacd822533c45b4e31e42892d6c84ff9239bd0b8b22",
+      "sha256": "8c258b088ddccddeb73fd63b7d472d0181306bd5da168c3b8f350dc9bcc1cf22",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm": {
+      "bytes": 173438,
+      "extractedCharacters": 78590,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "611b7408c4f6a2eb2d3aa1e1a151730b9b3b9dbb8f2fc60ee438cac835a7a91a",
+      "sha256": "fca4b34f98458a9d17084533ee5fcd04174f9e44a3eb561d4989da40f91b7f12",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm": {
+      "bytes": 280934,
+      "extractedCharacters": 129545,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "d18c45e68264c6509bc897b40c207e2f93bf2a9d4d11ed9fb336cd3cbf2aac8b",
+      "sha256": "24ead85c4064bc399f9a7f017a3358a67f99616552647fc8d4b2bca6bce583ee",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm": {
+      "bytes": 88711,
+      "extractedCharacters": 38482,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "e19535e195bfced02c36afd7dce6b88bb94f557d5274791dc1e7a548c399ddb3",
+      "sha256": "f2c3bba8422b6971f10ac47d0ff07e6fac71fd141e26b75a678dabbe35cda07e",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm": {
+      "bytes": 231592,
+      "extractedCharacters": 106303,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "bd10dc40eff87162d51d4ae05f92a21d345c53189834bf61786b2f27b21a6bfd",
+      "sha256": "cd0c0c944e81327a034b426bf5b2f035923feed1f63ec53e3d1e21f893b0aaee",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm": {
+      "bytes": 12346,
+      "extractedCharacters": 2602,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "323b5d1fbdcf683c3c6127593c40dfe44ca4de8e86eeb44073ba97eedce3d6a3",
+      "sha256": "6eb129701270f263ea6e817b7505677b27b36eacedc05e297d59752cbce3efed",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm"
+    },
+    "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm": {
+      "bytes": 9612,
+      "extractedCharacters": 1147,
+      "finalURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm",
+      "mediaType": "text/html; charset=Shift_JIS",
+      "normalizedTextSha256": "8a0293a6112abf619e6e7a36703bbea1a7775c6e7a68f1d85858fa3ef312f8e4",
+      "sha256": "1206819ac3753290ef3a6fa95b70e541c0e157f0f6346a73fe1d5ec5b8747791",
+      "status": 200,
+      "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm"
+    }
+  },
+  "exactSpeechObservations": {
+    "121604575X00620241216_250": {
+      "bytes": 2085,
+      "characters": 441,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121604575X00620241216_250&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "35134f067e6692289dab594b9873d078662fefba2d6f99b81205f3c8bcbee3b4",
+      "sha256": "ab163912b2162c6c288445559ba01fb3e3eaf34457224e1239f6a8d1934443bf",
+      "speaker": "小泉進次郎",
+      "speechDate": "2024-12-16",
+      "speechID": "121604575X00620241216_250",
+      "status": 200,
+      "strippedTextSha256": "682cfdf0a4f277eb547a525fcab9100d102116ca3892e05a9f159e8a822c704a",
+      "textSha256": "682cfdf0a4f277eb547a525fcab9100d102116ca3892e05a9f159e8a822c704a",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121604575X00620241216_250&recordPacking=json"
+    },
+    "121704080X01120250418_209": {
+      "bytes": 3394,
+      "characters": 887,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121704080X01120250418_209&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "bc09f4c165759e9e50aac944001aab182476dfb77db0407a800f441f3f72f23a",
+      "sha256": "56781bfdb1523e87b8121dcbcd38384bd2602a3e391c2e47ef503b29cb21a2ab",
+      "speaker": "山岡達丸",
+      "speechDate": "2025-04-18",
+      "speechID": "121704080X01120250418_209",
+      "status": 200,
+      "strippedTextSha256": "13eac4e6a492425957519395f8ade226c807d328b052c78e0422f6bc56d04a54",
+      "textSha256": "13eac4e6a492425957519395f8ade226c807d328b052c78e0422f6bc56d04a54",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121704080X01120250418_209&recordPacking=json"
+    },
+    "121704376X00720250304_004": {
+      "bytes": 3293,
+      "characters": 858,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121704376X00720250304_004&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "8341c119e3b6a652feabcae81192223427fd758e665a18d955c9459dae2bc2ed",
+      "sha256": "98d80f55829d8f8d7de47cce697007b93fe25c59bd91da2bbc02866760815429",
+      "speaker": "後藤茂之",
+      "speechDate": "2025-03-04",
+      "speechID": "121704376X00720250304_004",
+      "status": 200,
+      "strippedTextSha256": "b44840fc7a1a23f30ab366af84f133ef86380b07826be1414ba7f40bd5c3237f",
+      "textSha256": "b44840fc7a1a23f30ab366af84f133ef86380b07826be1414ba7f40bd5c3237f",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121704376X00720250304_004&recordPacking=json"
+    },
+    "121704376X00720250304_107": {
+      "bytes": 3871,
+      "characters": 1052,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121704376X00720250304_107&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "96866fb972e0b9116cdf90962f3aab4aa510b2d028f7b8faf3cbd207e6b3fccd",
+      "sha256": "906824b28ebb86d79109de79417776458e861ff7f6e17cee1a6159287b19fef8",
+      "speaker": "赤羽一嘉",
+      "speechDate": "2025-03-04",
+      "speechID": "121704376X00720250304_107",
+      "status": 200,
+      "strippedTextSha256": "843f06742fe87e47a518bd79c4c8cea53b6a86e7734c0abe57ce23f5915dc90d",
+      "textSha256": "843f06742fe87e47a518bd79c4c8cea53b6a86e7734c0abe57ce23f5915dc90d",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121704376X00720250304_107&recordPacking=json"
+    },
+    "121704376X02320250528_172": {
+      "bytes": 1950,
+      "characters": 402,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121704376X02320250528_172&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "534728f064e877923f04e08f33903642bfd0d4421bdc444b759f154fb4454670",
+      "sha256": "96c4996d367bd0cf857e257846a7412a367aff7c7826faf2cb98ae1c6c78dbea",
+      "speaker": "斎藤アレックス",
+      "speechDate": "2025-05-28",
+      "speechID": "121704376X02320250528_172",
+      "status": 200,
+      "strippedTextSha256": "e729463128a6e0ce354d40c39acb8fb85543b87684928462deb640a9abebe390",
+      "textSha256": "e729463128a6e0ce354d40c39acb8fb85543b87684928462deb640a9abebe390",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121704376X02320250528_172&recordPacking=json"
+    },
+    "121704601X00620250304_006": {
+      "bytes": 2088,
+      "characters": 452,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121704601X00620250304_006&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "fc840391e9b33efacd75092f56540d29a888e6ed873b34166812c8ee2d26590a",
+      "sha256": "6243151815006c047cef2e05b4bea9fc2f6b64861ff8e7df06311c1db5a21b0e",
+      "speaker": "島尻安伊子",
+      "speechDate": "2025-03-04",
+      "speechID": "121704601X00620250304_006",
+      "status": 200,
+      "strippedTextSha256": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184",
+      "textSha256": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121704601X00620250304_006&recordPacking=json"
+    },
+    "121705124X01320250514_002": {
+      "bytes": 3404,
+      "characters": 898,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121705124X01320250514_002&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "3aa33b092823ca6455b51c88a28781e8744d653c0d8ab90b2c57f7eb150988b5",
+      "sha256": "1c04519361f75660144108471ef966cdb20c0a4f5698778b9bffd5c4de1f5de7",
+      "speaker": "高橋英明",
+      "speechDate": "2025-05-14",
+      "speechID": "121705124X01320250514_002",
+      "status": 200,
+      "strippedTextSha256": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+      "textSha256": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121705124X01320250514_002&recordPacking=json"
+    },
+    "121705206X01120250418_002": {
+      "bytes": 2429,
+      "characters": 567,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121705206X01120250418_002&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "1848231b2de4d805b7beeac4e75d99b912aec15b6c6bd67bc9e14ddb1284a68c",
+      "sha256": "9dff9e5b2941d3b681ad725029c88962478e716e753b63edb529942e6dccfbbf",
+      "speaker": "米山隆一",
+      "speechDate": "2025-04-18",
+      "speechID": "121705206X01120250418_002",
+      "status": 200,
+      "strippedTextSha256": "54ea7c05b11594d3cd56480fb37e9223faaf29e1e4b7ae49f563426eebbca58b",
+      "textSha256": "54ea7c05b11594d3cd56480fb37e9223faaf29e1e4b7ae49f563426eebbca58b",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121705206X01120250418_002&recordPacking=json"
+    },
+    "121705206X01120250418_020": {
+      "bytes": 3120,
+      "characters": 797,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121705206X01120250418_020&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "88e025ab0370b74ab78189a6bae9743c4fbc803f890888592e9b8b48424fab5a",
+      "sha256": "4d32c57f0e36edfc3a9d1faadc00d131a8f6e63eea53f54a8e3fd83c3f99eb3c",
+      "speaker": "米山隆一",
+      "speechDate": "2025-04-18",
+      "speechID": "121705206X01120250418_020",
+      "status": 200,
+      "strippedTextSha256": "b6d78ba6353084fd415850e488d50957ec11da4a354a5df402d595ebb8ba8c46",
+      "textSha256": "b6d78ba6353084fd415850e488d50957ec11da4a354a5df402d595ebb8ba8c46",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121705206X01120250418_020&recordPacking=json"
+    },
+    "121904260X00520251126_315": {
+      "bytes": 4495,
+      "characters": 1256,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121904260X00520251126_315&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "032ef00f7483e29078efc5f8a97708428f9be59d7d237065ae5de3b0cd33fa44",
+      "sha256": "43e06ba0880fb812361ee73f8e3131ceba5f4fb38160d94d6c85507bd195e703",
+      "speaker": "鬼木誠",
+      "speechDate": "2025-11-26",
+      "speechID": "121904260X00520251126_315",
+      "status": 200,
+      "strippedTextSha256": "7a3f43dd72fd9c0bc65205ba787d9e805cf027be4a651003d9c7e9d9139a719d",
+      "textSha256": "7a3f43dd72fd9c0bc65205ba787d9e805cf027be4a651003d9c7e9d9139a719d",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121904260X00520251126_315&recordPacking=json"
+    },
+    "121904260X00520251126_318": {
+      "bytes": 3682,
+      "characters": 982,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121904260X00520251126_318&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "17af09cc5afb6e3b00ed72e4b3b9eaa9752aabf28d8e7d297274e9fcda6558e6",
+      "sha256": "c56262a141babd6b67f654a0a8164621bf1ce4c494170316f7dcfd1ce3c60a6a",
+      "speaker": "岡野純子",
+      "speechDate": "2025-11-26",
+      "speechID": "121904260X00520251126_318",
+      "status": 200,
+      "strippedTextSha256": "48ca9fd9d183f17440856d0cb2581874a918761487bb9019b902db1cd4c52b7a",
+      "textSha256": "48ca9fd9d183f17440856d0cb2581874a918761487bb9019b902db1cd4c52b7a",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121904260X00520251126_318&recordPacking=json"
+    },
+    "121904376X00220251121_235": {
+      "bytes": 4468,
+      "characters": 1249,
+      "exactSpeechRetrieved": true,
+      "finalURL": "https://kokkai.ndl.go.jp/api/speech?speechID=121904376X00220251121_235&recordPacking=json",
+      "mediaType": "application/json;charset=UTF-8",
+      "normalizedTextSha256": "921da7c729c9b43e79a01c309212167be5ce43f1e9bf2ce76ce7f2553f0d4ac5",
+      "sha256": "e7174d9a4aaf331220dcf41ec7735fb7337d2ef57f4ca09ba3761f3c6b649a6b",
+      "speaker": "田中健",
+      "speechDate": "2025-11-21",
+      "speechID": "121904376X00220251121_235",
+      "status": 200,
+      "strippedTextSha256": "15d0de1041a41179938d3967cb95991f2a2407e477489a18a6b592154d4c8d90",
+      "textSha256": "15d0de1041a41179938d3967cb95991f2a2407e477489a18a6b592154d4c8d90",
+      "url": "https://kokkai.ndl.go.jp/api/speech?speechID=121904376X00220251121_235&recordPacking=json"
+    }
+  },
+  "rows": [
+    {
+      "causalCertification": "not-certified",
+      "changeId": "216-shu-6-disclosure",
+      "currentAssessment": "package-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121604575X00620241216_250",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121604575X00620241216/250",
+          "textSha256": "682cfdf0a4f277eb547a525fcab9100d102116ca3892e05a9f159e8a822c704a"
+        }
+      ],
+      "finding": "提出者は各党協議、透明性確保、会期内成立の観点から修正を説明する。",
+      "independentHumanReview": false,
+      "limit": "個別の交渉経緯や全会派の動機を認定しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-9eada3b902ca14233d525cf5455272a3",
+      "locator": "121604575X00620241216_250",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm",
+      "registeredURLObservation": {
+        "bytes": 201282,
+        "extractedCharacters": 91725,
+        "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "108eb35590d8216de667347774d73e47d53c696349f66b111ce31645408bc1a1",
+        "sha256": "15ba8cc00d312807e6661515a1e830bd7a6308078b166af467af09c130f8d388",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "216-political-reason",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "216-shu-6-payment",
+      "currentAssessment": "package-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121604575X00620241216_250",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121604575X00620241216/250",
+          "textSha256": "682cfdf0a4f277eb547a525fcab9100d102116ca3892e05a9f159e8a822c704a"
+        }
+      ],
+      "finding": "250番発言は、透明性向上と会期内成立を修正案全体の目的とし、渡し切り禁止規定の削除を列挙する。",
+      "independentHumanReview": false,
+      "limit": "この発言だけでは別法による重複解消という具体的因果を説明していない。禁止そのものの撤廃と解釈しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-8a04d114bed249294531a50590ab29db",
+      "locator": "121604575X00620241216_250",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm",
+      "registeredURLObservation": {
+        "bytes": 201282,
+        "extractedCharacters": 91725,
+        "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "108eb35590d8216de667347774d73e47d53c696349f66b111ce31645408bc1a1",
+        "sha256": "15ba8cc00d312807e6661515a1e830bd7a6308078b166af467af09c130f8d388",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/034321620241216006.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "216-political-reason",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-basic-deduction",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "b44840fc7a1a23f30ab366af84f133ef86380b07826be1414ba7f40bd5c3237f",
+              "sourceId": "C-tax-goto-004"
+            }
+          ],
+          "speechID": "121704376X00720250304_004",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704376X00720250304/4",
+          "textSha256": "b44840fc7a1a23f30ab366af84f133ef86380b07826be1414ba7f40bd5c3237f"
+        },
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "843f06742fe87e47a518bd79c4c8cea53b6a86e7734c0abe57ce23f5915dc90d",
+              "sourceId": "g-217-kaku-1-basic-deduction"
+            }
+          ],
+          "speechID": "121704376X00720250304_107",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704376X00720250304/107",
+          "textSha256": "843f06742fe87e47a518bd79c4c8cea53b6a86e7734c0abe57ce23f5915dc90d"
+        }
+      ],
+      "finding": "提出者の基礎控除の見直し・低所得者への配慮と課税最低限の説明。",
+      "independentHumanReview": false,
+      "limit": "各所得区分の額、適用年数の個々の選択理由を全て説明するものではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-35b9e1ddc451e234f2db6da6a512beb9",
+      "locator": "121704376X00720250304_004;121704376X00720250304_107",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm",
+      "registeredURLObservation": {
+        "bytes": 115957,
+        "extractedCharacters": 50879,
+        "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "dab7970e8ab4efeea4eca3acebf63a36c27a7622b6dbf19aa6383dd2919b6ba7",
+        "sha256": "58c9f3c3c55e4e105dfaab93cd6cd594dfd906f6cad5fc647ffec7e9bb5c007e",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "tax-sponsor-20250304",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-funding-review",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "改正後の解説として当面の財源と翌年度税制・予算への対応を説明する。",
+      "independentHumanReview": false,
+      "limit": "採択時の発言でなく、期限の個別選択理由は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-c4c6b1ca18ff94c1e151fbb2068bf14c",
+      "locator": "財務省『ファイナンス』2025年5月・第2節(2)",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html",
+      "registeredURLObservation": {
+        "bytes": 47046,
+        "extractedCharacters": 9949,
+        "finalURL": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "5a0a90d81aea0e37e487821312cb3afa3a0a3a7315941842bca1737c79c7c731",
+        "sha256": "6aaf85f13abca5841c9dfcc2822ce03fd1851a93bb8f374b6d9fd03cee8f0485",
+        "status": 200,
+        "url": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "R6-tax-mof",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-pension-withholding",
+      "currentAssessment": "description-only",
+      "displayReview": "公式HTML本文を直接表示し改正概要1(2)を確認",
+      "exactSpeechAlternatives": [],
+      "finding": "基礎控除額改正に伴い、翌年以後の源泉徴収税額表及び公的年金の控除額を改めることを説明。具体額・適用日の立法上の選択理由までは示さない。",
+      "independentHumanReview": false,
+      "limit": "公式ページの索引表示を再確認したが、生HTTP応答・保存引用の文字列照合は未確認。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-0ff3fd5c8ba27b790fd70d9b6e462f08",
+      "locator": "改正の概要 1(2)・令和7年分の年末調整における留意事項",
+      "previousAssessment": "description-only",
+      "registeredSourceURL": "https://www.nta.go.jp/users/gensen/2025kiso/index.htm",
+      "registeredURLObservation": {
+        "bytes": 22581,
+        "extractedCharacters": 4187,
+        "finalURL": "https://www.nta.go.jp/users/gensen/2025kiso/index.htm",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "d22e93131d69bb5e0e2f21ea1b1cc818ec1dbd9a0b8de8b54f74d937700c12a8",
+        "sha256": "5b1c39edc19e060ef7357b47e9e33873feece4cff13d74b709118c6628f950f1",
+        "status": 200,
+        "url": "https://www.nta.go.jp/users/gensen/2025kiso/index.htm"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "C4-nta-pension",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-pension-withholding",
+      "currentAssessment": "description-only",
+      "exactSpeechAlternatives": [],
+      "finding": "年金源泉徴収の改正後の取扱いを案内する。",
+      "independentHumanReview": false,
+      "limit": "採択動機の説明ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-64932b4689db3c2c38769863f0dc82ee",
+      "locator": "日本年金機構 2025年6月4日案内",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html",
+      "registeredURLObservation": {
+        "bytes": 32052,
+        "extractedCharacters": 4047,
+        "finalURL": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "d572f6cd514e473a21747b335f646ef2c7bab52ec53f3edfd79a9f9827b46a18",
+        "sha256": "bdf5013ffbdfc14fc63744595d73c0dc858734926e6ebe2fdcd12529c84174d0",
+        "status": 200,
+        "url": "https://www.nenkin.go.jp/oshirase/taisetu/2025/202506/0604.html"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "C6-nenkin-20250604",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-pension-withholding",
+      "currentAssessment": "description-only",
+      "displayReview": "公式31頁PDFを表示しPDF第5頁の紙面3頁を画像で確認",
+      "exactSpeechAlternatives": [],
+      "finding": "公的年金の源泉徴収に用いる控除額の計算と2025年12月の精算を説明。成立後の実施説明であり個々の金額・期日の採択理由の証明ではない。",
+      "independentHumanReview": false,
+      "limit": "該当ページを画像で再確認。全31頁の意味査読・生原本ハッシュは未確認。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-6d4f424bffb0eb24fc07ba700985a9b2",
+      "locator": "2025-05-30版、紙面3頁（PDF第5頁）1-2、3項",
+      "previousAssessment": "description-only",
+      "registeredSourceURL": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf#page=5",
+      "registeredURLObservation": {
+        "bytes": 1254127,
+        "extractedCharacters": 31881,
+        "finalURL": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf",
+        "mediaType": "application/pdf",
+        "normalizedTextSha256": "234462c79719e90946ea2700558f9f3bc4c2caa843ce5b5e4197be00df8bc7d6",
+        "pages": 31,
+        "sha256": "af377dfb7700cb28a8c328bdb83916b148e9ff24bf2064e2be35c76bb793805b",
+        "status": 200,
+        "url": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "C6-nta-pension-qa-20250530",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-tax-review",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [],
+      "finding": "物価上昇による実質負担の変化を考慮し、源泉徴収事務負担にも配慮するという明示的な政策目的。",
+      "independentHumanReview": false,
+      "limit": "目的記述と全会派の動機・実際の効果を区別する。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-9717091a823ad2f62664c5bc4675a0b9",
+      "locator": "衆議院修正案概要 第2・1",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm",
+      "registeredURLObservation": {
+        "bytes": 9612,
+        "extractedCharacters": 1147,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "8a0293a6112abf619e6e7a36703bbea1a7775c6e7a68f1d85858fa3ef312f8e4",
+        "sha256": "1206819ac3753290ef3a6fa95b70e541c0e157f0f6346a73fe1d5ec5b8747791",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "R6-tax-adopted-summary",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-tax-review",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "物価上昇を踏まえた控除見直しの制度的背景を説明する。",
+      "independentHumanReview": false,
+      "limit": "成立後の解説であり当時の個別協議を示さない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-45ec68a86cdc22a286921a89c995b81d",
+      "locator": "財務省『ファイナンス』2025年5月・改正解説",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html",
+      "registeredURLObservation": {
+        "bytes": 47046,
+        "extractedCharacters": 9949,
+        "finalURL": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "5a0a90d81aea0e37e487821312cb3afa3a0a3a7315941842bca1737c79c7c731",
+        "sha256": "6aaf85f13abca5841c9dfcc2822ce03fd1851a93bb8f374b6d9fd03cee8f0485",
+        "status": 200,
+        "url": "https://www.mof.go.jp/public_relations/finance/202505/202505c.html"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "R6-tax-mof",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-1-tax-review",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [],
+      "finding": "物価上昇と実質的な租税負担の変化を考慮する見直しの目的を規定する。",
+      "independentHumanReview": false,
+      "limit": "法文上の目的であり、個々の政治主体の因果的動機は別。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-4d61a459b72f3ae9877856c23b7f3f6f",
+      "locator": "採択修正案 附則第81条第2項",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+      "registeredURLObservation": {
+        "bytes": 11756,
+        "extractedCharacters": 3343,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "4de466727ffde2ab5576c1048bfda767c4b1769d6a1567a6a4ae88c855f7e6b3",
+        "sha256": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "tax-amend",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-21-care",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121904260X00520251126_315",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121904260X00520251126/315",
+          "textSha256": "7a3f43dd72fd9c0bc65205ba787d9e805cf027be4a651003d9c7e9d9139a719d"
+        }
+      ],
+      "finding": "介護職の賃金・負担、人材確保、サービスの質に配慮する必要性を共同修正案の趣旨として説明する。",
+      "independentHumanReview": false,
+      "limit": "具体的な賃上げ額、財源、時期の決定理由までは認定しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-240fb9c8ab40849040402523765177c0",
+      "locator": "121904260X00520251126_315",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+      "registeredURLObservation": {
+        "bytes": 273163,
+        "extractedCharacters": 125112,
+        "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "554ae7803cc4a389567c42a702b8660a2489cc68a8153743a670a2c0dd8069a3",
+        "sha256": "126e5b416d399a2b3439d286b2fc084d1dee08851058f3e0277947bd96e9b023",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "review-medical-care-20251126",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-21-ehr",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "電子カルテ普及の現状と五年程度での普及目標という政策的背景を示す。",
+      "independentHumanReview": false,
+      "limit": "個別の期限選択・署名原本・採択理由の証明ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-e1f3f766c267a717be03bad075f8fa60",
+      "locator": "日本維新の会 政策ページ・2025年三党合意関連資料",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/",
+      "registeredURLObservation": {
+        "bytes": 112199,
+        "extractedCharacters": 25618,
+        "finalURL": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "6a7e2407cc30a140daee3b41a7c671a4471d11bbd54fd613d8ccfc1a7209cc4b",
+        "sha256": "9f68ca7c6fb4fb0770106d4306ad260ac78e88300093e39579b3637718078532",
+        "status": 200,
+        "url": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "A3-medical-three-party-agreement",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-21-ehr",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "電子カルテの標準化、クラウド利用、相互運用性をめぐる技術的背景を示す。",
+      "independentHumanReview": false,
+      "limit": "2025年修正の直接の理由や期限選択ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-ba3af7a6ab4c028f8f5d698f98cf778b",
+      "locator": "厚生労働省 2023年11月27日検討会議事録",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.mhlw.go.jp/stf/newpage_37081.html",
+      "registeredURLObservation": {
+        "bytes": 135958,
+        "extractedCharacters": 31809,
+        "finalURL": "https://www.mhlw.go.jp/stf/newpage_37081.html",
+        "mediaType": "text/html; charset=UTF-8",
+        "normalizedTextSha256": "1166a64c74b9672e8e4bab146df11e4a3268381724e3fc7697c848789d0e0f32",
+        "sha256": "7e17bbacbe29b344b885431e4ef71b167c444f85818f3f4a86605b227ebd6f19",
+        "status": 200,
+        "url": "https://www.mhlw.go.jp/stf/newpage_37081.html"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "C2R-ehr-mhlw-20231127",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-21-ehr",
+      "currentAssessment": "description-only",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121904260X00520251126_315",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121904260X00520251126/315",
+          "textSha256": "7a3f43dd72fd9c0bc65205ba787d9e805cf027be4a651003d9c7e9d9139a719d"
+        }
+      ],
+      "finding": "共同修正案の電子カルテ普及目標と技術活用の規定内容を説明する。",
+      "independentHumanReview": false,
+      "limit": "なぜその期限・数値なのかを独立に説明していない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-d2bc58347210c6cdf57fd975512b7d7f",
+      "locator": "121904260X00520251126_315",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+      "registeredURLObservation": {
+        "bytes": 273163,
+        "extractedCharacters": 125112,
+        "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "554ae7803cc4a389567c42a702b8660a2489cc68a8153743a670a2c0dd8069a3",
+        "sha256": "126e5b416d399a2b3439d286b2fc084d1dee08851058f3e0277947bd96e9b023",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "review-medical-ehr-20251126",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-21-insurers",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121904260X00520251126_315",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121904260X00520251126/315",
+          "textSha256": "7a3f43dd72fd9c0bc65205ba787d9e805cf027be4a651003d9c7e9d9139a719d"
+        },
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121904260X00520251126_318",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121904260X00520251126/318",
+          "textSha256": "48ca9fd9d183f17440856d0cb2581874a918761487bb9019b902db1cd4c52b7a"
+        }
+      ],
+      "finding": "提出者の制度内容説明と賛成討論の保険者の納得・透明性の観点を区別して確認する。",
+      "independentHumanReview": false,
+      "limit": "賛成討論を提出者の個別理由に置き換えない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-552dab734b8de44a7a6b4b6ae98e1195",
+      "locator": "121904260X00520251126_315;121904260X00520251126_318",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+      "registeredURLObservation": {
+        "bytes": 273163,
+        "extractedCharacters": 125112,
+        "finalURL": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "554ae7803cc4a389567c42a702b8660a2489cc68a8153743a670a2c0dd8069a3",
+        "sha256": "126e5b416d399a2b3439d286b2fc084d1dee08851058f3e0277947bd96e9b023",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "review-medical-insurer-20251126",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-3-repayment",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184",
+              "sourceId": "C-allocation-shimajiri-006"
+            },
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184",
+              "sourceId": "g-217-kaku-3-repayment"
+            }
+          ],
+          "speechID": "121704601X00620250304_006",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704601X00620250304/6",
+          "textSha256": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184"
+        }
+      ],
+      "finding": "地方交付税の減収見込みを補うため、特別会計の借入金償還額を調整する趣旨を説明する。",
+      "independentHumanReview": false,
+      "limit": "見込み額は確定実績でなく、他の手段との比較は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-2e9dc8f33c6ae7030ee0f5384dc5ee53",
+      "locator": "121704601X00620250304_006",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm",
+      "registeredURLObservation": {
+        "bytes": 107173,
+        "extractedCharacters": 46981,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "3fcf7cce14f5f60aedca6dacd822533c45b4e31e42892d6c84ff9239bd0b8b22",
+        "sha256": "8c258b088ddccddeb73fd63b7d472d0181306bd5da168c3b8f350dc9bcc1cf22",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "audit-grant-speech",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-3-repayment-period",
+      "currentAssessment": "package-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184",
+              "sourceId": "C-allocation-shimajiri-006"
+            },
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184",
+              "sourceId": "g-217-kaku-3-repayment-period"
+            }
+          ],
+          "speechID": "121704601X00620250304_006",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704601X00620250304/6",
+          "textSha256": "dd13e47a730b1cb19641c936e830ae09536814abd1b10f17125497e932af6184"
+        }
+      ],
+      "finding": "減収補填と償還額・期間の変更を一体で説明する。",
+      "independentHumanReview": false,
+      "limit": "特定年度まで延長することの独立した選択理由は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-03905620443268325bb180ac0b189f0c",
+      "locator": "121704601X00620250304_006",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm",
+      "registeredURLObservation": {
+        "bytes": 107173,
+        "extractedCharacters": 46981,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "3fcf7cce14f5f60aedca6dacd822533c45b4e31e42892d6c84ff9239bd0b8b22",
+        "sha256": "8c258b088ddccddeb73fd63b7d472d0181306bd5da168c3b8f350dc9bcc1cf22",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "audit-grant-speech",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-30-personal-information",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "54ea7c05b11594d3cd56480fb37e9223faaf29e1e4b7ae49f563426eebbca58b",
+              "sourceId": "g-217-kaku-30-personal-information"
+            }
+          ],
+          "speechID": "121705206X01120250418_002",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121705206X01120250418/2",
+          "textSha256": "54ea7c05b11594d3cd56480fb37e9223faaf29e1e4b7ae49f563426eebbca58b"
+        },
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "b6d78ba6353084fd415850e488d50957ec11da4a354a5df402d595ebb8ba8c46",
+              "sourceId": "C-criminal-yoneyama-020"
+            }
+          ],
+          "speechID": "121705206X01120250418_020",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121705206X01120250418/20",
+          "textSha256": "b6d78ba6353084fd415850e488d50957ec11da4a354a5df402d595ebb8ba8c46"
+        }
+      ],
+      "finding": "デジタル社会における個人情報保護と、事件との関連性に配慮する必要性を説明する。",
+      "independentHumanReview": false,
+      "limit": "絶対的禁止や実際の保護効果の認定ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-33fe4345310438c85f49c94804d45bdd",
+      "locator": "121705206X01120250418_002;121705206X01120250418_020",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm",
+      "registeredURLObservation": {
+        "bytes": 139917,
+        "extractedCharacters": 62639,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "6cb13a663ced371edbd3fcdc40e805665e7de418c897b3a318555ce3b9b24b3c",
+        "sha256": "22a72d8d575f11ed08cabb5466d4e572c1a9f8df360bfc5e57a3142f2526536d",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000421720250418011.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "review-criminal-20250418",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-32-review-time",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "先行修正案の撤回と共同修正案の可決という手続を確認する。",
+      "independentHumanReview": false,
+      "limit": "撤回案の説明を採択案の三年という期限の理由に転用しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-0657a70386bf41fd60b2b2abd4cf86f8",
+      "locator": "衆議院審議経過・2025年4月24日",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm",
+      "registeredURLObservation": {
+        "bytes": 10731,
+        "extractedCharacters": 1075,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "1f100d71219bacc7ea5a5b25293ff368f7a09ca64bae12b50582e5d6e47ab210",
+        "sha256": "195859cfc004efacce77bb06bb59f18f3443fc7738d8ea12590ade4ae321e4c5",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_iinkai.nsf/html/gianrireki/217_217_kakuho_32.htm"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "C6-shugiin-217-32-proceedings",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-39-review-scope",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121704376X02320250528_172",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/172",
+          "textSha256": "e729463128a6e0ce354d40c39acb8fb85543b87684928462deb640a9abebe390"
+        }
+      ],
+      "finding": "規制対象が広がる懸念を踏まえ、リスクに応じた検討を求める趣旨を確認する。",
+      "independentHumanReview": false,
+      "limit": "実際のリスク評価結果や規制の効果を認定しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-0fd4330541a3d5d9e89f1c1083dcdaa2",
+      "locator": "121704376X02320250528_172",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm",
+      "registeredURLObservation": {
+        "bytes": 173438,
+        "extractedCharacters": 78590,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "611b7408c4f6a2eb2d3aa1e1a151730b9b3b9dbb8f2fc60ee438cac835a7a91a",
+        "sha256": "fca4b34f98458a9d17084533ee5fcd04174f9e44a3eb561d4989da40f91b7f12",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "minutes-217-kaku-39-review-time",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-39-review-time",
+      "currentAssessment": "package-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [],
+          "speechID": "121704376X02320250528_172",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704376X02320250528/172",
+          "textSha256": "e729463128a6e0ce354d40c39acb8fb85543b87684928462deb640a9abebe390"
+        }
+      ],
+      "finding": "規制範囲と検討規定を組み合わせた修正の説明に対応する。",
+      "independentHumanReview": false,
+      "limit": "三年という数字の独立した根拠は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-ab6f8596d1ce9586ee5c3d4501101353",
+      "locator": "121704376X02320250528_172",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm",
+      "registeredURLObservation": {
+        "bytes": 173438,
+        "extractedCharacters": 78590,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "611b7408c4f6a2eb2d3aa1e1a151730b9b3b9dbb8f2fc60ee438cac835a7a91a",
+        "sha256": "fca4b34f98458a9d17084533ee5fcd04174f9e44a3eb561d4989da40f91b7f12",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250528023.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "minutes-217-kaku-39-review-time",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-48-start-date",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "13eac4e6a492425957519395f8ade226c807d328b052c78e0422f6bc56d04a54",
+              "sourceId": "C-subcontract-yamaoka-209"
+            },
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "13eac4e6a492425957519395f8ade226c807d328b052c78e0422f6bc56d04a54",
+              "sourceId": "g-217-kaku-48-start-date"
+            }
+          ],
+          "speechID": "121704080X01120250418_209",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121704080X01120250418/209",
+          "textSha256": "13eac4e6a492425957519395f8ade226c807d328b052c78e0422f6bc56d04a54"
+        }
+      ],
+      "finding": "春季賃金交渉、価格交渉の予見可能性を踏まえて施行日を明確化する趣旨を説明する。",
+      "independentHumanReview": false,
+      "limit": "実際に賃上げ・価格転嫁が改善したという実証ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-ee0546e2d6ce7a9a32a6ea36d785e30f",
+      "locator": "121704080X01120250418_209",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm",
+      "registeredURLObservation": {
+        "bytes": 231592,
+        "extractedCharacters": 106303,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "bd10dc40eff87162d51d4ae05f92a21d345c53189834bf61786b2f27b21a6bfd",
+        "sha256": "cd0c0c944e81327a034b426bf5b2f035923feed1f63ec53e3d1e21f893b0aaee",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009821720250418011.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "audit-contract-speech",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-9-class-size",
+      "currentAssessment": "package-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "package-explanation",
+              "hashMatches": true,
+              "priorHash": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+              "sourceId": "C-teacher-takahashi-002"
+            },
+            {
+              "assessment": "package-explanation",
+              "hashMatches": true,
+              "priorHash": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+              "sourceId": "g-217-kaku-9-class-size"
+            }
+          ],
+          "speechID": "121705124X01320250514_002",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+          "textSha256": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478"
+        }
+      ],
+      "finding": "学級規模と勤務時間を含む大臣合意の内容の法定化という修正全体の趣旨を説明する。",
+      "independentHumanReview": false,
+      "limit": "学級規模の数値の独立理由は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-e042572b5148b1aff168514188de85b1",
+      "locator": "121705124X01320250514_002",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+      "registeredURLObservation": {
+        "bytes": 88711,
+        "extractedCharacters": 38482,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "e19535e195bfced02c36afd7dce6b88bb94f557d5274791dc1e7a548c399ddb3",
+        "sha256": "f2c3bba8422b6971f10ac47d0ff07e6fac71fd141e26b75a678dabbe35cda07e",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "audit-education-speech",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-9-management",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+              "sourceId": "C-teacher-takahashi-002"
+            }
+          ],
+          "speechID": "121705124X01320250514_002",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+          "textSha256": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478"
+        }
+      ],
+      "finding": "教職員の業務改善における管理職の役割を個別の措置として説明する。",
+      "independentHumanReview": false,
+      "limit": "実際の勤務時間削減効果は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-c9dd6bd1318e349a9c7f867c72fe4fc5",
+      "locator": "121705124X01320250514_002",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+      "registeredURLObservation": {
+        "bytes": 88711,
+        "extractedCharacters": 38482,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "e19535e195bfced02c36afd7dce6b88bb94f557d5274791dc1e7a548c399ddb3",
+        "sha256": "f2c3bba8422b6971f10ac47d0ff07e6fac71fd141e26b75a678dabbe35cda07e",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "audit-teacher-management",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "217-kaku-9-working-hours",
+      "currentAssessment": "package-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "package-explanation",
+              "hashMatches": true,
+              "priorHash": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+              "sourceId": "C-teacher-takahashi-002"
+            },
+            {
+              "assessment": "package-explanation",
+              "hashMatches": true,
+              "priorHash": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478",
+              "sourceId": "g-217-kaku-9-working-hours"
+            }
+          ],
+          "speechID": "121705124X01320250514_002",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121705124X01320250514/2",
+          "textSha256": "61f15783e82004facf6d0412bf5d2930168080aa43169ae871fdebc89c5c9478"
+        }
+      ],
+      "finding": "大臣合意の勤務時間目標を含む修正全体の法定化の趣旨を説明する。",
+      "independentHumanReview": false,
+      "limit": "個々の目標値・期限の独立選択理由は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-563715673ff1e4288fcdb470f7f38755",
+      "locator": "121705124X01320250514_002",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+      "registeredURLObservation": {
+        "bytes": 88711,
+        "extractedCharacters": 38482,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "e19535e195bfced02c36afd7dce6b88bb94f557d5274791dc1e7a548c399ddb3",
+        "sha256": "f2c3bba8422b6971f10ac47d0ff07e6fac71fd141e26b75a678dabbe35cda07e",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009621720250514013.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "audit-education-speech",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "A-216-shu-6-staged-repeal",
+      "currentAssessment": "description-only",
+      "exactSpeechAlternatives": [],
+      "finding": "別法の規定と施行日の内容を確認する。",
+      "independentHumanReview": false,
+      "limit": "別法との日程の関係を個別修正理由と同一視しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-2444448edc7a3890a6b1600f224b3c5c",
+      "locator": "令和7年法律第1号・第8条の2の2等、附則",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm",
+      "registeredURLObservation": {
+        "bytes": 7656,
+        "extractedCharacters": 847,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "e8ba9497c8f4358942eb668144e0ab4c23d30e7145de60f48163bd1cc622640d",
+        "sha256": "9323c5256c1431762334653e9b8cf8af2681c908d314b36a19950407bbcb247b",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "F-216-law-1",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-213-衆法-13-3",
+      "currentAssessment": "context-only",
+      "displayReview": "公式署名入り合意書の全1頁を画像確認",
+      "exactSpeechAlternatives": [],
+      "finding": "政治資金の透明性向上という合意全体の目的と、政党から政治家個人への寄附に関する例外廃止を明示。1年間の経過措置の理由は記載されない。",
+      "independentHumanReview": false,
+      "limit": "全1頁の画像を直接確認。生PDFハッシュ未取得。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-04266520043a3ae6dec00e22b1f7e962",
+      "locator": "2024-05-31 署名入り 政治資金制度改革に向けた合意事項 第2項",
+      "previousAssessment": "context-only",
+      "registeredSourceURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+      "registeredURLObservation": {
+        "bytes": 54915,
+        "extractedCharacters": 0,
+        "finalURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+        "mediaType": "application/pdf",
+        "normalizedTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "pages": 1,
+        "sha256": "704ba65cb8c13b17321cb0fa379e349341a6a4a85aa8c918570d212d77008095",
+        "status": 200,
+        "url": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "A3-politics-agreement-0531",
+      "wholeRegisteredDocumentSemanticReview": true
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-213-衆法-13-5",
+      "currentAssessment": "package-explanation",
+      "displayReview": "公式署名入り合意書の全1頁を画像確認",
+      "exactSpeechAlternatives": [],
+      "finding": "透明性向上を目指す合意全体に年間上限と10年経過後の資料公開が含まれる。10年という具体的期間の選択理由や政策効果はこの資料だけで判定できない。",
+      "independentHumanReview": false,
+      "limit": "全1頁の画像を直接確認。生PDFハッシュ未取得。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-119320c714220d8be122c514b0c24b5a",
+      "locator": "2024-05-31 署名入り 政治資金制度改革に向けた合意事項 第2項",
+      "previousAssessment": "package-explanation",
+      "registeredSourceURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+      "registeredURLObservation": {
+        "bytes": 54915,
+        "extractedCharacters": 0,
+        "finalURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+        "mediaType": "application/pdf",
+        "normalizedTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "pages": 1,
+        "sha256": "704ba65cb8c13b17321cb0fa379e349341a6a4a85aa8c918570d212d77008095",
+        "status": 200,
+        "url": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "A3-politics-agreement-0531",
+      "wholeRegisteredDocumentSemanticReview": true
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-213-閣法-59-4",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "周知、社会保障、安全な就労等の関連する政策課題を示す。",
+      "independentHumanReview": false,
+      "limit": "附帯決議は法本文ではなく採択理由の直接説明でもない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-bc0ef55d5ea7c1105e54e14bb59b6048",
+      "locator": "衆議院法務委員会附帯決議・1、2、14項",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm",
+      "registeredURLObservation": {
+        "bytes": 12346,
+        "extractedCharacters": 2602,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "323b5d1fbdcf683c3c6127593c40dfe44ca4de8e86eeb44073ba97eedce3d6a3",
+        "sha256": "6eb129701270f263ea6e817b7505677b27b36eacedc05e297d59752cbce3efed",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Futai/houmu55BD0FDAF85ACD3249258B23001F6EEC.htm"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "R5-labor-futai",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "additionalPrimarySource": {
+        "claim": "段階的補助金拡充と流通混乱防止という実施目的。日付選択の固有理由は別。",
+        "locator": "12頁（PDF第13頁）",
+        "notSameDocument": true,
+        "retrieval": {
+          "status": 403,
+          "url": "https://www.hkd.meti.go.jp/hokno/20251204/data01.pdf"
+        },
+        "url": "https://www.hkd.meti.go.jp/hokno/20251204/data01.pdf"
+      },
+      "causalCertification": "not-certified",
+      "changeId": "added-218-衆法-1-1",
+      "currentAssessment": "context-only",
+      "displayReview": "公式検索収録の関連冒頭発言を確認。直接ページ表示は失敗",
+      "exactSpeechAlternatives": [],
+      "finding": "六党合意の日程と、急な価格変動による流通混乱を抑える補助金の段階的引上げを説明。廃止日それ自体の比較選択理由は明示しない。",
+      "independentHumanReview": false,
+      "limit": "公式サイトの索引表示による確認。直接HTTP取得は未確認。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-10c5e49dd6e470b0359b6c41bc825472",
+      "locator": "2025-11-07 冒頭発言 ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充",
+      "previousAssessment": "context-only",
+      "registeredSourceURL": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "registeredURLObservation": {
+        "status": 403,
+        "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "C6-meti-20251107",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-218-衆法-1-1",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "15d0de1041a41179938d3967cb95991f2a2407e477489a18a6b592154d4c8d90",
+              "sourceId": "C-fuel-tanaka-235"
+            }
+          ],
+          "speechID": "121904376X00220251121_235",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121904376X00220251121/235",
+          "textSha256": "15d0de1041a41179938d3967cb95991f2a2407e477489a18a6b592154d4c8d90"
+        }
+      ],
+      "finding": "六党協議の合意を踏まえて廃止日を規定する趣旨を説明する。",
+      "independentHumanReview": false,
+      "limit": "具体的日付の独立選択理由や政策効果は未認定。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-34ae1022cea92bd7b1d6ae100b36599c",
+      "locator": "121904376X00220251121_235",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm",
+      "registeredURLObservation": {
+        "bytes": 280934,
+        "extractedCharacters": 129545,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "d18c45e68264c6509bc897b40c207e2f93bf2a9d4d11ed9fb336cd3cbf2aac8b",
+        "sha256": "24ead85c4064bc399f9a7f017a3358a67f99616552647fc8d4b2bca6bce583ee",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "followup-fuel",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-218-衆法-1-3",
+      "currentAssessment": "individual-explanation",
+      "exactSpeechAlternatives": [
+        {
+          "exactSpeechRetrieved": true,
+          "sameChangePriorFullReview": [
+            {
+              "assessment": "individual-explanation",
+              "hashMatches": true,
+              "priorHash": "15d0de1041a41179938d3967cb95991f2a2407e477489a18a6b592154d4c8d90",
+              "sourceId": "C-fuel-tanaka-235"
+            }
+          ],
+          "speechID": "121904376X00220251121_235",
+          "speechURL": "https://kokkai.ndl.go.jp/txt/121904376X00220251121/235",
+          "textSha256": "15d0de1041a41179938d3967cb95991f2a2407e477489a18a6b592154d4c8d90"
+        }
+      ],
+      "finding": "軽油をめぐる流通・財政上の課題を踏まえた段階的な対応を説明する。",
+      "independentHumanReview": false,
+      "limit": "この規定のみで軽油引取税の廃止が成立したと扱わない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-b242bb15b649a724b004ff778f62d73b",
+      "locator": "121904376X00220251121_235",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm",
+      "registeredURLObservation": {
+        "bytes": 280934,
+        "extractedCharacters": 129545,
+        "finalURL": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm",
+        "mediaType": "text/html; charset=Shift_JIS",
+        "normalizedTextSha256": "d18c45e68264c6509bc897b40c207e2f93bf2a9d4d11ed9fb336cd3cbf2aac8b",
+        "sha256": "24ead85c4064bc399f9a7f017a3358a67f99616552647fc8d4b2bca6bce583ee",
+        "status": 200,
+        "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521920251121002.htm"
+      },
+      "reviewScope": "specific relevant complete speech where retrieved; prior source-specific judgment retained except explicit correction; not the whole meeting",
+      "sourceId": "followup-fuel",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "additionalPrimarySource": {
+        "locator": "全3頁、第4項と署名欄",
+        "retrieval": {
+          "agreementMarkersPresent": true,
+          "bytes": 206244,
+          "extractedCharacters": 1370,
+          "finalURL": "https://storage2.jimin.jp/pdf/news/information/211748.pdf",
+          "mediaType": "application/pdf",
+          "normalizedTextSha256": "df5e34b06a0cd4e43b18aecd431e6e4edf18a11d88f91d185a3f5a5996e48ab1",
+          "pages": 3,
+          "sha256": "1604be1efb8cffceacb146bbac63871c478285f36100687e35386993126a3025",
+          "status": 200,
+          "url": "https://storage2.jimin.jp/pdf/news/information/211748.pdf"
+        },
+        "url": "https://storage2.jimin.jp/pdf/news/information/211748.pdf",
+        "wholeAgreementImageReview": true
+      },
+      "causalCertification": "not-certified",
+      "changeId": "added-218-衆法-1-4",
+      "currentAssessment": "context-only",
+      "displayReview": "党報告本文を直接表示。リンクされた署名入り合意書の全3頁を画像で確認",
+      "exactSpeechAlternatives": [],
+      "finding": "党報告の本文とリンク先の署名入り六党合意書第4項を確認。財源の三方針を附則に盛り込む合意で、地方財政措置、暫定的な財源対応も明記。",
+      "independentHumanReview": false,
+      "limit": "期限の個別選択理由や原案の即時全額補填規定を削除した固有理由は認定しない。別の一次資料での補強であり、元報告の発言者と合意書の主体を同一視しない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-0567449685a0959ff7fdaa8793de44b9",
+      "locator": "自由民主党 2025年11月6日合意報道",
+      "previousAssessment": "not-reviewed",
+      "registeredSourceURL": "https://www.jimin.jp/news/information/211748.html",
+      "registeredURLObservation": {
+        "bytes": 61319,
+        "extractedCharacters": 2359,
+        "finalURL": "https://www.jimin.jp/news/information/211748.html",
+        "mediaType": "text/html; charset=UTF-8",
+        "normalizedTextSha256": "5742f6fca7aff3f25a52bbde03644eaa319c4c84dbf8bb1ac6642f09518faf5c",
+        "sha256": "8a11af167191275db318d68221fbaffc9c7b5dc99f21298cb7f8aee22e937c50",
+        "status": 200,
+        "url": "https://www.jimin.jp/news/information/211748.html"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "A3-fuel-agreement-report",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-218-衆法-1-5",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "既存の不正還付罰則と還付額に応じた罰金特例の比較資料。今回の新設罰則の選択理由又は実際に立法者がこの規定を参照した証拠ではない。",
+      "historicalVersion": {
+        "freshAPIObservation": {
+          "bodyAvailable": true,
+          "bytes": 156256,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008",
+          "mediaType": "application/json",
+          "revisionId": "332AC0000000055_20241001_506AC0000000008",
+          "sha256": "f7cdbd87c7d79a1052fc2c6e602668cb420a30d14e501095d8ed90040a04a4c1",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008"
+        },
+        "priorVerifiedReceipt": {
+          "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008",
+          "articles": [
+            {
+              "characters": 439,
+              "normalizedSha256": "541a06578a786b73b63427ce253e6bd7e6f781fea40a5e0c912ba5ee8a6b6400",
+              "number": "27",
+              "terms": {
+                "三倍": 4,
+                "十年以下": 1,
+                "法人": 0,
+                "百万円以下": 1,
+                "還付": 3
+              }
+            }
+          ],
+          "bytes": 156256,
+          "requestedRevision": "332AC0000000055_20241001_506AC0000000008",
+          "responseSha256": "f7cdbd87c7d79a1052fc2c6e602668cb420a30d14e501095d8ed90040a04a4c1",
+          "scope": "comparison of existing penalties, not adoption rationale",
+          "sourceId": "R6-fuel-existing-penalty",
+          "status": "historical-revision-identity-and-article-text-verified"
+        },
+        "sameResponseSha256": true,
+        "sameRevision": true
+      },
+      "independentHumanReview": false,
+      "limit": "版ID・該当条文の取得済み記録と今回のAPI観測。既存罰則の比較であり、新設罰則の採択理由ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-420bccd8474f26f63533a9f31433e458",
+      "locator": "揮発油税法第27条第1項第2号・第2項、2024-10-01施行版",
+      "previousAssessment": "context-only",
+      "registeredSourceURL": "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008",
+      "registeredURLObservation": {
+        "bytes": 800,
+        "extractedCharacters": 10,
+        "finalURL": "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "534eb744c8cd8bc2bb26ec9f966bebf7eeee4fe68f27e670dfbba4f920cbe87a",
+        "sha256": "d984761fd993755a45405911992cb80826830d21b38ade13fe8216a12910dad7",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "R6-fuel-existing-penalty",
+      "wholeRegisteredDocumentSemanticReview": false
+    },
+    {
+      "causalCertification": "not-certified",
+      "changeId": "added-218-衆法-1-5",
+      "currentAssessment": "context-only",
+      "exactSpeechAlternatives": [],
+      "finding": "2024-07-31時点の版IDを確認し、同一版の別時点指定で不正還付罰則・罰金特例・両罰等の条文を確認。新設罰則の理由ではなく既存制度との比較。",
+      "historicalVersion": {
+        "freshAPIObservation": {
+          "bodyAvailable": true,
+          "bytes": 90361,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008",
+          "mediaType": "application/json",
+          "revisionId": "330AC0000000104_20240401_506AC0000000008",
+          "sha256": "a792899cb136abea47bc1ecf90d26f3769fdd96f85a04f8158fbefe7c6aa03b4",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008"
+        },
+        "priorVerifiedReceipt": {
+          "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008",
+          "articles": [
+            {
+              "characters": 491,
+              "normalizedSha256": "03af133caaeae9c931b45fe15a25c02a942f319abbe8ce10dac9f7843ab10e85",
+              "number": "15",
+              "terms": {
+                "三倍": 4,
+                "十年以下": 1,
+                "法人": 0,
+                "百万円以下": 1,
+                "還付": 3
+              }
+            },
+            {
+              "characters": 177,
+              "normalizedSha256": "72b7dc50e70da9f119b728056bcc9df9b7afc57de65dca5c3cc3b86a0baa25f0",
+              "number": "16",
+              "terms": {
+                "三倍": 0,
+                "十年以下": 0,
+                "法人": 5,
+                "百万円以下": 0,
+                "還付": 0
+              }
+            }
+          ],
+          "bytes": 90361,
+          "requestedRevision": "330AC0000000104_20240401_506AC0000000008",
+          "responseSha256": "a792899cb136abea47bc1ecf90d26f3769fdd96f85a04f8158fbefe7c6aa03b4",
+          "scope": "comparison of existing penalties, not adoption rationale",
+          "sourceId": "R6-fuel-local-penalty",
+          "status": "historical-revision-identity-and-article-text-verified"
+        },
+        "sameResponseSha256": true,
+        "sameRevision": true
+      },
+      "independentHumanReview": false,
+      "limit": "版ID・該当条文の取得済み記録と今回のAPI観測。既存罰則の比較であり、新設罰則の採択理由ではない。",
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-2fecf565d5174bf63ed5b39e1c39642c",
+      "locator": "地方揮発油税法第15条第1項第2号・第2項、第16条、2024-04-01施行版",
+      "previousAssessment": "context-only",
+      "registeredSourceURL": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731",
+      "registeredURLObservation": {
+        "bytes": 800,
+        "extractedCharacters": 10,
+        "finalURL": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731",
+        "mediaType": "text/html",
+        "normalizedTextSha256": "534eb744c8cd8bc2bb26ec9f966bebf7eeee4fe68f27e670dfbba4f920cbe87a",
+        "sha256": "d984761fd993755a45405911992cb80826830d21b38ade13fe8216a12910dad7",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731"
+      },
+      "reviewScope": "specific relevant document section; not every unrelated section",
+      "sourceId": "R6-fuel-local-penalty",
+      "wholeRegisteredDocumentSemanticReview": false
+    }
+  ],
+  "summary": {
+    "all213HaveAssessment": true,
+    "baseManifestSha256": "5869fe4196f3c30d30f6d9e84deba7beb122d682ac0f54b3ee097e9e3c9595c0",
+    "causalCertification": false,
+    "distinctAlternateSpeeches": 12,
+    "distinctRegisteredURLs": 25,
+    "independentHumanReview": false,
+    "originalDocumentsNotAllFullSemanticReview": true,
+    "reasonLinks": 213,
+    "registeredURLsRetrieved": 24,
+    "retrievedExactAlternateSpeeches": 12,
+    "signedAgreementDirectHTTPStatus": 200,
+    "signedAgreementImagePagesReviewed": 3,
+    "supplementalAssessedLinks": 35,
+    "supplementalLinksAllAlternateSpeechesRetrieved": 17,
+    "supplementalLinksWithExactSpeechAlternatives": 17,
+    "unchangedPriorFullSpeechLinks": 178
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "n": "https://ryonakajima421.github.io/lawlod/review/source-audit-2026-12-15/index.html#"
+  },
+  "@id": "https://ryonakajima421.github.io/lawlod/review/source-audit-2026-12-15/index.html",
+  "@type": "dct:Dataset",
+  "dct:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dct:source": {
+    "@id": "https://ryonakajima421.github.io/lawlod/review/source-audit-2026-12-15/source-review.json"
+  },
+  "dct:title": "残存35理由リンクの追加確認",
+  "n:causalCertification": "not-certified",
+  "n:graph": {
+    "@id": "https://ryonakajima421.github.io/lawlod/review/source-audit-2026-12-15/source-review.nt"
+  },
+  "n:scope": "selected relevant parts and official source observations; not all original documents read in full"
+}

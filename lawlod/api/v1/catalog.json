@@ -7,7 +7,7 @@
     "scope": "fixed-base audit plus public partial-session append",
     "taxResidualAttribution": "review/closure/tax-residual-attribution.json"
   },
-  "edition": "R6.11-public-projection-4-research-ui-2",
+  "edition": "R6.11-public-projection-4-research-ui-3",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -77,6 +77,14 @@
     "jsonld": "06409a1c1f3ec3f43143fc3bb2e143c711fc4b2f234289abb7fee784d1c05727",
     "reference": "3bd2a2726b3063a627848a5bb966996ccf9d4402aa6c7940436dc38c041647cf",
     "turtle": "0be12e1a35518616cee8c5187ab860588ef8763a00f559c62f86a2a0d43f4612"
+  },
+  "strictSourceSupplement": {
+    "causalCertification": "not-certified",
+    "data": "review/source-audit-2026-12-15/source-review.json",
+    "graph": "review/source-audit-2026-12-15/source-review.nt",
+    "links": 35,
+    "path": "review/source-audit-2026-12-15/index.html",
+    "scope": "supplementary relevant-source review, not all original document full review"
   },
   "triples": 4652
 }
