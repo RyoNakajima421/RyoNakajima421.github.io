@@ -128,7 +128,7 @@ def live(root):
         o=Path(td)/"study"
         subprocess.run([sys.executable,"-B",str(a/"review/research.py"),str(a),str(o)],check=True)
         assert all((a/"review/study"/p.name).read_bytes()==p.read_bytes() for p in o.iterdir())
-    print("FINAL_UI_ANONYMOUS_OK "+json.dumps({"edition":EDITION,"manifestSha256":sha(expected),"zipSha256":sha(b),"allArchivedFilesVerified":len(m["files"]),"analysisReproduced":True},ensure_ascii=False),flush=True)
+    print("FINAL_UI_ANONYMOUS_OK "+json.dumps({"edition":m["edition"],"manifestSha256":sha(expected),"zipSha256":sha(b),"allArchivedFilesVerified":len(m["files"]),"analysisReproduced":True},ensure_ascii=False),flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("mode",choices=["build","live"]);p.add_argument("base",type=Path);p.add_argument("out",type=Path,nargs="?");p.add_argument("review",type=Path,nargs="?");a=p.parse_args()
     if a.mode=="build":build_release(a.base,a.out,a.review)
