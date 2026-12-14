@@ -1,0 +1,83 @@
+name: Publish verified LawLOD V4 research extension
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lawlod-v4-pages.yml'
+      - 'tools/lawlod_v4/**'
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-user-pages
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Reconstruct exact validated V4
+        run: |
+          python3 -m pip install rdflib==7.5.0 playwright==1.56.0
+          mkdir "$RUNNER_TEMP/newsite"
+          cp .nojekyll index.html "$RUNNER_TEMP/newsite/"
+          python3 - <<'PY'
+          import hashlib,json,os,shutil,subprocess,sys
+          from pathlib import Path
+          root=Path("lawlod")
+          hash=hashlib.sha256((root/"publication-manifest.json").read_bytes()).hexdigest()
+          out=Path(os.environ["RUNNER_TEMP"])/"newsite/lawlod"
+          if hash=="413a582dedec9ff25d9b36f7ee79572a1d45490db48a132229d8466a9de216d1":
+              subprocess.run([sys.executable,"-B","tools/lawlod_v4/build_v4.py",str(root),str(out)],check=True)
+          elif hash=="169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c":
+              shutil.copytree(root,out)
+          else:raise RuntimeError("unexpected public baseline")
+          PY
+          python3 -B "$RUNNER_TEMP/newsite/lawlod/verify_release.py"
+          python3 -m playwright install --with-deps chromium
+      - name: Existing and new browser acceptance checks before publishing
+        run: python3 -B tools/lawlod_v4/browser.py "$RUNNER_TEMP/newsite/lawlod"
+      - name: Verify candidate hashes and install exact public update
+        run: |
+          python3 -B tools/lawlod_v4/release.py install "$RUNNER_TEMP/newsite"
+          git add -- lawlod
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Install exact verified LawLOD public V4 research extension'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: ${{ runner.temp }}/newsite
+  deploy:
+    needs: stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment
+      - name: Check anonymous HTTPS delivery and entire downloaded archive
+        run: |
+          python3 -m pip install rdflib==7.5.0
+          python3 -B tools/lawlod_v4/release.py live

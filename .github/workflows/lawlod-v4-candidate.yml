@@ -2,7 +2,7 @@ name: Validate LawLOD V4 research candidate
 on:
   push:
     branches: [main]
-    paths: ['tools/lawlod_v4/**','.github/workflows/lawlod-v4-candidate.yml']
+    paths: ['tools/lawlod_v4/build_v4.py','tools/lawlod_v4/projected.json','tools/lawlod_v4/observations.json']
 permissions:
   contents: read
 jobs:
