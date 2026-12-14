@@ -1,0 +1,357 @@
+{
+  "edition": "R6.11-public-projection-4",
+  "manifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "sourceRun": 49301230976,
+  "sourceJob": 151693779040,
+  "fuel": {
+    "billId": "218-衆法-1",
+    "sourceHashes": {
+      "original": "997f277f7f7081a320fafff14fbf74c35108e56dd31f4b7bc951762ea7998d75",
+      "adopted": "52b2560e92f3a1641586734e684740cde9da3734112bad0a0aaee98cae9d6281",
+      "pdf": "5db1c98d9b2485eca8682420fb11598dd11a1fb7a29f94f52dd6bfea1a709dfd",
+      "final": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625"
+    },
+    "comparisonPDF": {
+      "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/pdf/219shu1sinkyu.pdf/$File/219shu1sinkyu.pdf",
+      "sha256": "089e545905f3f4034b7b7aafc3d2d54612e0d4f295f9663aa724f043f5ca3d4e"
+    },
+    "pdfReferenceProof": [
+      {
+        "source": "adoptedPDF",
+        "responseSha256": "5db1c98d9b2485eca8682420fb11598dd11a1fb7a29f94f52dd6bfea1a709dfd",
+        "extractedNormalizedSha256": "e134b88b5200b6ba57a526bb43019795b0ec74d362c0dc7682142dc77079a3d1",
+        "referenceOccurrences": 1,
+        "reference": "(2)",
+        "method": "raw text, NFKC whitespace removal; punctuation glyph-box anchors explicitly retained"
+      },
+      {
+        "source": "legislativeBureauNewOldPDF",
+        "responseSha256": "089e545905f3f4034b7b7aafc3d2d54612e0d4f295f9663aa724f043f5ca3d4e",
+        "extractedNormalizedSha256": "60409ab51226826ff3cb80288a8835b5316fa34293c74652253af2bfb14aa461",
+        "referenceOccurrences": 1,
+        "reference": "(2)",
+        "method": "raw text, NFKC whitespace removal; punctuation glyph-box anchors explicitly retained"
+      }
+    ],
+    "tableOperation": {
+      "labelSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1",
+      "labelLength": 32,
+      "sourceTableSha256": "3bb110b34824ad90852f33286e0b6885642697a9592979a58054aa8d5aafad24",
+      "canonicalTableSha256": "35e2b88ceb020f0c615d06c16f5dde62395515b4772d9ac2aa51afa6482329c1",
+      "scope": "source-local table reading-order normalization; raw character multiset preserved"
+    },
+    "comparisons": [
+      {
+        "variant": "raw-adopted-html",
+        "candidateSha256": "0a1ec2fb0150c0296816db09cea80ae99ddf49c36deb6f8ab10cb6f6e8b50835",
+        "candidateLength": 5449,
+        "finalSha256": "8177d4db0fe59e2a7ef2775f00d4772f31d20995a6600792d2f6779b06b1d43e",
+        "finalLength": 5451,
+        "exact": false,
+        "differences": [
+          {
+            "op": "insert",
+            "candidateStart": 3174,
+            "candidateLength": 0,
+            "finalStart": 3174,
+            "finalLength": 32,
+            "candidateSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "finalSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1"
+          },
+          {
+            "op": "delete",
+            "candidateStart": 3339,
+            "candidateLength": 32,
+            "finalStart": 3371,
+            "finalLength": 0,
+            "candidateSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1",
+            "finalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "op": "replace",
+            "candidateStart": 3808,
+            "candidateLength": 1,
+            "finalStart": 3808,
+            "finalLength": 3,
+            "candidateSha256": "620bfdaa346b088fb49998d92f19a7eaf6bfc2fb0aee015753966da1028cb731",
+            "finalSha256": "0e77e68ba5473d98840c3212f4a8cb801226494f1162c8001a9f4ed7b00cbaa8"
+          }
+        ]
+      },
+      {
+        "variant": "independently-corroborated-reference",
+        "candidateSha256": "deb17229aafcff27acd9b829626eec21751468d431fe217ef020add70666eccb",
+        "candidateLength": 5451,
+        "finalSha256": "8177d4db0fe59e2a7ef2775f00d4772f31d20995a6600792d2f6779b06b1d43e",
+        "finalLength": 5451,
+        "exact": false,
+        "differences": [
+          {
+            "op": "insert",
+            "candidateStart": 3174,
+            "candidateLength": 0,
+            "finalStart": 3174,
+            "finalLength": 32,
+            "candidateSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "finalSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1"
+          },
+          {
+            "op": "delete",
+            "candidateStart": 3339,
+            "candidateLength": 32,
+            "finalStart": 3371,
+            "finalLength": 0,
+            "candidateSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1",
+            "finalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ]
+      },
+      {
+        "variant": "reference-plus-logical-table-reading-order",
+        "candidateSha256": "8177d4db0fe59e2a7ef2775f00d4772f31d20995a6600792d2f6779b06b1d43e",
+        "candidateLength": 5451,
+        "finalSha256": "8177d4db0fe59e2a7ef2775f00d4772f31d20995a6600792d2f6779b06b1d43e",
+        "finalLength": 5451,
+        "exact": true,
+        "differences": []
+      }
+    ],
+    "literalExact": false,
+    "sourceAwareExact": true,
+    "scope": "Exact equality after independent source-based control-reference repair and declared table reading-order normalization; not literal uncorrected HTML equality."
+  },
+  "tax": {
+    "billId": "217-閣法-1",
+    "sourceHashes": {
+      "original": "6a6f8b8ecb0f0888819c3e823a8bd6094c4bec59db6e7e85bd59237981f6357c",
+      "adopted": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+      "final": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a"
+    },
+    "operations": [
+      {
+        "operation": "add Article 41-16-2 instruction after Article 41-15-5",
+        "removedSha256": "12ca155692fee9f559e38b0c420c5a6ffeaa4956507f9ef14598b493d18fc8e2",
+        "insertedSha256": "2479f99976ec315b79ffa2159d6ffc66e54c45901170aa9c2eb513aaeb64fe24",
+        "removedLength": 22,
+        "insertedLength": 1322
+      },
+      {
+        "operation": "supplementary Article 1 item 1(b)",
+        "removedSha256": "667461d5236c0ce80a83a312af5a896e4dccb80553feac9b60df8e946172ff9f",
+        "insertedSha256": "863cc1bb6ff843ae956f048843dd9075b2c7913f003b2829c99cfaa50c191878",
+        "removedLength": 10,
+        "insertedLength": 54
+      },
+      {
+        "operation": "supplementary Article 1 item 2(b)",
+        "removedSha256": "0c5bed2b81dd019cfd380913a758da3183718cb91baee6bbc91a56ef1c634e0c",
+        "insertedSha256": "53a6232833cc88cea6a94d74c0bc486ae0a49a3303f0f9d23f5e19cb7488b79b",
+        "removedLength": 17,
+        "insertedLength": 28
+      },
+      {
+        "operation": "supplementary Article 9 paragraph 1",
+        "removedSha256": "df2231a00c67b66bd796e3bebd981eda3002de30e75c72f269d32eef6a2c5369",
+        "insertedSha256": "51c4299a4d7e06f6d30ec2fd514fda352353c27409f7106b2b821a0ecf89c89d",
+        "removedLength": 12,
+        "insertedLength": 12
+      },
+      {
+        "operation": "supplementary Article 9 definition scope",
+        "removedSha256": "f2a5076dd03f05826615150fbc13e4bca8ae0d45d432ee2866858d10b0add3f4",
+        "insertedSha256": "45721f0ea1445cd985e10a0460ec62f482615ef67e5537385b19d74922c6ec27",
+        "removedLength": 18,
+        "insertedLength": 32
+      },
+      {
+        "operation": "supplementary Article 10 definition scope",
+        "removedSha256": "df8cd30a0ede36f42261a71444aafb97fc9323ddda9a6054b58bdc24925e1064",
+        "insertedSha256": "47d5cceea38ed60c18a02f5476657078b80382b22afa71dd813b58453b88ebf7",
+        "removedLength": 24,
+        "insertedLength": 37
+      },
+      {
+        "operation": "supplementary Article 10 paragraph 3 item 2",
+        "removedSha256": "f1cf01ec6ebb304aefb8e4446018988397191028c0a655567d2eba09cac7a03c",
+        "insertedSha256": "52e44ad6a7df3568c56952994a8e555abd9a34f5362b4eef2d5256777114f8d4",
+        "removedLength": 43,
+        "insertedLength": 153
+      },
+      {
+        "operation": "insert supplementary Article 37-2 before Article 38",
+        "removedSha256": "0fd547330cb8f1a27b3492b71d2b1a17e2acc71e1100692aab81c712c2fe5f05",
+        "insertedSha256": "221e54e6f958fc8d24a2b8ff57edd2cd061df06184bb90484539e3091f407783",
+        "removedLength": 44,
+        "insertedLength": 676
+      },
+      {
+        "operation": "append supplementary Articles 81-82",
+        "insertedLength": 423,
+        "insertedSha256": "ca5c44373f790578d3328f816964a32fd8952de8a546445127e13606df882ba3"
+      }
+    ],
+    "candidateLength": 268208,
+    "finalLength": 268182,
+    "candidateSha256": "578b17ad763b9b02eea6bf2e5c01a3c9fdc7a307e7cebbaa08272fbef056e787",
+    "finalSha256": "c23fc9eb778ec048506f94321ab29854e462946bfadc061f005742a4e70feeab",
+    "literalExact": false,
+    "differenceCount": 19,
+    "differences": [
+      {
+        "op": "delete",
+        "candidateOffset": 34872,
+        "finalOffset": 34872,
+        "characters": 21,
+        "sha256": "8f33beac9557be0cda9c22b131061f60145e020fe878c249c61f6a00a083b3a5",
+        "shortText": "（備考）税額の求め方は、次のとおりである。"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 216186,
+        "finalOffset": 216165,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 216189,
+        "finalOffset": 216165,
+        "characters": 3,
+        "sha256": "b5e449c83529c5a300539e6d899c5968f25028b29a94f5c796128f7a541d5100",
+        "shortText": "八十七"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 217174,
+        "finalOffset": 217153,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 217177,
+        "finalOffset": 217153,
+        "characters": 3,
+        "sha256": "b5e449c83529c5a300539e6d899c5968f25028b29a94f5c796128f7a541d5100",
+        "shortText": "八十七"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 218353,
+        "finalOffset": 218332,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 218356,
+        "finalOffset": 218332,
+        "characters": 3,
+        "sha256": "b5e449c83529c5a300539e6d899c5968f25028b29a94f5c796128f7a541d5100",
+        "shortText": "八十七"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 220327,
+        "finalOffset": 220306,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 220330,
+        "finalOffset": 220306,
+        "characters": 3,
+        "sha256": "9d944a73c9cec48d82772c5a616cbb05a003e4799a1807c125c15a4962c9a5b2",
+        "shortText": "六十九"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 221773,
+        "finalOffset": 221752,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 221776,
+        "finalOffset": 221752,
+        "characters": 2,
+        "sha256": "a91b9ac3ed0dfdc450f45fb2b83046ce5a9a8ec70b9cdde20825a99c1b41fb9c",
+        "shortText": "十三"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 228929,
+        "finalOffset": 228907,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 228932,
+        "finalOffset": 228907,
+        "characters": 2,
+        "sha256": "a91b9ac3ed0dfdc450f45fb2b83046ce5a9a8ec70b9cdde20825a99c1b41fb9c",
+        "shortText": "十三"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 237431,
+        "finalOffset": 237408,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 237434,
+        "finalOffset": 237408,
+        "characters": 2,
+        "sha256": "a91b9ac3ed0dfdc450f45fb2b83046ce5a9a8ec70b9cdde20825a99c1b41fb9c",
+        "shortText": "十三"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 238814,
+        "finalOffset": 238790,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 238817,
+        "finalOffset": 238790,
+        "characters": 2,
+        "sha256": "a91b9ac3ed0dfdc450f45fb2b83046ce5a9a8ec70b9cdde20825a99c1b41fb9c",
+        "shortText": "十三"
+      },
+      {
+        "op": "delete",
+        "candidateOffset": 239260,
+        "finalOffset": 239235,
+        "characters": 3,
+        "sha256": "6c486d8ee25d9994e600b41fd5202451b257c3a52a03da41adce612995d28876",
+        "shortText": "▼▼▼"
+      },
+      {
+        "op": "insert",
+        "candidateOffset": 239263,
+        "finalOffset": 239235,
+        "characters": 2,
+        "sha256": "a91b9ac3ed0dfdc450f45fb2b83046ce5a9a8ec70b9cdde20825a99c1b41fb9c",
+        "shortText": "十三"
+      }
+    ],
+    "differencesTruncated": false,
+    "scope": "source-directed actual replay, no final-derived fixes. Metadata boundary removal only."
+  },
+  "scope": "Source-directed reconstruction. Fuel exact only after source-supported reference and table-order normalization; tax remaining differences are not treated as resolved."
+}
