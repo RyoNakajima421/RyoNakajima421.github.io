@@ -7,7 +7,7 @@
     "scope": "fixed-base audit plus public partial-session append",
     "taxResidualAttribution": "review/closure/tax-residual-attribution.json"
   },
-  "edition": "R6.11-public-projection-4-research-ui-3",
+  "edition": "R6.11-public-projection-4-research-ui-4",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -22,6 +22,17 @@
     "session222PromulgationConfirmed": 15,
     "sourceSpecificReviewedLinkRows": 9,
     "unreviewedLinkRows": 204
+  },
+  "finalSourceVerification": {
+    "archivedOriginalRetrieved": 1,
+    "assessedReasonLinks": 213,
+    "crossArchiveTranscriptIdentical": true,
+    "directMETIOriginHTTPStatus": 403,
+    "directOriginRetrieved": 24,
+    "fullOriginalDocumentSemanticReviewAll": false,
+    "receipt": "review/source-audit-2026-12-15/meti-final-receipt.json",
+    "registeredSourceIdentities": 25,
+    "sourceIdentitiesRetrievedViaOriginOrArchive": 25
   },
   "fullSpeechReview": {
     "catalog": "review/study/graph-catalog.jsonld",

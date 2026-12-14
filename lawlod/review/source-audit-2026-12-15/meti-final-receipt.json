@@ -1,0 +1,220 @@
+{
+  "archivedOriginalContentVerified": true,
+  "assessment": "context-only",
+  "auditCommit": "269f649ab28080375ab6c5e115be23c95d4f9138",
+  "auditJob": 151779298290,
+  "auditRun": 49325276845,
+  "basePublicManifestSha256": "9afb7c547325d2fce2cef59997d23b64a53525ff31461aa3a5414125a134fbf0",
+  "causalCertification": "not-certified",
+  "changeId": "added-218-衆法-1-1",
+  "crossArchiveTranscriptComparison": {
+    "observations": [
+      {
+        "label": "wayback-snapshot",
+        "normalizedTranscriptCharacters": 4960,
+        "normalizedTranscriptSha256": "9698b250c26811955359d1cc6631dcb7bafa09871890861da1c2fc15f7140509",
+        "responseBytes": 30008,
+        "responseSha256": "ee07e582fc54bf9685f83ec279c5a6f3ec5ce5c824acaff6d54869482058be02",
+        "status": 200,
+        "url": "https://web.archive.org/web/20251205180420/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+      },
+      {
+        "label": "warp-public-frame",
+        "normalizedTranscriptCharacters": 4960,
+        "normalizedTranscriptSha256": "9698b250c26811955359d1cc6631dcb7bafa09871890861da1c2fc15f7140509",
+        "responseBytes": 24839,
+        "responseSha256": "44dfdf8b33123ee5f206f5cf7e2b72d2eeece409075e1fb9b4f2312262829f74",
+        "status": 200,
+        "url": "https://warp.ndl.go.jp/20261020/20261016132016/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+      }
+    ],
+    "scope": "opening statement through last answer, whitespace removed and NFKC normalized; archive wrappers excluded",
+    "status": "identical"
+  },
+  "directOriginalVerified": false,
+  "disposition": "original-source-content-confirmed-via-two-public-archives; live-origin-HTTP-403-remains",
+  "finding": "元の日本語会見ページの保存版を国立国会図書館WARPとInternet Archiveから取得し、会見日時、冒頭説明、段階的補助金、流通混乱抑制、配送・在庫対応、質疑応答、更新日の16条件を確認。公式検索収録の会見本文とも整合する。",
+  "independentHumanReview": false,
+  "limit": "現行の提供元への直接HTTP取得は403。保存版は現行応答のバイト同一性を証明しない。廃止日の固有選択理由・独立人間査読・因果認定ではない。",
+  "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-10c5e49dd6e470b0359b6c41bc825472",
+  "observations": [
+    {
+      "label": "original",
+      "requestedURL": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "status": 403
+    },
+    {
+      "label": "english",
+      "requestedURL": "https://www.meti.go.jp/english/speeches/press_conferences/2025/1107001.html",
+      "status": 403
+    },
+    {
+      "bytes": 38847,
+      "finalURL": "https://warp.ndl.go.jp/web/20261207000000/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "frameURLs": [
+        "https://warp.ndl.go.jp/20261020/20261016132016/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+      ],
+      "japaneseConferenceContentVerified": false,
+      "label": "warp-latest",
+      "markers": {
+        "11月13日": false,
+        "11月27日": false,
+        "12月11日": false,
+        "12月31日": false,
+        "17.1円": false,
+        "18時21分": false,
+        "18時37分": false,
+        "2025年11月7日": false,
+        "25.1円": false,
+        "4月1日": false,
+        "ガソリンスタンドへの支援": false,
+        "ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充": false,
+        "最終更新日：2025年11月7日": false,
+        "流通の混乱を抑制するため": false,
+        "赤澤経済産業大臣の閣議後記者会見の概要": false,
+        "配送体制の確保や在庫の平準化": false
+      },
+      "mediaType": "text/html;charset=UTF-8",
+      "mementoDatetime": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "requestedURL": "https://warp.ndl.go.jp/web/latest/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "sha256": "9f940fdf5e3995b2aa5f6a25eb72b24ae1c4935e899df28ac8e2f4522cf4a190",
+      "status": 200,
+      "textCharacters": 826,
+      "textSha256": "fb72d0471ca7ad215a0db6b31d6aa965c470a6fb7b53848fb7e266384591370e"
+    },
+    {
+      "label": "warp-timegate",
+      "requestedURL": "https://warp.ndl.go.jp/collections/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "status": 403
+    },
+    {
+      "label": "warp-timemap",
+      "requestedURL": "https://warp.ndl.go.jp/collections/timemap/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "status": 403
+    },
+    {
+      "bytes": 38846,
+      "finalURL": "https://warp.ndl.go.jp/web/20251201000000/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "frameURLs": [
+        "https://warp.ndl.go.jp/20260416/20260402111258/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+      ],
+      "japaneseConferenceContentVerified": false,
+      "label": "warp-dated",
+      "markers": {
+        "11月13日": false,
+        "11月27日": false,
+        "12月11日": false,
+        "12月31日": false,
+        "17.1円": false,
+        "18時21分": false,
+        "18時37分": false,
+        "2025年11月7日": false,
+        "25.1円": false,
+        "4月1日": false,
+        "ガソリンスタンドへの支援": false,
+        "ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充": false,
+        "最終更新日：2025年11月7日": false,
+        "流通の混乱を抑制するため": false,
+        "赤澤経済産業大臣の閣議後記者会見の概要": false,
+        "配送体制の確保や在庫の平準化": false
+      },
+      "mediaType": "text/html;charset=UTF-8",
+      "mementoDatetime": "Mon, 01 Dec 2025 00:00:00 GMT",
+      "requestedURL": "https://warp.ndl.go.jp/web/20251201000000/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "sha256": "f8a5f66c42306346a4d54b8b5aaf67915a0c4a27db09cd849e4df38c7486fb89",
+      "status": 200,
+      "textCharacters": 826,
+      "textSha256": "0160c9f48b66dd1cdf6d1af7c46bb77768ecc5a9da8c41956b69b371c7540c98"
+    },
+    {
+      "bytes": 313,
+      "finalURL": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.meti.go.jp%2Fspeeches%2Fkaiken%2F2025%2F20251107001.html&timestamp=20251201",
+      "label": "wayback-availability",
+      "mediaType": "application/json",
+      "mementoDatetime": null,
+      "requestedURL": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.meti.go.jp%2Fspeeches%2Fkaiken%2F2025%2F20251107001.html&timestamp=20251201",
+      "sha256": "aa8a08ed62e970274a20fb442264ff1026dd35e5c12d009163b889df85977f4a",
+      "snapshot": {
+        "available": true,
+        "status": "200",
+        "timestamp": "20251205180420",
+        "url": "http://web.archive.org/web/20251205180420/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+      },
+      "status": 200
+    },
+    {
+      "bytes": 30006,
+      "finalURL": "https://web.archive.org/web/20251205180420/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "japaneseConferenceContentVerified": true,
+      "label": "wayback-snapshot",
+      "markers": {
+        "11月13日": true,
+        "11月27日": true,
+        "12月11日": true,
+        "12月31日": true,
+        "17.1円": true,
+        "18時21分": true,
+        "18時37分": true,
+        "2025年11月7日": true,
+        "25.1円": true,
+        "4月1日": true,
+        "ガソリンスタンドへの支援": true,
+        "ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充": true,
+        "最終更新日：2025年11月7日": true,
+        "流通の混乱を抑制するため": true,
+        "赤澤経済産業大臣の閣議後記者会見の概要": true,
+        "配送体制の確保や在庫の平準化": true
+      },
+      "mediaType": "text/html",
+      "mementoDatetime": "Fri, 05 Dec 2025 18:04:20 GMT",
+      "requestedURL": "https://web.archive.org/web/20251205180420/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "sha256": "536d53612fd8f928ad67a43d9792c46c4f388bd29411f1e94cd1df5868b37653",
+      "status": 200,
+      "textCharacters": 5366,
+      "textSha256": "297f7558b653eb1368d29056f442c412140bf5653e3761f12a536e2e46e3f1c5"
+    },
+    {
+      "bytes": 24839,
+      "finalURL": "https://warp.ndl.go.jp/20261020/20261016132016/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "japaneseConferenceContentVerified": true,
+      "label": "warp-public-frame",
+      "markers": {
+        "11月13日": true,
+        "11月27日": true,
+        "12月11日": true,
+        "12月31日": true,
+        "17.1円": true,
+        "18時21分": true,
+        "18時37分": true,
+        "2025年11月7日": true,
+        "25.1円": true,
+        "4月1日": true,
+        "ガソリンスタンドへの支援": true,
+        "ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充": true,
+        "最終更新日：2025年11月7日": true,
+        "流通の混乱を抑制するため": true,
+        "赤澤経済産業大臣の閣議後記者会見の概要": true,
+        "配送体制の確保や在庫の平準化": true
+      },
+      "mediaType": "text/html",
+      "mementoDatetime": null,
+      "requestedURL": "https://warp.ndl.go.jp/20261020/20261016132016/https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "sha256": "44dfdf8b33123ee5f206f5cf7e2b72d2eeece409075e1fb9b4f2312262829f74",
+      "status": 200,
+      "textCharacters": 5157,
+      "textSha256": "36ee919d97422f43d9545ef2ef73aec946250b4668c2da6b8c4b8d565a41dcbb"
+    }
+  ],
+  "observedAt": "2026-12-14T15:43:17.336569+00:00",
+  "originalURL": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+  "residualSourceCoverage": {
+    "archivedOriginalRetrieved": 1,
+    "assessedReasonLinks": 213,
+    "directOriginRetrieved": 24,
+    "fullOriginalDocumentSemanticReviewAll": false,
+    "registeredSourceIdentities": 25,
+    "sourceIdentitiesRetrievedViaOriginOrArchive": 25
+  },
+  "scope": "Hash and content markers, no raw copyrighted source republication. A public archival copy is not a live-origin HTTP success.",
+  "sourceId": "C6-meti-20251107"
+}

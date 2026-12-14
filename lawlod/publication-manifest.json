@@ -21,7 +21,7 @@
     "referenceTriples": 49002,
     "sources": 401
   },
-  "edition": "R6.11-public-projection-4-research-ui-3",
+  "edition": "R6.11-public-projection-4-research-ui-4",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -63,8 +63,8 @@
       "sha256": "274be29beacb4994420c814d983642c25337b2c9cd247be911b6cca32e247602"
     },
     "api/v1/catalog.json": {
-      "bytes": 3402,
-      "sha256": "b62c49d9d69245c0757010a3786ba50f60256d22da01b855f0bc64091e9a236a"
+      "bytes": 3840,
+      "sha256": "0afb889b89c037170de1c5d741393b89b0c7d91e218a8c0c0691f87cb1d9e786"
     },
     "bill_links.csv": {
       "bytes": 259248,
@@ -98691,8 +98691,8 @@
       "sha256": "20955e048cf16721d8fd24dd5771c187e3843980a1e76c2378f7c5bf1d45169d"
     },
     "quality.html": {
-      "bytes": 6472,
-      "sha256": "f8888cc3b45d2c4954f1cebe7ab692f6e2b0d04cb6df0c1bf366e957a2642d1d"
+      "bytes": 6817,
+      "sha256": "5f9cf7cd49307eda7da3b50f1c451e78379ed82dbafd046b187d97f170cd69da"
     },
     "readable-changes.csv": {
       "bytes": 82956,
@@ -99107,8 +99107,12 @@
       "sha256": "ff125eea337a7ee12291d526a5fd69c928c9ddf40c37d3950eba00336230c3ad"
     },
     "review/source-audit-2026-12-15/index.html": {
-      "bytes": 18947,
-      "sha256": "0a125bc1da9f2f1f7a93a011db856f0519b086641a707af33a56719d8bce0af4"
+      "bytes": 20227,
+      "sha256": "f9b9fa3bbfe85a7e1db63a0d5fb161cafb92a4fcb0f1fea25d57ef895b6d81d1"
+    },
+    "review/source-audit-2026-12-15/meti-final-receipt.json": {
+      "bytes": 10366,
+      "sha256": "e2420f825224f2d139c6505d469ff3fb3768047157c60fce5085f7fc1bf29917"
     },
     "review/source-audit-2026-12-15/requirements.txt": {
       "bytes": 39,
@@ -99295,7 +99299,18 @@
       "sha256": "4dbe0e94c759feff494c1f47d7aea5a4c85ac596c046e2c72ecae4e60c1e7ded"
     }
   },
-  "previousManifestSha256": "5869fe4196f3c30d30f6d9e84deba7beb122d682ac0f54b3ee097e9e3c9595c0",
+  "finalSourceVerification": {
+    "archivedOriginalRetrieved": 1,
+    "assessedReasonLinks": 213,
+    "crossArchiveTranscriptIdentical": true,
+    "directMETIOriginHTTPStatus": 403,
+    "directOriginRetrieved": 24,
+    "fullOriginalDocumentSemanticReviewAll": false,
+    "receipt": "review/source-audit-2026-12-15/meti-final-receipt.json",
+    "registeredSourceIdentities": 25,
+    "sourceIdentitiesRetrievedViaOriginOrArchive": 25
+  },
+  "previousManifestSha256": "9afb7c547325d2fce2cef59997d23b64a53525ff31461aa3a5414125a134fbf0",
   "researchSupplement": {
     "additionalSourceAwareReplayExact": 1,
     "changeSpeechPairs": 167,
