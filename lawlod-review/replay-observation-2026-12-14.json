@@ -1,0 +1,290 @@
+{
+  "schema": "lawlod-independent-replay-observation-1",
+  "edition": "R6.11-public-projection-4",
+  "auditRun": 49283355963,
+  "auditJob": 151631581650,
+  "observedAt": "2026-12-14T12:13:32Z",
+  "exactReplayCount": 9,
+  "attemptedReplayCount": 11,
+  "exceptions": [
+    {
+      "billId": "218-衆法-1",
+      "sourceHashes": {
+        "original": "997f277f7f7081a320fafff14fbf74c35108e56dd31f4b7bc951762ea7998d75",
+        "adopted": "52b2560e92f3a1641586734e684740cde9da3734112bad0a0aaee98cae9d6281",
+        "pdf": "5db1c98d9b2485eca8682420fb11598dd11a1fb7a29f94f52dd6bfea1a709dfd",
+        "final": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625"
+      },
+      "sourceURLs": {
+        "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm",
+        "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm",
+        "pdf": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/pdf/219shu1an.pdf/$File/219shu1an.pdf",
+        "final": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+      },
+      "pdfReadings": [
+        {
+          "method": "-raw",
+          "normalizedChars": 5378,
+          "normalizedSha256": "e134b88b5200b6ba57a526bb43019795b0ec74d362c0dc7682142dc77079a3d1",
+          "candidateReadingDigests": []
+        },
+        {
+          "method": "-layout",
+          "normalizedChars": 5378,
+          "normalizedSha256": "26b6c2259f3c37d90334487f2e01f80f90c966a21256cf5a64222e169af82f03",
+          "candidateReadingDigests": []
+        },
+        {
+          "method": "pymupdf-False",
+          "normalizedChars": 5378,
+          "normalizedSha256": "e134b88b5200b6ba57a526bb43019795b0ec74d362c0dc7682142dc77079a3d1",
+          "candidateReadingDigests": []
+        },
+        {
+          "method": "pymupdf-True",
+          "normalizedChars": 5378,
+          "normalizedSha256": "57e1d59fcf47f4f05df13316aac97cee7e84ac951cba9e8816a23fe96b709767",
+          "candidateReadingDigests": []
+        },
+        {
+          "method": "vertical-coordinate-columns",
+          "normalizedChars": 5378,
+          "normalizedSha256": "6a1c5fcecc0d4035be335a026ab55f3a5d2aa0a914f1662617bde5eb32eb864e",
+          "candidateReadingDigests": []
+        }
+      ],
+      "pdfReadingConfirmed": false,
+      "candidateCount": 0,
+      "tableStructure": {
+        "adopted": [],
+        "final": [
+          [
+            [
+              {
+                "chars": 12,
+                "sha256": "835b452c4acb344922c4b273be75741c9511592d786a699a7ed6ae3ae29fd069",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 126,
+                "sha256": "615e6f494de7cb7d624126864d732d7b03eeee43e19f0a04ad0fa2aba62e5ce1",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 26,
+                "sha256": "d11bda8a66adf0caa24d166a4d42ad67c34f1693ceb6bfa34c60222f0d5df72e",
+                "rowspan": "1",
+                "colspan": "1"
+              }
+            ],
+            [
+              {
+                "chars": 12,
+                "sha256": "bdeb3a24ab91563a60442c02965b5fa06d7a43ae70732a1974f0f1680bc287ff",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 179,
+                "sha256": "4adc9d832498c9e45ebad4a6e9ffe666d0cd16ae218060176cf57733379fb28e",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 26,
+                "sha256": "d11bda8a66adf0caa24d166a4d42ad67c34f1693ceb6bfa34c60222f0d5df72e",
+                "rowspan": "1",
+                "colspan": "1"
+              }
+            ],
+            [
+              {
+                "chars": 12,
+                "sha256": "2ec36715de214904445186e7efa6e61fd6571af912a00698c33d822045365203",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 27,
+                "sha256": "7be0fae105958416fe1f7ce2224b7e88055bd804a5a07f4667ca023a3dda01e8",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 26,
+                "sha256": "d11bda8a66adf0caa24d166a4d42ad67c34f1693ceb6bfa34c60222f0d5df72e",
+                "rowspan": "1",
+                "colspan": "1"
+              }
+            ],
+            [
+              {
+                "chars": 32,
+                "sha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 90,
+                "sha256": "e20452d382fda76e44d0036226947c9e507e9bd9b2fa465f188e82904c22de07",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 75,
+                "sha256": "adb3245657e6cf66cc1ead549bc57c04b74ab8136a7974cdf6f62f44f0946ee7",
+                "rowspan": "1",
+                "colspan": "1"
+              }
+            ],
+            [
+              {
+                "chars": 0,
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 4,
+                "sha256": "26373cfe4d9dbc60d64c2c1aebbf6179425f5e7eb5fd0db780f4e5ad48a90dac",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 13,
+                "sha256": "d76e5300c3faa95bb39ecce9ff6e0c16c1eda9d62354444769d24f7758ccca01",
+                "rowspan": "1",
+                "colspan": "1"
+              }
+            ],
+            [
+              {
+                "chars": 37,
+                "sha256": "503cbacfd88d31c9c8c9f0cc329de269d66295f4b0aa190af4240dfad0854ee1",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 3,
+                "sha256": "8001a0e416a746ab351fac39e67b3641011168aee4c8177048d64ae748637c4f",
+                "rowspan": "1",
+                "colspan": "1"
+              },
+              {
+                "chars": 12,
+                "sha256": "1e16bf408c77e6abfac772041ed93e8b9b461f5a6a8b98954375acd4d326d552",
+                "rowspan": "1",
+                "colspan": "1"
+              }
+            ]
+          ]
+        ]
+      },
+      "normalization": "whitespace only; main legal body between fixed headings; independent PDF reading required for control marker",
+      "finalSha256": "8177d4db0fe59e2a7ef2775f00d4772f31d20995a6600792d2f6779b06b1d43e",
+      "finalLength": 5451,
+      "comparisons": [
+        {
+          "variant": "raw",
+          "candidateSha256": "0a1ec2fb0150c0296816db09cea80ae99ddf49c36deb6f8ab10cb6f6e8b50835",
+          "candidateLength": 5449,
+          "exact": false,
+          "differences": [
+            {
+              "op": "insert",
+              "candidateStart": 3174,
+              "candidateLength": 0,
+              "finalStart": 3174,
+              "finalLength": 32,
+              "candidateSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "finalSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1"
+            },
+            {
+              "op": "delete",
+              "candidateStart": 3339,
+              "candidateLength": 32,
+              "finalStart": 3371,
+              "finalLength": 0,
+              "candidateSha256": "3d90c5346fec184ca74de91964bd118e0318aeeb96bdb2937e63ca17c0449cb1",
+              "finalSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "op": "replace",
+              "candidateStart": 3808,
+              "candidateLength": 1,
+              "finalStart": 3808,
+              "finalLength": 3,
+              "candidateSha256": "620bfdaa346b088fb49998d92f19a7eaf6bfc2fb0aee015753966da1028cb731",
+              "finalSha256": "0e77e68ba5473d98840c3212f4a8cb801226494f1162c8001a9f4ed7b00cbaa8"
+            }
+          ]
+        }
+      ],
+      "fullReplayExact": false,
+      "scope": "source-directed amendment application, whitespace-only comparison; not exact",
+      "interpretation": "Identical 32-character table label moved; one control-character replacement by 3 characters in the final HTML. Five PDF extraction modes did not independently confirm that replacement."
+    },
+    {
+      "billId": "217-閣法-1",
+      "sourceHashes": {
+        "original": "6a6f8b8ecb0f0888819c3e823a8bd6094c4bec59db6e7e85bd59237981f6357c",
+        "adopted": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+        "final": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a"
+      },
+      "sourceURLs": {
+        "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm",
+        "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+        "final": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+      },
+      "historicalDeletedSpanSha256": "8f33beac9557be0cda9c22b131061f60145e020fe878c249c61f6a00a083b3a5",
+      "occurrences": {
+        "original": [
+          {
+            "offset": 22598,
+            "context": "monthly"
+          },
+          {
+            "offset": 34956,
+            "context": "daily"
+          }
+        ],
+        "adopted": [],
+        "final": [
+          {
+            "offset": 22597,
+            "context": "monthly"
+          }
+        ]
+      },
+      "operationAnchors": [
+        {
+          "anchor": "第四十一条の十五の四の次に一条を加える",
+          "count": 1,
+          "offsets": [
+            212613
+          ]
+        },
+        {
+          "anchor": "附則第三十七条",
+          "count": 1,
+          "offsets": [
+            224740
+          ]
+        },
+        {
+          "anchor": "第二号ホに係る部分を除く",
+          "count": 1,
+          "offsets": [
+            223612
+          ]
+        }
+      ],
+      "fullReplayExact": false,
+      "scope": "locators for source-directed replay; no deletion inferred from final",
+      "interpretation": "The 21-character tax calculation heading occurs in both monthly and daily tables of the original and only the monthly table of the final. The adopted amendment does not contain the heading. Its deletion has not been independently justified."
+    }
+  ],
+  "policy": "The final text may locate differences but may not supply a patch or justify an exact replay."
+}
