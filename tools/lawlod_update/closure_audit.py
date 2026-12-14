@@ -35,7 +35,7 @@ for n,v in sorted(m["files"].items()):
         kind="third-party-bundled";lic="MIT OR Apache-2.0; component-specific notices";notice="vendor/oxigraph/NOTICE-THIRD-PARTY.txt"
     elif n in ("LICENSE-CODE.txt","LICENSE-DATA.md"):
         kind="license-text";lic="license text; not a new license grant";notice=n
-    elif n.endswith((".py",".js",".css",".rq")):
+    elif n.endswith((".py",".js",".css",".rq")) or n=="tools/requirements.txt":
         kind="project-code";lic="MIT";notice="LICENSE-CODE.txt"
     elif n.endswith((".csv",".json",".jsonld",".nt",".ttl",".html",".md")) or n==".nojekyll":
         kind="project-edited-data-documentation";lic="CC BY 4.0 for original edited data; MIT for project code; external references excluded";notice="LICENSE-DATA.md"
