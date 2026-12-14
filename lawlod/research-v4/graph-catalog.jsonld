@@ -1,0 +1,26 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "v": "https://ryonakajima421.github.io/lawlod/research-v4/index.html#"
+  },
+  "@graph": [
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v4/reason-link-triage.nt",
+      "@type": "dct:Dataset",
+      "v:scope": "archived-excerpt-triage-not-causal-certification",
+      "v:triples": 3630
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v4/operation-map.nt",
+      "@type": "dct:Dataset",
+      "v:scope": "historical-recorded-operations-not-complete-enumeration",
+      "v:triples": 3613
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v4/article-versions.nt",
+      "@type": "dct:Dataset",
+      "v:scope": "official-law-version-fingerprint-not-adopted-reason",
+      "v:triples": 36
+    }
+  ]
+}

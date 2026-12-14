@@ -1,0 +1,2 @@
+PREFIX v: <https://ryonakajima421.github.io/lawlod/research-v4/index.html#>
+SELECT ?change (COUNT(DISTINCT ?op) AS ?operations) WHERE { ?op a v:RecordedAmendmentOperation; v:representsChange ?change . } GROUP BY ?change ORDER BY DESC(?operations) ?change

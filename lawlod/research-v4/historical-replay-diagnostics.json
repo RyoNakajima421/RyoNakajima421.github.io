@@ -1,0 +1,222 @@
+[
+  {
+    "billId": "213-閣法-26",
+    "bodyLength": 7417,
+    "finalBodySha256": "b3031274c73d8a8a95301ea5c93d006e62a5dd7a2063e5d0cc2df41e1a35bf1e",
+    "numberFilledSha256": "b3031274c73d8a8a95301ea5c93d006e62a5dd7a2063e5d0cc2df41e1a35bf1e",
+    "replayedLength": 7417,
+    "sourceSha256": {
+      "adopted": "a18c060a3f24a9cf916c843dfcc38245bde1ba06eee1fdc8d4a5d11aaeada39d",
+      "final": "dd54744005fcf20cf45771146ce2d9aa05dc5722d76d52c05eb6651e65b9e222",
+      "original": "94f655d7122e8841c7ff686bf170fa925a1be2f0e91abf622fa137f0076a5c27"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7A22.htm",
+      "final": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240605044.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309026.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "213-閣法-34",
+    "bodyLength": 13268,
+    "finalBodySha256": "420900675b644d515ad682195d4bfd89e2c0e014db2d7333d146db1069861435",
+    "numberFilledSha256": "420900675b644d515ad682195d4bfd89e2c0e014db2d7333d146db1069861435",
+    "replayedLength": 13268,
+    "sourceSha256": {
+      "adopted": "d78e22be97a42fccfd8b5b5f0a13fc1cb1466d94e20c01417f7cf850b104e93e",
+      "final": "e8f032ae7f6376d6f97515c6a8cf10d011089e3b00cacf54adf6abbeb2c92442",
+      "original": "083d89a812460824299bc8d37084aa282075c7b9ab8297646ce13397b7ea7ade"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm",
+      "final": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "217-閣法-33",
+    "bodyLength": 39199,
+    "finalBodySha256": "e6961afdaa99ad398cd071081e92a60af04656cd0b47d7552dc0f096a63c1dae",
+    "numberFilledSha256": "e6961afdaa99ad398cd071081e92a60af04656cd0b47d7552dc0f096a63c1dae",
+    "replayedLength": 39199,
+    "sourceSha256": {
+      "adopted": "c4b1e4ccf55fe1fa4b83597f4e66a5ce3215e603b15e9093d9ccbfd95c048faf",
+      "final": "72976f1ab68a316627a3b885da061edcff4b19c8e33e05799f05ee5cd33fe62b",
+      "original": "c207330ea6af0a0ba6f037b291bff81912f49a9bd64a45948d60678b17bad44b"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/5_7A3A.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613067.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709033.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "217-閣法-34",
+    "bodyLength": 131144,
+    "finalBodySha256": "ec68e1ef454fc7a2379cecb6e017ff89a23b1f5e5fe572af986d304e6d347a00",
+    "numberFilledSha256": "ec68e1ef454fc7a2379cecb6e017ff89a23b1f5e5fe572af986d304e6d347a00",
+    "replayedLength": 131144,
+    "sourceSha256": {
+      "adopted": "fb548c30ab7d5c239879a3e17150554323e164c71894cf0793b0fb69db51e729",
+      "final": "eee1ec9777ad28f052ff1856d32258d7288d11acf2499b80d210e25ee300cded",
+      "original": "690fbf9d15d738463bc928de9e98423635bd121ca8b3ee6f2e123f1ea7fd8d9b"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/8_818A.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709034.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "217-閣法-59",
+    "bodyLength": 103594,
+    "finalBodySha256": "852c5f2d26531964fb4ae291c644e1c2ab91dffce39517abdc8deb1e4c353b81",
+    "numberFilledSha256": "852c5f2d26531964fb4ae291c644e1c2ab91dffce39517abdc8deb1e4c353b81",
+    "replayedLength": 103594,
+    "sourceSha256": {
+      "adopted": "a4340896f90c67bd1a717f14731c36e2ff772ff7ab6e5209e4500c4cd454a382",
+      "final": "d6990433f10f9b49bb9eb597a8b48ae437eb22ac0fb5272b13a18802cf367b2f",
+      "original": "294b51eb0a508c67433cf82c7759ef2b34a252b52f22f728b62cba4806228f32"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9EDA.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250620074.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709059.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "221-閣法-41",
+    "bodyLength": 13587,
+    "finalBodySha256": "97ef69118ecd811128aa74883fa06be9f8e6430445423b33eea821b52040f876",
+    "layoutExact": true,
+    "linearLengths": [
+      13587,
+      13587
+    ],
+    "numberFilledSha256": "1ffd49d2070548064e2aed05b26c701f937b8cd3e274f6a58daa02397080453f",
+    "replayedLength": 13587,
+    "sourceSha256": {
+      "adopted": "5addeb34543905b2835df57a1a27ebc96c4629655e269f5d89a60b6bc890cc73",
+      "final": "6363c09b2033eafd328dd620f2cb0dce2f37472118486ab8c28cde2a983a3b18",
+      "original": "f4f6136a685f399cbe81e8fd4fbd5e3669f027e145ec061667c3405b2192ad28"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260717059.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm"
+    },
+    "status": "mismatch",
+    "unresolved": false
+  },
+  {
+    "billId": "217-閣法-30",
+    "bodyLength": 133858,
+    "finalBodySha256": "3d02bd634b28813684d032cc16a954329676cb3057833165ec2577011494ae60",
+    "numberFilledSha256": "3d02bd634b28813684d032cc16a954329676cb3057833165ec2577011494ae60",
+    "replayedLength": 133858,
+    "sourceSha256": {
+      "adopted": "8792996f07e80875d5a45efe80440826fa60b7e70c9eafedb0aa45f38cbae324",
+      "final": "531f5a67d6c194885982e5a1607f005863f511f7578b0b7e2fb4a6f4b450e945",
+      "original": "c6133b706557356e6fd81d653661efd80a5b32c4d65d3e00b512cb8a2fca7597"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "218-衆法-1",
+    "bodyLength": 5451,
+    "finalBodySha256": "8177d4db0fe59e2a7ef2775f00d4772f31d20995a6600792d2f6779b06b1d43e",
+    "finalContainsDEL": false,
+    "layoutExact": false,
+    "linearLengths": [
+      5449,
+      5451
+    ],
+    "numberFilledSha256": "0a1ec2fb0150c0296816db09cea80ae99ddf49c36deb6f8ab10cb6f6e8b50835",
+    "replayContainsDEL": true,
+    "replayedLength": 5449,
+    "sourceSha256": {
+      "adopted": "52b2560e92f3a1641586734e684740cde9da3734112bad0a0aaee98cae9d6281",
+      "final": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "original": "997f277f7f7081a320fafff14fbf74c35108e56dd31f4b7bc951762ea7998d75"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm",
+      "final": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm"
+    },
+    "status": "mismatch",
+    "unresolved": true
+  },
+  {
+    "billId": "217-閣法-9",
+    "bodyLength": 11585,
+    "finalBodySha256": "18b8ef4552e1fb5f5aa7be89c849f50da76b81ab811cbc4fdc5f23380ac0427d",
+    "numberFilledSha256": "18b8ef4552e1fb5f5aa7be89c849f50da76b81ab811cbc4fdc5f23380ac0427d",
+    "replayedLength": 11585,
+    "sourceSha256": {
+      "adopted": "3965d14adfe35ddd5e177df002925a351a3d7cc06273d214d0a61f8f98d93ee7",
+      "final": "583716162fa359a50a230657f62ae67c05595d84d02245511810f29592c61968",
+      "original": "d241cb142df4a0513508094cf340c3fcd0646b748eb9c083805ede94215fa305"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm"
+    },
+    "status": "match"
+  },
+  {
+    "billId": "217-閣法-1",
+    "bodyLength": 268182,
+    "deletedTextSha256": "8f33beac9557be0cda9c22b131061f60145e020fe878c249c61f6a00a083b3a5",
+    "finalBodySha256": "d97efc6d6d52fd17f6961f5214741ccb9eae9f09439c91caf249751533464210",
+    "layoutExact": false,
+    "linearLengths": [
+      268203,
+      268182
+    ],
+    "numberFilledSha256": "3066dce9a2fb015205ae560df2861213e17e3407aad948c4167f0e98d5d9aee7",
+    "remainderExact": true,
+    "replayedLength": 268203,
+    "singleDeletionLength": 21,
+    "singleDeletionOffset": 34872,
+    "sourceSha256": {
+      "adopted": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+      "final": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "original": "6a6f8b8ecb0f0888819c3e823a8bd6094c4bec59db6e7e85bd59237981f6357c"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm"
+    },
+    "status": "mismatch",
+    "unresolved": true
+  },
+  {
+    "billId": "211-衆法-13",
+    "finalSha256": "9a4097def38d6662b8a301d0a46cc4c923325d66df457a41bfb40a9c2c2ec62e",
+    "replaySha256": "9a4097def38d6662b8a301d0a46cc4c923325d66df457a41bfb40a9c2c2ec62e",
+    "sourceHashes": {
+      "adopted": "f3968f082613dd92a8c834e91342aa9a0ede30f70733dddb6cc59618471ed5dc",
+      "final": "0d22ee19627d23a7c6039068299ec40848debceff914789d53fc1d9c0b786684",
+      "original": "0dc613c5c35e7f40f89b023ac89de9e088bff7151ab7e5b5475e94d3133c383b"
+    },
+    "sourceUrls": {
+      "adopted": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm",
+      "final": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm",
+      "original": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm"
+    },
+    "status": "match"
+  }
+]

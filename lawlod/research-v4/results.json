@@ -1,0 +1,57 @@
+{
+  "baseManifestSha256": "413a582dedec9ff25d9b36f7ee79572a1d45490db48a132229d8466a9de216d1",
+  "counts": {
+    "changesWithMultipleOperations": 36,
+    "followupChanges": 31,
+    "historicalFullReplayExact": 9,
+    "historicalFullReplayUnresolved": 2,
+    "linksTriaged": 213,
+    "linksWithoutStoredExcerpt": 35,
+    "mixedRoleSharedGroups": 15,
+    "multiChangeOperations": 11,
+    "newAdoptedReasonClaims": 0,
+    "observedArticleVersions": 3,
+    "operationBills": 28,
+    "operationToSelectedChangeEdges": 165,
+    "operations": 280,
+    "operationsWithAllThreeRawHashes": 117,
+    "selectedChangesMapped": 95,
+    "sourceGroups": 148,
+    "storedExcerptAvailableLinks": 178,
+    "v3FullSourceReviewOutstanding": 204,
+    "v3FullSourceReviewedLinks": 9
+  },
+  "edition": "R6.11-public-projection-4",
+  "limits": [
+    "Retrospective author-side excerpt and metadata triage; no full speech re-adjudication for 204 links.",
+    "Recorded operation mapping not independent exhaustive enumeration or legal certification.",
+    "Three actual e-Gov versions checked; article-level change fingerprint, not assessment of adoption motives.",
+    "Historical replay 9/11 remains; two unresolved, alternate PDFs located.",
+    "No third-party reuse or human review claimed."
+  ],
+  "operationClassification": {
+    "formal": 130,
+    "important": 145,
+    "terminology": 5
+  },
+  "operationDisposition": {
+    "exclude-formal-as-separate-change": 107,
+    "included-existing-record-or-component": 106,
+    "related-formal-operation-not-separately-counted": 23,
+    "represented-by-selected-records": 44
+  },
+  "triageDistribution": {
+    "B": 15,
+    "C": 22,
+    "G": 35,
+    "I": 62,
+    "K": 3,
+    "L": 6,
+    "O": 9,
+    "P": 30,
+    "R": 1,
+    "U": 18,
+    "V": 11,
+    "X": 1
+  }
+}

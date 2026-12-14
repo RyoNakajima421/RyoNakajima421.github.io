@@ -1,6 +1,6 @@
 {
   "base": "https://ryonakajima421.github.io/lawlod/",
-  "edition": "R6.11-public-projection-3",
+  "edition": "R6.11-public-projection-4",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -25,6 +25,29 @@
   "rebuildGuide": "UPDATE_GUIDE.md",
   "referenceTriples": 49002,
   "researchExtension": "research-v3/index.html",
+  "researchV4": "research-v4/index.html",
+  "researchV4Counts": {
+    "changesWithMultipleOperations": 36,
+    "followupChanges": 31,
+    "historicalFullReplayExact": 9,
+    "historicalFullReplayUnresolved": 2,
+    "linksTriaged": 213,
+    "linksWithoutStoredExcerpt": 35,
+    "mixedRoleSharedGroups": 15,
+    "multiChangeOperations": 11,
+    "newAdoptedReasonClaims": 0,
+    "observedArticleVersions": 3,
+    "operationBills": 28,
+    "operationToSelectedChangeEdges": 165,
+    "operations": 280,
+    "operationsWithAllThreeRawHashes": 117,
+    "selectedChangesMapped": 95,
+    "sourceGroups": 148,
+    "storedExcerptAvailableLinks": 178,
+    "v3FullSourceReviewOutstanding": 204,
+    "v3FullSourceReviewedLinks": 9
+  },
+  "researchV4GraphCatalog": "research-v4/graph-catalog.jsonld",
   "reuseStudy": "reuse-study/index.html",
   "sha256": {
     "jsonld": "50f247625b6d3579488a61fb6e9547e0f7f3bf86cab3f975e5e92faf6dc5e006",

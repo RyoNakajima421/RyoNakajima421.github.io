@@ -27,3 +27,6 @@ python research-v3/collect_222.py
 ## 5. 報告
 https://github.com/RyoNakajima421/RyoNakajima421.github.io/issues/new
 利用目的・版・ID・公式資料・結果・指摘を共有してください。個人情報は不要です。
+
+## 最新版からの追試
+このV3手順の入力は固定V3 ZIP（https://github.com/RyoNakajima421/RyoNakajima421.github.io/blob/4a2445408b6015f7ff183d262f0784922c7520ae/lawlod/LawLOD_PUBLIC.zip）。V4の研究拡張は ../research-v4/QUICKSTART.md を参照。

@@ -1,0 +1,80 @@
+{
+  "meti": {
+    "directRunnerHttpStatus": 403,
+    "interpretation": "Government explanation of gradual subsidy expansion to reduce distribution disruption; does not independently explain selection of December 31 as abolition date.",
+    "observedAt": "2026-12-14",
+    "officialWebDisplayReviewed": true,
+    "rawResponseVerified": false,
+    "url": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html"
+  },
+  "officialSession": {
+    "adoptedAmendmentRowsObserved": 0,
+    "amendmentIndex": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/html/h-shuhou222.html",
+    "amendmentIndexSha256": "51528f6dc129fb58c6e75a55bb27966cb6dbec99877e0d65677bc5afdb7990b5",
+    "carriedOverEnactedListed": 0,
+    "enactedListed": 23,
+    "listing": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/kaiji222.htm",
+    "listingSha256": "7bb44830f3f7d4ded5eefa5b5a4e3d00a351ad061bd811db4fed931e81f729ae",
+    "observedAt": "2026-12-14",
+    "scope": "Observed listing and adopted amendment index only; does not establish equality of all original and promulgated texts."
+  },
+  "versionProbe": {
+    "observations": [
+      {
+        "bodyNormalizedSha256": "14942d4b7a0cf0bec7ea000cb64e8985c00cce9d980abb8058ae0774fbab183e",
+        "bytes": 32562,
+        "role": "original",
+        "sha256": "f23baa09686adf707d48da876d936be2826b22601371bc8a7bf7b9cf62247b44",
+        "status": "retrieved",
+        "title": "●国会議員の秘書の給与等に関する法律の一部を改正する法律案",
+        "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22205002.htm"
+      },
+      {
+        "error": "HTTP Error 404: Not Found",
+        "errorType": "HTTPError",
+        "role": "promulgated",
+        "status": "not-retrieved",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118081.htm"
+      },
+      {
+        "bytes": 92181,
+        "role": "tax-adopted-pdf",
+        "sha256": "933ce6f5987dc4c6ae3d174992056c2603e25bbf7e870ccde5f0de57452282eb",
+        "status": "retrieved",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/pdf/217shu3an.pdf/$File/217shu3an.pdf"
+      },
+      {
+        "bytes": 139498,
+        "role": "fuel-adopted-pdf",
+        "sha256": "5db1c98d9b2485eca8682420fb11598dd11a1fb7a29f94f52dd6bfea1a709dfd",
+        "status": "retrieved",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/pdf/219shu1an.pdf/$File/219shu1an.pdf"
+      },
+      {
+        "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/402AC1000000049_20260401_507AC1000000092",
+        "article15Chars": 753,
+        "article15Sha256": "78d1783290da80b5d0116f2f523c867fccc6e5ed54319a72ba47752cf2019022",
+        "lawRevisionId": "402AC1000000049_20260401_507AC1000000092",
+        "sourceSha256": "fac46e6ed8c1a6055ad50b1967b7bfedf042d0fbc008009e7b3f1ced8dcde15c",
+        "status": "retrieved-identity-confirmed"
+      },
+      {
+        "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/402AC1000000049_20261118_508AC1000000081",
+        "article15Chars": 874,
+        "article15Sha256": "2624907f242e2bbd3e61561cbb315c83fe49b39b5dc2f4e453034f75766123e5",
+        "lawRevisionId": "402AC1000000049_20261118_508AC1000000081",
+        "sourceSha256": "795a80b430a8005890b58ead2a6c3dd4582935a803665cee66cb4c403a0dae5f",
+        "status": "retrieved-identity-confirmed"
+      },
+      {
+        "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/402AC1000000049_20270401_508AC1000000081",
+        "article15Chars": 750,
+        "article15Sha256": "2be716493878092700a1863d1a76b52e8738c1edb0c86297102f8e44b1ede9ed",
+        "lawRevisionId": "402AC1000000049_20270401_508AC1000000081",
+        "sourceSha256": "715da895a601f05de94e564672cd2ea7ebc488ee69e235755a99957bf2de4194",
+        "status": "retrieved-identity-confirmed"
+      }
+    ],
+    "observedAt": "2026-12-14T11:40:34+00:00"
+  }
+}

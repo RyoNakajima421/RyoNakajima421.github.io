@@ -1,0 +1,2 @@
+PREFIX v: <https://ryonakajima421.github.io/lawlod/research-v4/index.html#>
+SELECT ?scope ?code (COUNT(?r) AS ?n) WHERE { ?r a v:ArchivedRelationTriage; v:recordScope ?scope; v:archivedSupportCode ?code . } GROUP BY ?scope ?code ORDER BY ?scope ?code
