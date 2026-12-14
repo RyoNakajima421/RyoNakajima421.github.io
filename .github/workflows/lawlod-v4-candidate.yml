@@ -1,0 +1,41 @@
+name: Validate LawLOD V4 research candidate
+on:
+  push:
+    branches: [main]
+    paths: ['tools/lawlod_v4/**','.github/workflows/lawlod-v4-candidate.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install rdflib==7.5.0 playwright==1.56.0
+      - name: Verify and build from exact public V3
+        run: |
+          python3 -B tools/lawlod_v4/build_v4.py lawlod "$RUNNER_TEMP/lawlod-v4"
+          python3 "$RUNNER_TEMP/lawlod-v4/verify_release.py"
+      - name: Validate documented V4 reproduction using public data only
+        run: |
+          python3 -B "$RUNNER_TEMP/lawlod-v4/research-v4/build_v4.py" "$RUNNER_TEMP/lawlod-v4" "$RUNNER_TEMP/reproduced" --research-only
+          python3 - <<'PY'
+          from pathlib import Path
+          import os
+          p=Path(os.environ["RUNNER_TEMP"]); r=p/"reproduced"; base=p/"lawlod-v4/research-v4"
+          files=sorted(x for x in r.iterdir() if x.is_file())
+          assert len(files)>=18
+          for x in files:assert x.read_bytes()==(base/x.name).read_bytes(),x.name
+          print("V4_REPRODUCED",len(files))
+          PY
+      - name: Browser regression and new research checks
+        run: |
+          python3 -m playwright install --with-deps chromium
+          python3 -B tools/lawlod_v4/browser.py "$RUNNER_TEMP/lawlod-v4"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lawlod-v4-candidate
+          path: ${{ runner.temp }}/lawlod-v4/LawLOD_PUBLIC.zip
+          retention-days: 14
