@@ -1,0 +1,5 @@
+PREFIX v: <https://ryonakajima421.github.io/lawlod/review/index.html#>
+SELECT ?speech (COUNT(DISTINCT ?change) AS ?changes) (COUNT(DISTINCT ?assessment) AS ?scopes)
+WHERE { ?r a v:SourceSpecificAssessment ; v:speechID ?speech ; v:change ?change ; v:assessment ?assessment . }
+GROUP BY ?speech HAVING (COUNT(DISTINCT ?change) > 1 && COUNT(DISTINCT ?assessment) > 1)
+ORDER BY ?speech

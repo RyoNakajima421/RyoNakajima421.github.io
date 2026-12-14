@@ -1,0 +1,66 @@
+{
+  "edition": "R6.11-public-projection-4",
+  "sourceRun": 49300667701,
+  "sourceJob": 151691797663,
+  "scope": "Official historical law version and article text retrieved; comparison/background only",
+  "records": [
+    {
+      "sourceId": "R6-fuel-existing-penalty",
+      "requestedRevision": "332AC0000000055_20241001_506AC0000000008",
+      "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000055_20241001_506AC0000000008",
+      "status": "historical-revision-identity-and-article-text-verified",
+      "responseSha256": "f7cdbd87c7d79a1052fc2c6e602668cb420a30d14e501095d8ed90040a04a4c1",
+      "bytes": 156256,
+      "articles": [
+        {
+          "number": "27",
+          "characters": 439,
+          "normalizedSha256": "541a06578a786b73b63427ce253e6bd7e6f781fea40a5e0c912ba5ee8a6b6400",
+          "terms": {
+            "還付": 3,
+            "十年以下": 1,
+            "百万円以下": 1,
+            "三倍": 4,
+            "法人": 0
+          }
+        }
+      ],
+      "scope": "comparison of existing penalties, not adoption rationale"
+    },
+    {
+      "sourceId": "R6-fuel-local-penalty",
+      "requestedRevision": "330AC0000000104_20240401_506AC0000000008",
+      "apiURL": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000104_20240401_506AC0000000008",
+      "status": "historical-revision-identity-and-article-text-verified",
+      "responseSha256": "a792899cb136abea47bc1ecf90d26f3769fdd96f85a04f8158fbefe7c6aa03b4",
+      "bytes": 90361,
+      "articles": [
+        {
+          "number": "15",
+          "characters": 491,
+          "normalizedSha256": "03af133caaeae9c931b45fe15a25c02a942f319abbe8ce10dac9f7843ab10e85",
+          "terms": {
+            "還付": 3,
+            "十年以下": 1,
+            "百万円以下": 1,
+            "三倍": 4,
+            "法人": 0
+          }
+        },
+        {
+          "number": "16",
+          "characters": 177,
+          "normalizedSha256": "72b7dc50e70da9f119b728056bcc9df9b7afc57de65dca5c3cc3b86a0baa25f0",
+          "terms": {
+            "還付": 0,
+            "十年以下": 0,
+            "百万円以下": 0,
+            "三倍": 0,
+            "法人": 5
+          }
+        }
+      ],
+      "scope": "comparison of existing penalties, not adoption rationale"
+    }
+  ]
+}

@@ -1,0 +1,1073 @@
+{
+  "edition": "R6.11-public-projection-4",
+  "manifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "observedAt": "2026-12-14T13:47:44.466995+00:00",
+  "scope": "23 enacted bills submitted in session 222, fixed cohort; official index, progress and available original/final documents; comparison is whitespace-only after declared heading/reason/signature removal; differences not automatically amendments",
+  "listing": {
+    "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/kaiji222.htm",
+    "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/kaiji222.htm",
+    "bytes": 58708,
+    "sha256": "7bb44830f3f7d4ded5eefa5b5a4e3d00a351ad061bd811db4fed931e81f729ae"
+  },
+  "promulgationIndex": {
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji222_l.htm",
+    "resolvedURL": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji222_l.htm",
+    "bytes": 7110,
+    "sha256": "b904333d6fdd139e0bfd82c4708ac70dfd67ad7b2a417ef10b15ba311db4f900"
+  },
+  "amendmentIndex": {
+    "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/html/h-shuhou222.html",
+    "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/html/h-shuhou222.html",
+    "bytes": 21493,
+    "sha256": "51528f6dc129fb58c6e75a55bb27966cb6dbec99877e0d65677bc5afdb7990b5"
+  },
+  "enactedSubmittedCount": 23,
+  "carriedOverEnactedCount": 0,
+  "adoptedAmendmentIndexRows": 0,
+  "officialPromulgationLinks": 0,
+  "statusCounts": {
+    "original-only": 23
+  },
+  "rows": [
+    {
+      "billId": "222-衆法-2",
+      "title": "国会議員の秘書の給与等に関する法律の一部を改正する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "81",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE374A.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE374A.htm",
+        "bytes": 11084,
+        "sha256": "2fc13486d198c7a27f7d80efce336f51b9b8b07e40a91a8233a115fa8da4e7d1"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n81",
+      "observedLawNumber": 81,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205002.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205002.htm",
+        "bytes": 6667,
+        "sha256": "40cda31c8319831ac90650db5c10a93a3a5e441d1c51870d1677be3dfe4256d0"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205002.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205002.htm",
+        "bytes": 32562,
+        "sha256": "f23baa09686adf707d48da876d936be2826b22601371bc8a7bf7b9cf62247b44"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118081.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118081.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-衆法-4",
+      "title": "フュージョンエネルギーの研究開発及び利用の推進に関する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3866.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3866.htm",
+        "bytes": 11065,
+        "sha256": "613344c54dc415bb3248bdb0c05b65e3b438c2705739d1b8694e74a3b0db9ed9"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205004.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205004.htm",
+        "bytes": 6679,
+        "sha256": "05302ce7b16d8b0278411cd4d04f729f7c9a45704ec06ec396d43cec8e924f26"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205004.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205004.htm",
+        "bytes": 19917,
+        "sha256": "e558a66f01b92f35db1da6d74c23995f6e95143165d96b7114349ca363558a82"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-衆法-5",
+      "title": "官公庁施設の建設等に関する法律の一部を改正する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE386A.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE386A.htm",
+        "bytes": 11043,
+        "sha256": "bf07eae381eb94088a8fb5d7a18eb2171cea6931f8a681b8c4453009fd2cbdf4"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205005.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205005.htm",
+        "bytes": 6655,
+        "sha256": "2d1de6a190ca33953d890bea8f81bc34813f04a9556e67baafeed6810107b5a8"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205005.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205005.htm",
+        "bytes": 11288,
+        "sha256": "1bd20d5de39389f4faa61255ef7a0774a721cbc98f2ac2a9d69220de9a38f35c"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-衆法-6",
+      "title": "豪雪地帯対策特別措置法の一部を改正する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE386E.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE386E.htm",
+        "bytes": 11037,
+        "sha256": "cb1ffcf463d39916eb43540d5f3dcaf7a50013a5e471c29a20535d19ac174038"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205006.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22205006.htm",
+        "bytes": 6631,
+        "sha256": "8f365a70cd3052bd380bde69cbd536b9b7536a39d01ae95c53257accf6590ba4"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205006.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205006.htm",
+        "bytes": 7582,
+        "sha256": "c7aa78497a75d9fb61927b802d951d457be40054574349faffb09a04fd765ec9"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-閣法-2",
+      "title": "一般職の職員の給与に関する法律等の一部を改正する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "79",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3442.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3442.htm",
+        "bytes": 10505,
+        "sha256": "3ede0bf5b247a650608996649674484cb2443c92aac60a9150e9550a874841fb"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n79",
+      "observedLawNumber": 79,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209002.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209002.htm",
+        "bytes": 6599,
+        "sha256": "2d024e6a09873705f823fa23d13b8e72ca0542444098737d46d8efa8fac0166c"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209002.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209002.htm",
+        "bytes": 5859680,
+        "sha256": "d97285e33deac441887f5ceb8ebe4351cb5532677a5daa89dea2107599a070d2"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118079.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118079.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-3",
+      "title": "特別職の職員の給与に関する法律及び二千二十七年国際園芸博覧会政府委員の設置に関する臨時措置法の一部を改正する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "80",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3456.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3456.htm",
+        "bytes": 10735,
+        "sha256": "9dfe607858a16b12b6b6ae8cf3efa3d4f7a2a3fdacfaf2310899c2d31c5d4daf"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n80",
+      "observedLawNumber": 80,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209003.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209003.htm",
+        "bytes": 6779,
+        "sha256": "823f94d2d80c04c92deb743a992989bb2cf78d74b3ffa4f91186452564ee354d"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209003.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209003.htm",
+        "bytes": 12218,
+        "sha256": "11e1483baea7ddf943bc77d6cf59a800390b5e6f8988d87cc21c1c4ad1bbadd3"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118080.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118080.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-4",
+      "title": "国家公務員災害補償法及び国家公務員共済組合法の一部を改正する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "82",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE346A.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE346A.htm",
+        "bytes": 10553,
+        "sha256": "7b50724463187ab43d79af2b13f8f0676962151eba38c57e63a5a3292b7ef0d5"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n82",
+      "observedLawNumber": 82,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209004.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209004.htm",
+        "bytes": 6635,
+        "sha256": "3361dfbcd92bd8253371377af5c4f1b0e85f111a8f3e87906ee7450f963db0e2"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209004.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209004.htm",
+        "bytes": 12298,
+        "sha256": "0353c932771af9d4c39a4a3cf5e920ffa8e813f5a3dd025e545549e3e491f425"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118082.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118082.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-5",
+      "title": "地方公務員災害補償法及び地方公務員等共済組合法の一部を改正する法律案",
+      "priorPublished": "2026-11-20",
+      "priorLawNumber": "86",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE347E.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE347E.htm",
+        "bytes": 10562,
+        "sha256": "2d5112edbb7c5cd66d0b72682cffce8856e929bd9e61e9f7e757e0f6bcfff68e"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月20日\n／\n86",
+      "observedLawNumber": 86,
+      "observedPromulgationDate": "2026-11-20",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209005.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209005.htm",
+        "bytes": 6641,
+        "sha256": "cfe4ed1b5bee8343a1b620f0ce5697b3cce3a0bf4e88ba8b0b47d570ecc85069"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209005.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209005.htm",
+        "bytes": 17178,
+        "sha256": "c834ce56199025bf53212f747f77c6edc8971bd752bdc614c908043c760b28f5"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261120086.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261120086.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-6",
+      "title": "裁判官の報酬等に関する法律の一部を改正する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "84",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3492.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3492.htm",
+        "bytes": 10481,
+        "sha256": "96e7a467c756b3700000aa935dddafb5b2cd4b9d62036bd2076698e1ed8c01da"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n84",
+      "observedLawNumber": 84,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209006.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209006.htm",
+        "bytes": 6581,
+        "sha256": "6814134d6237d323ccf6ebdae66c6e26e7d7a7c64160926727cbf6f556f91ef8"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209006.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209006.htm",
+        "bytes": 41886,
+        "sha256": "f4b1a635bc3378e2f037a440e231a36a6cfaff39927a81a45b85133fc845bb75"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118084.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118084.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-7",
+      "title": "検察官の俸給等に関する法律の一部を改正する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "85",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34A6.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34A6.htm",
+        "bytes": 10481,
+        "sha256": "32e6d7a5c56d61c94838e3b39e53b4ebc70cef7225f911f7724c58d27574c767"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n85",
+      "observedLawNumber": 85,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209007.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209007.htm",
+        "bytes": 6581,
+        "sha256": "0be10092fe02e79dce15cf616f6f7d5d4dfd7cba8867dfee7963d01c4e188229"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209007.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209007.htm",
+        "bytes": 42029,
+        "sha256": "1d7d4396fd8bfdc3447915931480924b94c80b491a8598ae14a418336996ad73"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118085.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118085.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-9",
+      "title": "特定Ｂ型肝炎ウイルス感染者給付金等の支給に関する特別措置法の一部を改正する法律案",
+      "priorPublished": "2026-11-20",
+      "priorLawNumber": "88",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34CE.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34CE.htm",
+        "bytes": 10618,
+        "sha256": "5d76a18ca5cbe851b481545a377f37069364cebd0509693d87b9a4617eb1e736"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月20日\n／\n88",
+      "observedLawNumber": 88,
+      "observedPromulgationDate": "2026-11-20",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209009.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209009.htm",
+        "bytes": 6677,
+        "sha256": "d7a5c1d25a46574b5a23417d8c512549465564380d56a628b53610c9550a8c5a"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209009.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209009.htm",
+        "bytes": 7015,
+        "sha256": "5ff0ffa4eebc36bf0cd67e3f1e53867d28e42e776e6f09911599ad37f323eda9"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261120088.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261120088.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-10",
+      "title": "防衛省の職員の給与等に関する法律の一部を改正する法律案",
+      "priorPublished": "2026-11-20",
+      "priorLawNumber": "89",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34E2.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34E2.htm",
+        "bytes": 10517,
+        "sha256": "7ea661b92202d1ea007e54d7902bb133c5bdd6e38d9a6aefbf6ef092cf8fd80f"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月20日\n／\n89",
+      "observedLawNumber": 89,
+      "observedPromulgationDate": "2026-11-20",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209010.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209010.htm",
+        "bytes": 6602,
+        "sha256": "94e665b4bbd31603b0b8d3d74ce9cf270d01e929f21bf04ba324b4927bbc6843"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209010.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209010.htm",
+        "bytes": 1319433,
+        "sha256": "ab6034794bb10d0886eb5347a7291b87ca5a1ec66419d24afe7de038596b0933"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261120089.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261120089.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-11",
+      "title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律案",
+      "priorPublished": "2026-12-09",
+      "priorLawNumber": "92",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34F6.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34F6.htm",
+        "bytes": 10570,
+        "sha256": "dd0b8c04c0ce984ffe4f00de17d0c7612f350488ac2b47584dd3a69fedb5791f"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年12月 9日\n／\n92",
+      "observedLawNumber": 92,
+      "observedPromulgationDate": "2026-12-09",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209011.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209011.htm",
+        "bytes": 6649,
+        "sha256": "5f210e21fa395fe64bac5ac7416b84536a09d86df97130331fd3a32fed721234"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209011.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209011.htm",
+        "bytes": 33184,
+        "sha256": "83dc70779f074eacb714c01180a0c53a6c865337fffa94b520bebdc5d78454d6"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261209092.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261209092.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-12",
+      "title": "特定貨物保険契約及び特定船舶保険契約の履行の確保に関する特別措置法案",
+      "priorPublished": "2026-12-09",
+      "priorLawNumber": "93",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE350A.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE350A.htm",
+        "bytes": 10562,
+        "sha256": "7c677d7ccc20c9c7889799b8f042f89ffba2f42dd7b959b89a9cc53fb85b8d6f"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年12月 9日\n／\n93",
+      "observedLawNumber": 93,
+      "observedPromulgationDate": "2026-12-09",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209012.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209012.htm",
+        "bytes": 6643,
+        "sha256": "6ca913d360494239b961736eefaf441d619f5df4fb42fb54ea87445541557a79"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209012.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209012.htm",
+        "bytes": 21463,
+        "sha256": "05a04613b5056c00d328cf04193a437ee3160de7704fb0c484bad2729aa6d8f0"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261209093.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261209093.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-13",
+      "title": "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE351E.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE351E.htm",
+        "bytes": 10521,
+        "sha256": "a664146a4709f00fc983c591913abf5f37603c5b2e08e6709f39c7fd0af3fc33"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209013.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209013.htm",
+        "bytes": 6631,
+        "sha256": "89439e6a79b61a62fbf452682b68f7e1143afadd1bb1b547e67278fbef3b2655"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209013.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209013.htm",
+        "bytes": 21257,
+        "sha256": "3a6165263ce0801d187ab4e3541266f1d26080bf1ebd244fa6a16e02c98236e0"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-閣法-14",
+      "title": "公害健康被害の補償等に関する法律の一部を改正する法律案",
+      "priorPublished": "2026-11-20",
+      "priorLawNumber": "87",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3532.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3532.htm",
+        "bytes": 10505,
+        "sha256": "47ef82e27a9413ca6990c2f61f07f63dbe266d488aed8cd5aa3d60c83584e418"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月20日\n／\n87",
+      "observedLawNumber": 87,
+      "observedPromulgationDate": "2026-11-20",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209014.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209014.htm",
+        "bytes": 6601,
+        "sha256": "7575479528f9c7138471838e1983c409f6945b0e3a8b24cc4a8375d0f38020ad"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209014.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209014.htm",
+        "bytes": 7439,
+        "sha256": "dfaa1c62d66fc5ab4c3f8df9e39166a317470f48871f391e0d3bc13371dea7c6"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261120087.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261120087.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-15",
+      "title": "警察官職務執行法の一部を改正する法律案",
+      "priorPublished": "2026-12-09",
+      "priorLawNumber": "91",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3626.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3626.htm",
+        "bytes": 10434,
+        "sha256": "7c10b1df571700a5115e61249d9982eb21724a504cae41cf799e94831a2fbed5"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年12月 9日\n／\n91",
+      "observedLawNumber": 91,
+      "observedPromulgationDate": "2026-12-09",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209015.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209015.htm",
+        "bytes": 6553,
+        "sha256": "11177e4afc3e169c15f9cfae7e5e34fd90c32d9f85c808b7bd1608f3c492d005"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209015.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209015.htm",
+        "bytes": 16909,
+        "sha256": "158166e31db7589f9de3bfe3132149be161f4c0d3d45a7662eeb24dc1f716be8"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261209091.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261209091.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-16",
+      "title": "地方公共団体の議会の議員及び長の選挙期日等の臨時特例に関する法律案",
+      "priorPublished": "2026-11-18",
+      "priorLawNumber": "83",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE363A.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE363A.htm",
+        "bytes": 10588,
+        "sha256": "8537fc8aceee071727567fcdee63681759030e790bfd489126549a25c560ce0e"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年11月18日\n／\n83",
+      "observedLawNumber": 83,
+      "observedPromulgationDate": "2026-11-18",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209016.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209016.htm",
+        "bytes": 6637,
+        "sha256": "0f35abd38422d06e45ed455d84e75e328752fe867013d02778ec8f10d80ef6aa"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209016.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209016.htm",
+        "bytes": 16633,
+        "sha256": "85d41d72fa1bedf4c213d5902a9ca208d257534a03f8ac46c07088ba668b807b"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261118083.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261118083.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    },
+    {
+      "billId": "222-閣法-17",
+      "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE364E.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE364E.htm",
+        "bytes": 10611,
+        "sha256": "62c9a0f1be6d5b9c655b35b4719b8df1625f2b4406bba75b804b0908a984ea3e"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209017.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209017.htm",
+        "bytes": 6691,
+        "sha256": "2b6a849cc92a2367dc290d230c1f6d59b84f01e7ff08608d49069cbd7ce99184"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209017.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209017.htm",
+        "bytes": 16861,
+        "sha256": "511605a165b59ae93f4305bd49aa6035d72eb4d5de4750a325c1389c0639c61c"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-閣法-18",
+      "title": "重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36CA.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36CA.htm",
+        "bytes": 10681,
+        "sha256": "55379d6e72d69f1c3b5b4dcd7681fa80eeda2c6427e24f4009e387b5400069d6"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209018.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209018.htm",
+        "bytes": 6757,
+        "sha256": "035e45c1cab75c86077175382f9a0c281dfd0bf9292ea51e2915d9864c01d504"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209018.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209018.htm",
+        "bytes": 49486,
+        "sha256": "4be262b0308cb03c3d31294f86884aea6010f838b5de8dd1fcda012522804be6"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-閣法-19",
+      "title": "法人等の実質的支配者に係る情報の把握等に関する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36DE.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36DE.htm",
+        "bytes": 10465,
+        "sha256": "9e0053178fafb671ea3935f013719c744f5f1724b11b36f86461389e89549095"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209019.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209019.htm",
+        "bytes": 6595,
+        "sha256": "801f77ce2de20b0c0feb227cc97c3c46a588e53dd3a12c274a7b4f6b996e8934"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209019.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209019.htm",
+        "bytes": 46899,
+        "sha256": "06be6399197bc19e02a3ceb288fa6291ccaf1aad739d23806603d9ae80d0cb68"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-閣法-20",
+      "title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律案",
+      "priorPublished": "",
+      "priorLawNumber": "",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36F2.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36F2.htm",
+        "bytes": 10625,
+        "sha256": "80396f8e9dab776cc7b7342b39e03c4a682739a5e0e6c8687999f02424d1a1b7"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "／",
+      "finalIndexMatches": 0,
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209020.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209020.htm",
+        "bytes": 6715,
+        "sha256": "699080be5216679e609018da2f6e5058d1d9ea96920ad994cc6dd253827fe9ef"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209020.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209020.htm",
+        "bytes": 92975,
+        "sha256": "67c797d06be4d3651d5da92c94a37da34e5bfdb555307fb758fd0540a3d21643"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalStatus": "no-unique-promulgated-text-locator"
+    },
+    {
+      "billId": "222-閣法-21",
+      "title": "商法及び国際海上物品運送法の一部を改正する法律案",
+      "priorPublished": "2026-12-02",
+      "priorLawNumber": "90",
+      "comparisonStatus": "original-only",
+      "progress": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3706.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3706.htm",
+        "bytes": 10484,
+        "sha256": "f62a89986ab9d77a4f11aba9da8d7cd0cab74d45b108fed25af038fbc8f4d72d"
+      },
+      "houseResult": "可決",
+      "senateResult": "可決",
+      "promulgationField": "令和 8年12月 2日\n／\n90",
+      "observedLawNumber": 90,
+      "observedPromulgationDate": "2026-12-02",
+      "finalIndexMatches": 0,
+      "finalLocatorMethod": "official progress date/law number; candidate direct URL, verify body title",
+      "textIndexErrors": [],
+      "textIndex": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209021.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/g22209021.htm",
+        "bytes": 6583,
+        "sha256": "311b826b2463a26c1bd24f8202ce129d278e36e24d5449aaf791848ec12e09a9"
+      },
+      "originalIndexMatches": 1,
+      "originalErrors": [],
+      "original": {
+        "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209021.htm",
+        "resolvedURL": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22209021.htm",
+        "bytes": 150347,
+        "sha256": "420c3b41430fb02807b7d01a7ff95646cb8eb91232e96274a890cfaca9a1dc3c"
+      },
+      "originalStatus": "retrieved-title-confirmed",
+      "finalErrors": [
+        {
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22220261202090.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22220261202090.htm",
+          "errorType": "HTTPError",
+          "httpStatus": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "finalStatus": "not-retrieved"
+    }
+  ],
+  "newReasonClaims": 0,
+  "sourceRun": 49300881544,
+  "sourceJob": 151692550860
+}

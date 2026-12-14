@@ -1,0 +1,12 @@
+recordScope,assessment,distinctChangeSpeechPairs
+context,context-only,16
+context,description-only,6
+context,individual-explanation,23
+context,package-explanation,4
+individual,context-only,12
+individual,description-only,4
+individual,individual-explanation,70
+individual,package-explanation,6
+package-explicit,context-only,3
+package-explicit,individual-explanation,15
+package-explicit,package-explanation,8

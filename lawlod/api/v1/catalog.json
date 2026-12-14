@@ -1,6 +1,7 @@
 {
   "base": "https://ryonakajima421.github.io/lawlod/",
-  "edition": "R6.11-public-projection-4",
+  "baseResearchEdition": "R6.11-public-projection-4",
+  "edition": "R6.11-public-projection-4-research-ui-1",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -15,6 +16,15 @@
     "session222PromulgationConfirmed": 15,
     "sourceSpecificReviewedLinkRows": 9,
     "unreviewedLinkRows": 204
+  },
+  "fullSpeechReview": {
+    "catalog": "review/study/graph-catalog.jsonld",
+    "coverage": "review/semantic-review-coverage-2026-12-14.csv",
+    "distinctChangeSpeechPairs": 167,
+    "graph": "review/study/speech-assessments.nt",
+    "links": 178,
+    "results": "review/study/results.json",
+    "status": "AI-assisted-source-specific-not-causal-certification"
   },
   "graphCatalog": "research-v3/graph-catalog.jsonld",
   "links": {

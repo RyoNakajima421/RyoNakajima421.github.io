@@ -1,0 +1,94 @@
+{
+  "baseV4ManifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "distinctChangeSpeechPairs": 167,
+  "distinctSpeeches": 123,
+  "followupChanges": 31,
+  "followupWithIndividualExplanation": 16,
+  "fullSpeechLinkRows": 178,
+  "graphTriples": 1958,
+  "inputs": {
+    "links.csv": "770e00245b966ffb8c4db4604eccfb55198b6d00dc531f20b457f7f180a6e702",
+    "readable-changes.csv": "03d4bea80fd920c2411c950ff937e4d4928574ee2799b20637793e0a90822329",
+    "research-v4/followup-enriched.csv": "7ce25310e248aaee7a9b584b5a6e556c4cb38b33fe9d89302139e2394dcb58a3",
+    "review/full-speech-semantic-review-2026-12-14-part1.csv": "4f3295c65962b335b8dcf825fa04694975ed52feb38f602224be4c61ab558b01",
+    "review/full-speech-semantic-review-2026-12-14-part2.csv": "22c81b070d49c3250d0fed4c87b890d4066c2b002589d45c63cc938297f1744d",
+    "review/full-speech-semantic-review-2026-12-14-part3.csv": "41d7876ad249ab9920c89073b552934fe459bb11d2f64027c9f85fcf8b8bc081",
+    "review/full-speech-semantic-review-summary-2026-12-14.json": "95cd9426d4242ac8e376c6af01b12149b6083f57e097f9405e57d51e270f2e9e",
+    "review/semantic-review-coverage-2026-12-14.csv": "273ecc77556496a0c54ea3d0583f7165af761b213f82bdb4ab0be8586122ecb1"
+  },
+  "limitations": [
+    "Selected links only; 35 rows outside full-speech review, not classified by this study",
+    "Repeated source IDs are deduplicated by speech ID and change ID",
+    "AI-assisted source-specific judgments, not independent human review",
+    "Individual explanation may apply to one component or a proposed version, not every component or final adoption",
+    "Mixed groups are not a population estimate or measured learning effect"
+  ],
+  "mixedSharedSpeeches": 5,
+  "pairAssessments": {
+    "context-only": 31,
+    "description-only": 10,
+    "individual-explanation": 108,
+    "package-explanation": 18
+  },
+  "reasonLinkRows": 213,
+  "recordScopeVsSourcePairs": [
+    {
+      "assessment": "context-only",
+      "count": 16,
+      "recordScope": "context"
+    },
+    {
+      "assessment": "description-only",
+      "count": 6,
+      "recordScope": "context"
+    },
+    {
+      "assessment": "individual-explanation",
+      "count": 23,
+      "recordScope": "context"
+    },
+    {
+      "assessment": "package-explanation",
+      "count": 4,
+      "recordScope": "context"
+    },
+    {
+      "assessment": "context-only",
+      "count": 12,
+      "recordScope": "individual"
+    },
+    {
+      "assessment": "description-only",
+      "count": 4,
+      "recordScope": "individual"
+    },
+    {
+      "assessment": "individual-explanation",
+      "count": 70,
+      "recordScope": "individual"
+    },
+    {
+      "assessment": "package-explanation",
+      "count": 6,
+      "recordScope": "individual"
+    },
+    {
+      "assessment": "context-only",
+      "count": 3,
+      "recordScope": "package-explicit"
+    },
+    {
+      "assessment": "individual-explanation",
+      "count": 15,
+      "recordScope": "package-explicit"
+    },
+    {
+      "assessment": "package-explanation",
+      "count": 8,
+      "recordScope": "package-explicit"
+    }
+  ],
+  "reviewedChanges": 95,
+  "selectedChanges": 95,
+  "sharedSpeeches": 24
+}
