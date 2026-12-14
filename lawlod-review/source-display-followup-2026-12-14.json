@@ -1,0 +1,103 @@
+{
+  "schema": "lawlod-source-display-followup-1",
+  "baseEdition": "R6.11-public-projection-4",
+  "baseManifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "baseFreshAuditRun": 49282476430,
+  "scope": "Targeted semantic review of displayed relevant source portions; not raw-response retrieval or independent peer review. Only one-page agreement is entirely visually inspected. No general full-document claim.",
+  "records": [
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-0ff3fd5c8ba27b790fd70d9b6e462f08",
+      "changeId": "217-kaku-1-pension-withholding",
+      "sourceId": "C4-nta-pension",
+      "sourceURL": "https://www.nta.go.jp/users/gensen/2025kiso/index.htm",
+      "method": "official indexed HTML display",
+      "locator": "改正の概要 1(2)・令和7年分の年末調整における留意事項",
+      "assessment": "description-only",
+      "finding": "基礎控除額改正に伴い、翌年以後の源泉徴収税額表及び公的年金の控除額を改めることを説明。具体額・適用日の立法上の選択理由までは示さない。",
+      "limit": "公式ページの索引表示を再確認したが、生HTTP応答・保存引用の文字列照合は未確認。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    },
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-6d4f424bffb0eb24fc07ba700985a9b2",
+      "changeId": "217-kaku-1-pension-withholding",
+      "sourceId": "C6-nta-pension-qa-20250530",
+      "sourceURL": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf#page=5",
+      "method": "official PDF parsed text and page image",
+      "locator": "2025-05-30版、紙面3頁（PDF第5頁）1-2、3項",
+      "assessment": "description-only",
+      "finding": "公的年金の源泉徴収に用いる控除額の計算と2025年12月の精算を説明。成立後の実施説明であり個々の金額・期日の採択理由の証明ではない。",
+      "limit": "該当ページを画像で再確認。全31頁の意味査読・生原本ハッシュは未確認。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    },
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-04266520043a3ae6dec00e22b1f7e962",
+      "changeId": "added-213-衆法-13-3",
+      "sourceId": "A3-politics-agreement-0531",
+      "sourceURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+      "method": "official party PDF visual inspection of entire single page",
+      "locator": "2024-05-31 署名入り 政治資金制度改革に向けた合意事項 第2項",
+      "assessment": "context-only",
+      "finding": "政治資金の透明性向上という合意全体の目的と、政党から政治家個人への寄附に関する例外廃止を明示。1年間の経過措置の理由は記載されない。",
+      "limit": "全1頁の画像を直接確認。生PDFハッシュ未取得。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    },
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-119320c714220d8be122c514b0c24b5a",
+      "changeId": "added-213-衆法-13-5",
+      "sourceId": "A3-politics-agreement-0531",
+      "sourceURL": "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf",
+      "method": "official party PDF visual inspection of entire single page",
+      "locator": "2024-05-31 署名入り 政治資金制度改革に向けた合意事項 第2項",
+      "assessment": "package-explanation",
+      "finding": "透明性向上を目指す合意全体に年間上限と10年経過後の資料公開が含まれる。10年という具体的期間の選択理由や政策効果はこの資料だけで判定できない。",
+      "limit": "全1頁の画像を直接確認。生PDFハッシュ未取得。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    },
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-10c5e49dd6e470b0359b6c41bc825472",
+      "changeId": "added-218-衆法-1-1",
+      "sourceId": "C6-meti-20251107",
+      "sourceURL": "https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html",
+      "method": "official indexed HTML display",
+      "locator": "2025-11-07 冒頭発言 ガソリン・軽油の当分の間税率の廃止に向けた補助金の段階的拡充",
+      "assessment": "context-only",
+      "finding": "六党合意の日程と、急な価格変動による流通混乱を抑える補助金の段階的引上げを説明。廃止日それ自体の比較選択理由は明示しない。",
+      "limit": "公式サイトの索引表示による確認。直接HTTP取得は未確認。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    },
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-420bccd8474f26f63533a9f31433e458",
+      "changeId": "added-218-衆法-1-5",
+      "sourceId": "R6-fuel-existing-penalty",
+      "sourceURL": "https://laws.e-gov.go.jp/document?lawid=332AC0000000055_20241001_506AC0000000008",
+      "method": "official historical law indexed display",
+      "locator": "揮発油税法第27条第1項第2号・第2項、2024-10-01施行版",
+      "revisionId": "332AC0000000055_20241001_506AC0000000008",
+      "assessment": "context-only",
+      "finding": "既存の不正還付罰則と還付額に応じた罰金特例の比較資料。今回の新設罰則の選択理由又は実際に立法者がこの規定を参照した証拠ではない。",
+      "limit": "時点を明示した公式条文表示。API本文・生応答未取得。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    },
+    {
+      "linkURI": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#link-2fecf565d5174bf63ed5b39e1c39642c",
+      "changeId": "added-218-衆法-1-5",
+      "sourceId": "R6-fuel-local-penalty",
+      "sourceURL": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731",
+      "method": "official historical law indexed display with same-revision cross-check",
+      "locator": "地方揮発油税法第15条第1項第2号・第2項、第16条、2024-04-01施行版",
+      "revisionId": "330AC0000000104_20240401_506AC0000000008",
+      "corroborationURL": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240401",
+      "assessment": "context-only",
+      "finding": "2024-07-31時点の版IDを確認し、同一版の別時点指定で不正還付罰則・罰金特例・両罰等の条文を確認。新設罰則の理由ではなく既存制度との比較。",
+      "limit": "両公式表示で版IDが一致。API本文・生応答未取得。",
+      "causalCertification": "not-certified",
+      "reviewDate": "2026-12-14"
+    }
+  ]
+}
