@@ -1,0 +1,1126 @@
+{
+  "schema": "lawlod-fresh-source-observation-1",
+  "edition": "R6.11-public-projection-4",
+  "baseContentCommit": "3a41e2bc8dd449ab654f3178139c9f16178b36e7",
+  "baseManifestSha256": "169ff0db273c50e2f1c7da9bb9a9f58bce57ed3fa5c5772f7da826f7883b7f5c",
+  "auditCommit": "0111339ba82a27c3742e9d3d4ae9f3238e3bde1b",
+  "auditRun": 49282476430,
+  "auditJob": 151628573300,
+  "canonicalSha256": "9a0b98a78a782c3e2f839ef7f2c45a5ef692cb14ec35dac72e77d0888ba9710b",
+  "observedAt": "2026-12-14T12:13:21.922172+00:00",
+  "scope": "new primary text retrieval and literal matching, not full-context semantic adjudication or third-party review",
+  "sourceStatusCounts": {
+    "document-extracted-no-anchors": 21,
+    "exact-speech-no-anchors": 2,
+    "exact-speech-and-all-anchors": 152,
+    "unavailable": 6,
+    "document-extracted-all-anchors": 1
+  },
+  "linkStatusCounts": {
+    "exact-speech-and-all-anchors": 176,
+    "document-extracted-no-anchors": 27,
+    "unavailable": 7,
+    "document-extracted-all-anchors": 1,
+    "exact-speech-no-anchors": 2
+  },
+  "networkRequests": 83,
+  "sourceRows": [
+    {
+      "sourceId": "216-political-reason",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "A3-civil-yoneyama-7",
+      "status": "exact-speech-no-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "A3-fuel-agreement-report",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "A3-labor-maruyama-117",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-labor-maruyama-274",
+      "status": "exact-speech-no-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "A3-medical-three-party-agreement",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "A3-politics-agreement-0531",
+      "status": "unavailable",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "A3-politics-azuma-19",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-katsume-117",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-katsume-20",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-kishida-135",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-ogura-57",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-suzuki-032",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-suzuki-59",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-politics-suzuki-81",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-tax-goto-156",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "A3-tax-goto-158",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "audit-contract-speech",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "audit-education-speech",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "audit-grant-speech",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "audit-teacher-management",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "C-allocation-shimajiri-006",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-criminal-yoneyama-020",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-fuel-tanaka-235",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 3
+    },
+    {
+      "sourceId": "C-payment-saito-035",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "C-political-suzuki-039",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-political-suzuki-047",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-political-suzuki-049",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-retrial-fujiwara",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-retrial-fujiwara-voluntary",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-retrial-sato",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-retrial-wada",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-subcontract-yamaoka-209",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-tax-goto-004",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-teacher-takahashi-002",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "C-whistle-ito-118",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C-whistle-onishi-120",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-fuel-goto-013",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-fuel-katayama-041",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-fuel-wakuda-011",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-medical-ito-090",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-politics-hasegawa-016",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-politics-hasegawa-074",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-politics-koizumi-014",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-politics-ochiai-005",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-tax-akaba-173",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-tax-akaba-177",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-tax-goto-184",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-tax-goto-186",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-tax-kato-167",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-tax-takaichi-327",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-teacher-ishiba-196",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2-teacher-tsumura-195",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2R-civil-yoneyama-007",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2R-ehr-mhlw-20231127",
+      "status": "document-extracted-all-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2R-politics-kishida-008",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2R-tax-aoki-048",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C2R-tax-tahara-046",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-agri-ichitani-81",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-agri-ikehata-72",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-labor-eri-162",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-labor-yoneyama-159",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-medical-cloud",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-104",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-58",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-94",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-96",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-agreement",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-final-6",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-foreign-trace",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-politics-subsidy",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-property-mori-19",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-property-mori-2",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-security-moriyama-55",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-security-moriyama-57",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-security-moriyama-59",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-tax-funding",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C3-teacher-tsumura-8",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-civil-preparation",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-econ-goto-7",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-medical-oniki-10",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-nta-pension",
+      "status": "unavailable",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-politics-fujii-6",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-politics-fujii-78",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-politics-fujii-80",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C4-politics-katsume-102",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C5-213-family-062",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C5-213-politics-suzuki-012",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C5-213-welfare-adachi-233",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C5-217-whistle-onishi-142",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "C6-meti-20251107",
+      "status": "unavailable",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "C6-nenkin-20250604",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "C6-nta-pension-qa-20250530",
+      "status": "unavailable",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "C6-shugiin-217-32-proceedings",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "F-216-law-1",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "followup-fuel",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "g-213-kaku-15-review",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-213-kaku-24-pm-report",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-213-kaku-27-oversight",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-1-basic-deduction",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-21-advice",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-21-beds",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-21-records",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-3-repayment",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-3-repayment-period",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-30-counsel-video",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-30-personal-information",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-30-secrecy",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-33-plan",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-33-purpose",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-34-condo-review",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-4-authority",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-4-oversight",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-4-review",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-48-start-date",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-50-deterrence",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-50-freelance",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-59-pension-adjustment",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-59-pension-mitigation",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-9-class-size",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-217-kaku-9-working-hours",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-衆法-13-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-31-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-34-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-47-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-47-2",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-47-3",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-47-4",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-59-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-213-閣法-59-5",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-221-衆法-27-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-221-衆法-27-2",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-221-衆法-27-3",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-221-衆法-27-4",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-221-衆法-27-5",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-added-221-閣法-41-1",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-local-government-132",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "g-security-specific-15",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "H6-01e3ac7c8e1ee53d9323f6d8",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-04d270859e2df56457a944f3",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-1201bbb52f06e21b1e3e603a",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-1615409cbce041c6830fc1ff",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-4ba0263dcfea595cfa661afa",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-4d6162f21329dc629bb23c23",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-5085be47fd375e036215f5ee",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-55e13bee13c69945ab8282e8",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-6e07bb3d6d5c0953e4c070f0",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-74309311fbb17ce4ed66eb8b",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-7a748eeea8abd6d33e7cc710",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-7b98d9bc04952b663b09dbee",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-9cf8629cb22fb60578d92190",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-9d3756868ab2c4f516b4f96f",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-ac9b07c125e208ca283380fc",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-c5997410937184d347ae9a50",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-c7129b014665259f6bb69da2",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "H6-f7e4602443c3d032e4cb0bc6",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 2
+    },
+    {
+      "sourceId": "minutes-217-kaku-39-review-time",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "R5-labor-futai",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "R5-labor-june6",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R5-labor-yoneyama-7",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R5-politics-azuma-31",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R5-politics-koizumi-250",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R5-politics-suzuki-32",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R5-tax-goto-196",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R5-teacher-tsumura-68",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R6-agri-ikehata-58",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R6-fuel-existing-penalty",
+      "status": "unavailable",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "R6-fuel-local-penalty",
+      "status": "unavailable",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "R6-politics-kasagi-143",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R6-politics-nakagawa-142",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R6-tax-adopted-summary",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "R6-tax-mof",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "R7-medical-okamoto-30",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "R7-medical-okamoto-32",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "review-criminal-20250418",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "review-medical-care-20251126",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "review-medical-ehr-20251126",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "review-medical-insurer-20251126",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "tax-amend",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "tax-sponsor-20250304",
+      "status": "document-extracted-no-anchors",
+      "completeSpeechRetrieved": false,
+      "quoteFields": 0
+    },
+    {
+      "sourceId": "V7-criminal-yoneyama-044",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    },
+    {
+      "sourceId": "V7-labor-haraguchi-272",
+      "status": "exact-speech-and-all-anchors",
+      "completeSpeechRetrieved": true,
+      "quoteFields": 1
+    }
+  ],
+  "limits": [
+    "Developer-side fresh source retrieval and literal-match statuses only.",
+    "The full private receipt contains raw-response digests; no quoted text, private archive, or personal records are redistributed.",
+    "A retrieved full speech or document does not establish a source-specific causal reason, full-context human adjudication, or independent third-party reuse."
+  ]
+}
