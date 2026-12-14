@@ -1,0 +1,313 @@
+{
+  "observedAt": "2026-12-14T11:42:18+00:00",
+  "cases": [
+    {
+      "case": "tax",
+      "files": [
+        {
+          "role": "original",
+          "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm",
+          "sha256": "6a6f8b8ecb0f0888819c3e823a8bd6094c4bec59db6e7e85bd59237981f6357c",
+          "bytes": 4695532
+        },
+        {
+          "role": "adopted",
+          "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm",
+          "sha256": "113c37fb8bff5bfcd6d88848ec758a1d036f177266ff51900926adc809ede296",
+          "bytes": 11756
+        },
+        {
+          "role": "final",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331013.htm",
+          "sha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+          "bytes": 2853695
+        },
+        {
+          "role": "adoptedPDF",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/pdf/217shu3an.pdf/$File/217shu3an.pdf",
+          "sha256": "933ce6f5987dc4c6ae3d174992056c2603e25bbf7e870ccde5f0de57452282eb",
+          "bytes": 92181
+        }
+      ],
+      "adoptedPDFPages": 7,
+      "fullReplayRepeated": false,
+      "fullReplayExact": false,
+      "normalizationVariants": {
+        "original": [
+          {
+            "method": "body",
+            "length": 266220,
+            "sha256": "7ff47d9c35d79180fd2f975a43bee8f388ddaf5ab112eede314bde8e82218161"
+          },
+          {
+            "method": "body-nfkc",
+            "length": 266220,
+            "sha256": "a760cc51943082bae18000fd7c9d697fba2f3dc8c39ac48ef93c27072421755d"
+          },
+          {
+            "method": "mainlayout",
+            "length": 266069,
+            "sha256": "a97150999c4ccf93d6f1c007c02676c410192404ea27c1feb471611553fe7df6"
+          },
+          {
+            "method": "mainlayout-nfkc",
+            "length": 266069,
+            "sha256": "e8f27427f76f5a8ec05c339381b740fd012ee2e19af1060f91c3a2d3199617c9"
+          },
+          {
+            "method": "all",
+            "length": 266237,
+            "sha256": "74fb764e02e0bd5463a0e3430df2e7f6e76d741a29196f14d2661c3eab9be927"
+          },
+          {
+            "method": "all-nfkc",
+            "length": 266237,
+            "sha256": "ff9973c65cbddfa2bf41e3ac12921ef8d56fa9d138e1b58b818a0d9d99721622"
+          }
+        ],
+        "adopted": [
+          {
+            "method": "body",
+            "length": 3172,
+            "sha256": "9e42d34c3d961a33ba9c06f02b71c7aa6a01485717bfbc65334800151bc6f7c4"
+          },
+          {
+            "method": "body-nfkc",
+            "length": 3172,
+            "sha256": "a183747a11143995e759249caf7c44b3ed61250168da186bc484b7b93828c3dd"
+          },
+          {
+            "method": "mainlayout",
+            "length": 3021,
+            "sha256": "76b6e027d302a7d46be91b42ccd1c65ed6ec9b2ecb5ee6c4fd48a3cd276b56d8"
+          },
+          {
+            "method": "mainlayout-nfkc",
+            "length": 3021,
+            "sha256": "a9181cd22e0d5340534f08074036a223a5f88e9202f191b50310c43cbf8f7891"
+          },
+          {
+            "method": "all",
+            "length": 3213,
+            "sha256": "b54410b22d3edf01ebd4b9fb8c2c52e7ffb258b2cae1713480db82d5410e5bcf"
+          },
+          {
+            "method": "all-nfkc",
+            "length": 3213,
+            "sha256": "3503112d6ac118713f66603d0924d91197a18f6afdddcd7a677b85b1cb6aa16c"
+          }
+        ],
+        "final": [
+          {
+            "method": "body",
+            "length": 268429,
+            "sha256": "95f1cf60dadc3217099101f5b652a5e4fdde5a7426ec1e7deb1e46099f3b57ea"
+          },
+          {
+            "method": "body-nfkc",
+            "length": 268429,
+            "sha256": "bf79a97b22f62cc4ed7c423d857e35e5ac7e2870f5212b9b80e2e92048db81ca"
+          },
+          {
+            "method": "mainlayout",
+            "length": 268278,
+            "sha256": "da77bb0ea8f983000c2b54fe20eff67f75ddf11628f9fd4f1be85feda3b3037a"
+          },
+          {
+            "method": "mainlayout-nfkc",
+            "length": 268278,
+            "sha256": "dba37b69a10d981e0ec99e63b6682cdfb5bc6bedb6e1004ece9c719c5560d01a"
+          },
+          {
+            "method": "all",
+            "length": 268444,
+            "sha256": "feec35d5b50e1ee86de7070ad0eb3ca994b43e815a9c9b9791c2e04ede3557a9"
+          },
+          {
+            "method": "all-nfkc",
+            "length": 268444,
+            "sha256": "3e0cffcb9d44980d8d1fbb2787bf500895f74643d64ed775dbf760541e1ed226"
+          }
+        ]
+      },
+      "historicDeletionHash": "8f33beac9557be0cda9c22b131061f45e020fe878c249c61f6a00a083b3a5",
+      "historicDeletionLength": 21,
+      "historicDeletionHits": {
+        "original": [],
+        "adopted": [],
+        "final": []
+      }
+    },
+    {
+      "case": "fuel",
+      "files": [
+        {
+          "role": "original",
+          "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm",
+          "sha256": "997f277f7f7081a320fafff14fbf74c35108e56dd31f4b7bc951762ea7998d75",
+          "bytes": 10110
+        },
+        {
+          "role": "adopted",
+          "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm",
+          "sha256": "52b2560e92f3a1641586734e684740cde9da3734112bad0a0aaee98cae9d6281",
+          "bytes": 16926
+        },
+        {
+          "role": "final",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm",
+          "sha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+          "bytes": 22065
+        },
+        {
+          "role": "adoptedPDF",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/pdf/219shu1an.pdf/$File/219shu1an.pdf",
+          "sha256": "5db1c98d9b2485eca8682420fb11598dd11a1fb7a29f94f52dd6bfea1a709dfd",
+          "bytes": 139498
+        }
+      ],
+      "adoptedPDFPages": 12,
+      "fullReplayRepeated": false,
+      "fullReplayExact": false,
+      "normalizationVariants": {
+        "original": [
+          {
+            "method": "body",
+            "length": 1447,
+            "sha256": "f1630b561c6381a5a3659fd69589991e8fcd8fe41638cb0da8845bfc3efa0aeb"
+          },
+          {
+            "method": "body-nfkc",
+            "length": 1447,
+            "sha256": "8e3e61cd91d24482a1e8e60d335d5e7965f9ee2cc6442a91849ff99e11dd3a0d"
+          },
+          {
+            "method": "mainlayout",
+            "length": 1296,
+            "sha256": "8b66e62531a2c1e23db2099243fed6805995c55e1ae7ad91df1aedabb6e9ded0"
+          },
+          {
+            "method": "mainlayout-nfkc",
+            "length": 1296,
+            "sha256": "27cad24504867afe87c4d57be3f0acc9ce8dcafc9c739daa76e4ba9078acfaa8"
+          },
+          {
+            "method": "all",
+            "length": 1499,
+            "sha256": "d15c03df3f051a357b26618f5cb15a2b16633ae329e6cc8cfa50d902f0a6ece5"
+          },
+          {
+            "method": "all-nfkc",
+            "length": 1499,
+            "sha256": "f98451d16465e973c1ea55ecce55961d0260ff3b7bbb84a03cc7c56584bee6c8"
+          }
+        ],
+        "adopted": [
+          {
+            "method": "body",
+            "length": 5664,
+            "sha256": "b794313d09009790c6312617df2c89d1c95e36c24856f05c6a5a426ec87789dd"
+          },
+          {
+            "method": "body-nfkc",
+            "length": 5664,
+            "sha256": "3ace067d3f2e9bbc71bad2c02d7462ff9c97e89d5ec7ba0389c0b1139a96db2f"
+          },
+          {
+            "method": "mainlayout",
+            "length": 5513,
+            "sha256": "a55d6e4d1a3316eaad9db930ee1a1ba60e6686d070971b9226704f2a33aca6ef"
+          },
+          {
+            "method": "mainlayout-nfkc",
+            "length": 5513,
+            "sha256": "7c6bfac33467d19b28540622a36332254c320af0e54e567224a648c52c8523da"
+          },
+          {
+            "method": "all",
+            "length": 5732,
+            "sha256": "aa93e5fda286f56ea78ae29715bad729146603e7f4f94e828c8f6c233dfd233f"
+          },
+          {
+            "method": "all-nfkc",
+            "length": 5732,
+            "sha256": "4f0404a475c6b00a80e5dba4b773b60a4e87997dcc70c1caa796f663a5c01341"
+          }
+        ],
+        "final": [
+          {
+            "method": "body",
+            "length": 5772,
+            "sha256": "901737b1a36bafa075a61a434bd6bf39a08f430eb6ae6175feb00ff3cc0c77a8"
+          },
+          {
+            "method": "body-nfkc",
+            "length": 5772,
+            "sha256": "d43246d5d1a2eb77e481c0f8d7295e8eaffea18eef28ed9e1f6ec6f698132699"
+          },
+          {
+            "method": "mainlayout",
+            "length": 5621,
+            "sha256": "856b2b3f01c846021e0dee424d7f206972409610c1ed714a268a8ac15adfedcf"
+          },
+          {
+            "method": "mainlayout-nfkc",
+            "length": 5621,
+            "sha256": "c16ad9862fe5805b37e03e1b38d7057c36a8a84bc66063cd5e8127c730fc9d32"
+          },
+          {
+            "method": "all",
+            "length": 5822,
+            "sha256": "78903db297bea4c2e0418bb3a86af63e7c211142c7f0d0651dbe4fc86c8806dd"
+          },
+          {
+            "method": "all-nfkc",
+            "length": 5822,
+            "sha256": "e3ea3fe350219642fb44494e7f8bbb85527a52df5e84ed28983a445d1ebdd529"
+          }
+        ]
+      },
+      "DEL": {
+        "original": {
+          "body": 0,
+          "body-nfkc": 0,
+          "mainlayout": 0,
+          "mainlayout-nfkc": 0,
+          "all": 0,
+          "all-nfkc": 0
+        },
+        "adopted": {
+          "body": 1,
+          "body-nfkc": 1,
+          "mainlayout": 1,
+          "mainlayout-nfkc": 1,
+          "all": 1,
+          "all-nfkc": 1
+        },
+        "final": {
+          "body": 0,
+          "body-nfkc": 0,
+          "mainlayout": 0,
+          "mainlayout-nfkc": 0,
+          "all": 0,
+          "all-nfkc": 0
+        }
+      },
+      "PDFDELCount": 0,
+      "anchorCounts": {
+        "disaster-tax-reference": {
+          "pdf": 0,
+          "original": 0,
+          "adopted": 1,
+          "final": 1
+        },
+        "numbered-cross-reference": {
+          "pdf": 0,
+          "original": 0,
+          "adopted": 0,
+          "final": 1
+        }
+      }
+    }
+  ]
+}
