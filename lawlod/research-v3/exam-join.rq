@@ -1,0 +1,9 @@
+PREFIX e: <https://ryonakajima421.github.io/lawlod/id/external-education/>
+PREFIX l: <https://ryonakajima421.github.io/lawlod/id/>
+PREFIX b: <http://ds.rois.ac.jp/barexam/property/>
+PREFIX qti: <http://www.imsglobal.org/xsd/imsqti_v3p0#>
+SELECT DISTINCT ?record ?change ?bill ?scope ?exam ?tf ?stmt ?officialQuestion WHERE {
+ ?record e:change ?change; e:exam_item ?exam; e:tf_question ?tf; e:statement ?stmt; e:exam_source ?officialQuestion .
+ ?change l:bill ?bill; l:public_scope ?scope .
+ ?exam a qti:AssessmentItem; b:hasTFQuestion ?tf .
+} ORDER BY ?record

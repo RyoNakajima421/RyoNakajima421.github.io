@@ -1,0 +1,49 @@
+{
+  "baseV2ManifestSha256": "212ba4169496fe332c56dd8f5229605e60475bf3f46bf111a11d1c5bfa0c6535",
+  "counts": {
+    "componentSourceCandidateRows": 26,
+    "examIdentityJoins": 2,
+    "followupChanges": 31,
+    "mainReferenceOverlap": 3315,
+    "officialRevisionLinks": 4,
+    "reasonLinks": 213,
+    "referencePredicates": 145,
+    "reviewedChangeSpeechPairs": 7,
+    "session222EnactedListed": 23,
+    "session222NewAmendmentReasonClaims": 0,
+    "session222PromulgationConfirmed": 15,
+    "sourceSpecificReviewedLinkRows": 9,
+    "unreviewedLinkRows": 204
+  },
+  "edition": "R6.11-public-projection-3",
+  "externalExamTriplesParsedLocally": 94840,
+  "externalExamZipSha256": "f3d61c260d39c5fea9e52f9b74def29ec15a1fc01aca66b6b8c8b063e45d57aa",
+  "inputDataSha256": {
+    "bill_links.csv": "6918d8b443b655c40eebbf4003db8e67b43c1a85b078322e5bd569f1f8f1b3d0",
+    "bills.csv": "144f513f864306850c753c6f36edbe1c95ebef1e9d6f9390f0ce2136c9b2521f",
+    "changes.csv": "38c50d7691ca57cc537db2ab1dd43a1a64e962266c95b4455645dddf5f52854b",
+    "component-review.csv": "a05d2ab487ccdb6a4d68adf379f8d635e1847d1f2093a429a0c77b82c67f3338",
+    "exam-links.csv": "eab260592e6d0ed0a04e19b142b675a4ce3050b6768c2c7507b04f5441109e7d",
+    "links.csv": "770e00245b966ffb8c4db4604eccfb55198b6d00dc531f20b457f7f180a6e702",
+    "readable-changes.csv": "03d4bea80fd920c2411c950ff937e4d4928574ee2799b20637793e0a90822329",
+    "reason-sources.csv": "6953c21af80c2206a3c5fedf8220dd77cbaaf381abc33fd81485949205c99166",
+    "sources.csv": "db0b64c315b986b6ec42e4b4312d89367fa6d147f103665f223ed4b9b6e248ad"
+  },
+  "limitations": [
+    "No new legal causal certification",
+    "Selected 95 changes only",
+    "Source-level review covers only seven change-speech pairs; no inference for the rest",
+    "Exam identity join not a legal regrading; metadata conflict is flagged",
+    "New 222 ledger observations separate from base 256 canonical ledger",
+    "Developer-side reproducibility, no independent reuse or human peer review"
+  ],
+  "publicInputTablesAndGraphRebuildEqual": true,
+  "scopeDistribution": {
+    "context-only": 1,
+    "description-only": 1,
+    "individual-explanation": 3,
+    "not-reviewed-at-link-level": 204,
+    "package-explanation": 4
+  },
+  "sessionScope": "Submitted in session 222; listed as enacted; progress identity matched; not all bills enacted in session 222, no clause-level review."
+}

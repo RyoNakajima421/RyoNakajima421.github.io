@@ -1,0 +1,54 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "graphStatus": "v:graphStatus",
+    "perTripleConfirmation": "v:perTripleConfirmation",
+    "prov": "http://www.w3.org/ns/prov#",
+    "triples": "v:triples",
+    "v": "https://ryonakajima421.github.io/lawlod/research-v3/index.html#"
+  },
+  "@graph": [
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/law-amendment-linked.ttl",
+      "@type": "dct:Dataset",
+      "graphStatus": "selected-main-not-causal-certification",
+      "perTripleConfirmation": "see-record-qualification",
+      "triples": 4645
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/reference-graph.nt",
+      "@type": "dct:Dataset",
+      "graphStatus": "unqualified-reference-projection-not-for-fact-inference",
+      "perTripleConfirmation": "not-asserted",
+      "triples": 49002
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v3/scope-links.nt",
+      "@type": "dct:Dataset",
+      "graphStatus": "source-specific-assessment-partial",
+      "perTripleConfirmation": "see-record-qualification",
+      "triples": 2991
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v3/session222.nt",
+      "@type": "dct:Dataset",
+      "graphStatus": "source-observation-not-canonical-ledger",
+      "perTripleConfirmation": "see-record-qualification",
+      "triples": 375
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v3/revision-bridge.nt",
+      "@type": "dct:Dataset",
+      "graphStatus": "official-revision-identity-not-article-effect",
+      "perTripleConfirmation": "see-record-qualification",
+      "triples": 48
+    },
+    {
+      "@id": "https://ryonakajima421.github.io/lawlod/research-v3/exam-join.nt",
+      "@type": "dct:Dataset",
+      "graphStatus": "verified-external-identity-candidate-thematic-relationship",
+      "perTripleConfirmation": "see-record-qualification",
+      "triples": 34
+    }
+  ]
+}

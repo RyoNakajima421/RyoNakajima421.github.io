@@ -1,6 +1,22 @@
 {
   "base": "https://ryonakajima421.github.io/lawlod/",
-  "edition": "R6.11-public-projection-2",
+  "edition": "R6.11-public-projection-3",
+  "extensionCounts": {
+    "componentSourceCandidateRows": 26,
+    "examIdentityJoins": 2,
+    "followupChanges": 31,
+    "mainReferenceOverlap": 3315,
+    "officialRevisionLinks": 4,
+    "reasonLinks": 213,
+    "referencePredicates": 145,
+    "reviewedChangeSpeechPairs": 7,
+    "session222EnactedListed": 23,
+    "session222NewAmendmentReasonClaims": 0,
+    "session222PromulgationConfirmed": 15,
+    "sourceSpecificReviewedLinkRows": 9,
+    "unreviewedLinkRows": 204
+  },
+  "graphCatalog": "research-v3/graph-catalog.jsonld",
   "links": {
     "jsonld": "law-amendment-linked.jsonld",
     "reference": "reference-graph.nt",
@@ -8,6 +24,7 @@
   },
   "rebuildGuide": "UPDATE_GUIDE.md",
   "referenceTriples": 49002,
+  "researchExtension": "research-v3/index.html",
   "reuseStudy": "reuse-study/index.html",
   "sha256": {
     "jsonld": "50f247625b6d3579488a61fb6e9547e0f7f3bf86cab3f975e5e92faf6dc5e006",

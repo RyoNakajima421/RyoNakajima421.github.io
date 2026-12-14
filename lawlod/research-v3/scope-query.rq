@@ -1,0 +1,2 @@
+PREFIX v: <https://ryonakajima421.github.io/lawlod/research-v3/index.html#>
+SELECT ?link ?change ?source ?recordScope ?linkScope WHERE { ?link a v:ReasonLinkAssessment; v:changeURI ?change; v:sourceURI ?source; v:recordScope ?recordScope; v:linkScope ?linkScope . FILTER(?linkScope != 'not-reviewed-at-link-level') } ORDER BY ?change ?source
