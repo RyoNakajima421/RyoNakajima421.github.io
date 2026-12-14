@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/9e2fb537fae2860993d28914",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_identifier_mapping"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://laws.e-gov.go.jp/document?lawid=419AC0000000023_20250804_507AC0000000030"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/local_or_external_record": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/419AC0000000023"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9019%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC23%E5%8F%B7"
+      }
+    ]
+  }
+]

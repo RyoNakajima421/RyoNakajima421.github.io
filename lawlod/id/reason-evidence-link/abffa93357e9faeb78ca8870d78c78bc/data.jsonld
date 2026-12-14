@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/abffa93357e9faeb78ca8870d78c78bc",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-01e3ac7c8e1ee53d9323f6d8"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/evidence_for_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-7973d374b553c0efc5e5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/evidence_resource": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-01e3ac7c8e1ee53d9323f6d8"
+      }
+    ]
+  }
+]

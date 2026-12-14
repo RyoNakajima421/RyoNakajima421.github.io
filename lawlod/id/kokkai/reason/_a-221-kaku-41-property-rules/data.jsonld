@@ -1,0 +1,16 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/_a-221-kaku-41-property-rules",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/510d0621c7bf658c856dbfe8f283c6b2094e178d108f818be1f2b1ee211c3fad"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/cdfb62c93a1bdd7393970c0c50cc5c48fe1cf051798f6cb9206785d63c42b4dc"
+      }
+    ]
+  }
+]

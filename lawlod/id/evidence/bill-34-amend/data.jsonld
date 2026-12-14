@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-34-amend",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "bill-34-amend"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/8_818A.htm"
+      }
+    ]
+  }
+]

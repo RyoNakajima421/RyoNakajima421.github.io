@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E8%A1%86%E6%B3%95-27-final",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "added-221-衆法-27-final"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm"
+      }
+    ]
+  }
+]

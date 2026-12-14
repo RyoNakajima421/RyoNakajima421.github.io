@@ -1,0 +1,73 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-50",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "213-閣法-50"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/resulting_statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC15%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC15%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/egov_audit_source": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/401AC0000000065"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/506_a_c0000000015"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/506AC0000000015"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/213"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/official_listing": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji213.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/progress_document": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDBD46.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgation_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji213_l.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/senate_progress_document": [
+      {
+        "@id": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/213/meisai/m213080213050.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/status_evidence": [
+      {
+        "@id": "https://www.sangiin.go.jp/japanese/joho1/kousei/koho/213/koho/ko479202406231031.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/submitted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/213"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/b37903cfc20b537ba16c5607> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/domestic-g/_identifier_mapping> .
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/b37903cfc20b537ba16c5607> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji217_l.htm> .
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/b37903cfc20b537ba16c5607> <https://ryonakajima421.github.io/lawlod/id/domestic-g/local_or_external_record> <https://laws.e-gov.go.jp/law/507AC1000000020> .
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/b37903cfc20b537ba16c5607> <https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key> <https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC20%E5%8F%B7> .

@@ -1,0 +1,177 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "改正対象の例外規定を廃止する変更。すべての寄附を一律に禁止するという意味ではない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "政治資金"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "政党による候補者への寄附の例外規定を削除"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-agreement-0531"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-kishida-135"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-agreement"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-final-6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E6%A8%A9%E9%99%90%E3%81%AE%E5%88%B6%E7%B4%84"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E8%A1%86%E6%B3%95-13-3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "第1条（第21条の2）・附則第6条"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "直接確認は主たる変更である寄附例外の廃止の公開目的に限る。施行日から1年間の経過措置を選んだ理由は未確認であり、複合レコードの全構成要素の理由や全関係者の動機が判明したとの意味ではない。党首間合意は経緯の資料として保持する。 C独立査読：政党から候補者への寄附例外廃止の透明化目的は確認。附則第6条の1年経過措置は独立操作で理由未確認。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "岸田文雄首相・自民党総裁（当時）は、政党から政治家個人への寄附を禁止することで、その個人に係る政治資金の透明性を一層高める目的を説明した。採用修正案提出者の鈴木馨祐議員も、政党による公職の候補者の政治活動に関する寄附の禁止を修正内容として説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-agreement-0531"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-kishida-135"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-agreement"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-final-6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/04266520043a3ae6dec00e22b1f7e962"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/141f9e89612ffe331030ef1252330267"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/827995772b92d7b088d3159b5c8cd7f3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/cd772fb58103750a030d6e0dfdc47e4e"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ]
+  }
+]

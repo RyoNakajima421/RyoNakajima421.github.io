@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-progress> <http://purl.org/dc/terms/identifier> "added-213-衆法-13-progress" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-progress> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDC1BE.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-progress> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-4-authority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-4-authority> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/a2d97fab4202fc1be25ca528fe1f6474941417cf4565399432ba1253d646d889> .

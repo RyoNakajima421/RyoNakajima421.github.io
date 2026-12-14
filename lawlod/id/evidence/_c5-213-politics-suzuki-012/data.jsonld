@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c5-213-politics-suzuki-012",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "C5-213-politics-suzuki-012"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/12"
+      }
+    ]
+  }
+]

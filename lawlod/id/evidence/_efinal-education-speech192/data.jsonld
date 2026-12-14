@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_efinal-education-speech192",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "Efinal-education-speech192"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/122115104X00220260326/192"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3bd98c952c58c3565b5806c230a78045f2a5d85824d6fc8849a35c480a14f54b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3bd98c952c58c3565b5806c230a78045f2a5d85824d6fc8849a35c480a14f54b> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r5-politics-koizumi-250> .

@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_v7-labor-haraguchi-272",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "V7-labor-haraguchi-272"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/txt/121315206X01720240611/272"
+      }
+    ]
+  }
+]

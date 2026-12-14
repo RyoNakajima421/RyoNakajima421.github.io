@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ee0546e2d6ce7a9a32a6ea36d785e30f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ee0546e2d6ce7a9a32a6ea36d785e30f> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/audit-contract-speech> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ee0546e2d6ce7a9a32a6ea36d785e30f> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-48-start-date> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ee0546e2d6ce7a9a32a6ea36d785e30f> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/audit-contract-speech> .

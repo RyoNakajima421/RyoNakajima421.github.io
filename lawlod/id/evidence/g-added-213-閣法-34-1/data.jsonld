@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E9%96%A3%E6%B3%95-34-1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "g-added-213-閣法-34-1"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121314601X01020240425/91"
+      }
+    ]
+  }
+]

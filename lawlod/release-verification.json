@@ -1,0 +1,35 @@
+{
+  "canonicalDataSha256": "9a0b98a78a782c3e2f839ef7f2c45a5ef692cb14ec35dac72e77d0888ba9710b",
+  "counts": {
+    "bills": 256,
+    "changes": 95,
+    "components": 137,
+    "coreTriples": 3315,
+    "identifierPages": 8212,
+    "mainTriples": 4645,
+    "reasonLinks": 213,
+    "referenceTriples": 49002,
+    "sources": 401
+  },
+  "edition": "R6.11-public-projection-2",
+  "limits": [
+    "No general legal or private alias certification.",
+    "Different from the full private graph.",
+    "No claim of deployed URL."
+  ],
+  "priorPublicManifestSha256": "870aab2fde5f4f3786ca0e14b00316ddedf06fd21e5125ac62e64e18fd72acd3",
+  "reuseStudy": "reuse-study/analysis.json",
+  "sourceManifestSha256": "1c436c13508ab47e829b33be1353ad58f598e105746fafc3d9889245ce1171a2",
+  "sourceRdfSha256": "ac530469b60ec9abb938bb53d7c8ed7c5faba2ff6fe4f70052f3ff919450ecad",
+  "updateReproduction": "update-test.json",
+  "verified": {
+    "exactCoreSubset": true,
+    "examReferenceExact2": true,
+    "knownQuoteGuardPassed": true,
+    "mainTurtleJsonldEqual": true,
+    "privateInputTreeExcluded": true,
+    "reasonPathExact213": true,
+    "referenceUriOnlySubset": true,
+    "targetedPrivacyGuardPassed": true
+  }
+}

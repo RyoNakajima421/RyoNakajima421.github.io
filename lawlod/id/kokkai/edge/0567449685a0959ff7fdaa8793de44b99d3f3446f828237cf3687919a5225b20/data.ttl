@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/0567449685a0959ff7fdaa8793de44b99d3f3446f828237cf3687919a5225b20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/0567449685a0959ff7fdaa8793de44b99d3f3446f828237cf3687919a5225b20> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-fuel-agreement-report> .

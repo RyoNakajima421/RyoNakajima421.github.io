@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/d388069aeae8cda8594eac563068b6a5950ba7a5c3241f4adfca521a1274cc61> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/d388069aeae8cda8594eac563068b6a5950ba7a5c3241f4adfca521a1274cc61> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-4-oversight> .

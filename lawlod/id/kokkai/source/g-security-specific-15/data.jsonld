@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-security-specific-15",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121305254X01920240409/15"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121305254_x01920240409__015"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121305254_x01920240409"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121305254_x01920240409__015"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-security-specific-15"
+      }
+    ]
+  }
+]

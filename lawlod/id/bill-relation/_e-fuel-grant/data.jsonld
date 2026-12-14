@@ -1,0 +1,40 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill-relation/_e-fuel-grant",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence_annotated_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-grant-0"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-grant-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-grant-2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-grant-3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-grant-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-5"
+      }
+    ]
+  }
+]

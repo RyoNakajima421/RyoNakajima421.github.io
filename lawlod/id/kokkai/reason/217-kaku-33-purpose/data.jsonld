@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-33-purpose",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/e1a31f3f58326cdb275fc05ed8bea8ac0770c4ad3feef73b0844c429e475e9ac"
+      }
+    ]
+  }
+]

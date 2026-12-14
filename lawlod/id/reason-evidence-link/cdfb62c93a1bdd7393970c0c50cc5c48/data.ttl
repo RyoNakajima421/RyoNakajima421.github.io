@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/cdfb62c93a1bdd7393970c0c50cc5c48> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/cdfb62c93a1bdd7393970c0c50cc5c48> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c3-property-mori-19> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/cdfb62c93a1bdd7393970c0c50cc5c48> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/cdfb62c93a1bdd7393970c0c50cc5c48> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c3-property-mori-19> .

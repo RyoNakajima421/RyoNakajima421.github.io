@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b98e582547814b0193e1e86f392fddd60da3392e3c6bab3d2425b81a35e8f14e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b98e582547814b0193e1e86f392fddd60da3392e3c6bab3d2425b81a35e8f14e> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-politics-ogura-57> .

@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/1493a27667ef2f36196a4dcbcbd483653e088e3d5082287637cfc3813827bc81",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c3-tax-funding"
+      }
+    ]
+  }
+]

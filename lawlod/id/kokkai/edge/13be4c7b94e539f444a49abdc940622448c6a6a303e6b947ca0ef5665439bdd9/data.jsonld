@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/13be4c7b94e539f444a49abdc940622448c6a6a303e6b947ca0ef5665439bdd9",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r5-politics-azuma-31"
+      }
+    ]
+  }
+]

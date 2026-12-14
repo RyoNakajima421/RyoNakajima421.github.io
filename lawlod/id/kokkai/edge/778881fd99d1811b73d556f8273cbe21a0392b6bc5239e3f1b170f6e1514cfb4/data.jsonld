@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/778881fd99d1811b73d556f8273cbe21a0392b6bc5239e3f1b170f6e1514cfb4",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2_r-tax-tahara-046"
+      }
+    ]
+  }
+]

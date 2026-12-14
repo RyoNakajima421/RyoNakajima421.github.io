@@ -1,0 +1,150 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "既存の公表事項に加え、送信防止措置の実施状況と各公表事項についての自己評価を毎年公表する。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "情報流通プラットフォーム"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "大規模プラットフォームの透明性報告を拡充"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E9%96%A3%E6%B3%95-34-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-34"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E5%A0%B1%E5%91%8A%E3%83%BB%E7%9B%A3%E7%9D%A3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-34"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E9%96%A3%E6%B3%95-34-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "改正後第28条第4・5号"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "当該発言者が公に説明した趣旨。全関係者の動機を網羅するものではない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "修正案提出者は、SNS等の権利侵害に対処するため、事業者の削除等の運用状況を一層透明化する必要があると説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E9%96%A3%E6%B3%95-34-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/f5c264a7087230d80a9d9c0b1c148929"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-34-original"
+      }
+    ]
+  }
+]

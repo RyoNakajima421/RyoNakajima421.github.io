@@ -1,0 +1,40 @@
+{
+  "allEightTableKeyedRowsEqual": true,
+  "baselineCounts": {
+    "coreTriples": 3315,
+    "mainTriples": 4645
+  },
+  "generatedManifestVerified": true,
+  "negativeTestsPassed": [
+    "no review",
+    "duplicate row",
+    "conflicting existing bill",
+    "unknown source",
+    "missing primary evidence",
+    "credential URL",
+    "CSV formula",
+    "false causal certification",
+    "wrong reason scope",
+    "component missing",
+    "review hash binding"
+  ],
+  "priorBills": 178,
+  "priorChanges": 85,
+  "publicationAuthorized": false,
+  "restoredBills": 256,
+  "restoredChanges": 95,
+  "restoredCoreGraphDifferences": 0,
+  "restoredMainGraphDifferences": 0,
+  "scope": "Public tables only; historical holdout/replay of real records, not collection of a new session or independent rights approval",
+  "sourceManifestSha256": "870aab2fde5f4f3786ca0e14b00316ddedf06fd21e5125ac62e64e18fd72acd3",
+  "withheld": {
+    "bill_links.csv": 406,
+    "bills.csv": 78,
+    "changes.csv": 10,
+    "component-review.csv": 11,
+    "links.csv": 43,
+    "readable-changes.csv": 10,
+    "reason-sources.csv": 13,
+    "sources.csv": 25
+  }
+}

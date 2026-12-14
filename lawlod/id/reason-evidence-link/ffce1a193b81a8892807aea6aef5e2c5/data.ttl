@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ffce1a193b81a8892807aea6aef5e2c5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ffce1a193b81a8892807aea6aef5e2c5> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c3-medical-cloud> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ffce1a193b81a8892807aea6aef5e2c5> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-ehr> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ffce1a193b81a8892807aea6aef5e2c5> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c3-medical-cloud> .

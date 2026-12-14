@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/statement/15c5e0f1e75c2e921c29140aa8d8152c72ad9adec9a10dfc1c13db5b1e7a6df8",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "http://id.nlm.nih.gov/mesh/D055866"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/indexed_me_s_h"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "https://pubmed.ncbi.nlm.nih.gov/42253213/"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://pubmed.ncbi.nlm.nih.gov/42253213/"
+      }
+    ]
+  }
+]

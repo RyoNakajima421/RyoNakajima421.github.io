@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/0ff3fd5c8ba27b790fd70d9b6e462f08a6bd52913c2098dc487b4947615db023",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c4-nta-pension"
+      }
+    ]
+  }
+]

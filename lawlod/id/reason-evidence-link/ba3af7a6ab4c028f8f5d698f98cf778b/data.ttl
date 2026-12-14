@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ba3af7a6ab4c028f8f5d698f98cf778b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ba3af7a6ab4c028f8f5d698f98cf778b> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-ehr-mhlw-20231127> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ba3af7a6ab4c028f8f5d698f98cf778b> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-ehr> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ba3af7a6ab4c028f8f5d698f98cf778b> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-ehr-mhlw-20231127> .

@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/52cbbb91285f329a523f5643dae62678b280f202c2d6b2bfaebe2dc9532db077",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-goto-184"
+      }
+    ]
+  }
+]

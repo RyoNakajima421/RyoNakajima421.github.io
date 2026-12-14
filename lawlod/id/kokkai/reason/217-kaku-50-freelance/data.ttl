@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-50-freelance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-50-freelance> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b87669c73d1cbdf8481b522e743614e8180eef116e92542f050679543c2ff399> .

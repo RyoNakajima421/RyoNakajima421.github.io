@@ -1,0 +1,159 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-61-1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "両制度について検討することを明記するもので、この条文自体が制度を創設するわけではない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "刑事再審"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "再審の証拠目的外使用・証拠一覧表を見直し対象に明記"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-221-61-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-retrial-fujiwara"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-retrial-wada"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-221-61-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-61"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AE%E5%AF%BE%E8%B1%A1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-221-61-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-61"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-221-%E9%96%A3%E6%B3%95-61-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第2条"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "2026年6月12日衆議院法務委員会第20号の発言5（藤原崇、共同提出者代表）と発言127（和田政宗）を公式API本文で特定した。見直し対象追加の共同趣旨と和田委員の個別要求・妥協の説明を区別し、関係者全員の動機とは扱わない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "藤原崇議員は、証拠の目的外使用禁止と一覧表交付について審議で指摘があり、現時点では原案を維持する一方、残された課題に対応すべき立法府の意思を示すため、見直し対象に明記すると説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-retrial-fujiwara"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-retrial-wada"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/830bdd96405d58920cc36429010000e4"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/f0e21fd9c78b1dbec95db90bb48aa5ae"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-221-61-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-original"
+      }
+    ]
+  }
+]

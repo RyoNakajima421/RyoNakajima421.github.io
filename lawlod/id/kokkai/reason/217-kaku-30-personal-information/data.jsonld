@@ -1,0 +1,19 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-30-personal-information",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/33fe4345310438c85f49c94804d45bdddab62ee29d207e3d3a7958367ed19b0b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/49a966fd2a280086bd5c47b38b700b7370499d69cd1f109ba17798dea0111daa"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/5f3566f0913723dede9dff0f7f1ad2fbe69409a7fe1fad49fd0ab6b53ac42040"
+      }
+    ]
+  }
+]

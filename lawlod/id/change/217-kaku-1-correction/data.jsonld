@@ -1,0 +1,165 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-correction",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "2025年12月1日前に同年分の所得税について所得税法第125条又は第127条の確定申告書を提出した者、または同日前に同年分の決定を受けた者が、特例適用によって記載事項等に異動を生じる場合、同日から5年以内に更正請求できる。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "所得税"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "早期に申告した人などの更正請求を基礎控除の上乗せ特例にも適用"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-tax-aoki-048"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-tax-tahara-046"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E6%89%8B%E7%B6%9A"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-1-correction"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "改正法附則 第37条の2第3項"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "2025年修正の上乗せ特例を早期申告者・決定を受けた者に拡張した固有の追加理由、5年の起算日・期限選択は未確認。後年度の説明であり直接理由にしない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "田原政府参考人は翌年度の税制改正審議で、2025年11月30日以前に旧基礎控除で準確定申告した人も12月1日から5年以内の更正請求で改正後の基礎控除を適用できると説明した。青木政府参考人は、2025・2026年度改正で12月1日以降の年末調整・確定申告から適用した背景に源泉徴収義務者の事務負担を挙げた。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-tax-aoki-048"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-tax-tahara-046"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/06db5852b6c146cd790f936a2884a6af"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/778881fd99d1811b73d556f8273cbe21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      }
+    ]
+  }
+]

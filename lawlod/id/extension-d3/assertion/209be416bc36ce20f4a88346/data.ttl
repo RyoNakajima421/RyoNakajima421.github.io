@@ -1,0 +1,5 @@
+<https://ryonakajima421.github.io/lawlod/id/extension-d3/assertion/209be416bc36ce20f4a88346> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E6%98%AD%E5%92%8C32%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC26%E5%8F%B7> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d3/assertion/209be416bc36ce20f4a88346> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://data.europa.eu/eli/ontology#amends> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d3/assertion/209be416bc36ce20f4a88346> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://ryonakajima421.github.io/lawlod/id/law/507_a_c0000000013> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d3/assertion/209be416bc36ce20f4a88346> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d3/assertion/209be416bc36ce20f4a88346> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000166729> .

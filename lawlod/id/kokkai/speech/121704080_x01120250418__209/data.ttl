@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704080_x01120250418__209> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_api_matched_speech> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704080_x01120250418__209> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_speech_candidate> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704080_x01120250418__209> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://kokkai.ndl.go.jp/simple/txt/121704080X01120250418/209> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704080_x01120250418__209> <https://ryonakajima421.github.io/lawlod/id/kokkai/api_request_u_r_l> <https://kokkai.ndl.go.jp/api/speech?speechID=121704080X01120250418_209&recordPacking=json> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704080_x01120250418__209> <https://ryonakajima421.github.io/lawlod/id/kokkai/in_meeting> <https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121704080_x01120250418> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704080_x01120250418__209> <https://ryonakajima421.github.io/lawlod/id/kokkai/speaker_occurrence> <https://ryonakajima421.github.io/lawlod/id/kokkai/speaker-occurrence/121704080_x01120250418__209> .

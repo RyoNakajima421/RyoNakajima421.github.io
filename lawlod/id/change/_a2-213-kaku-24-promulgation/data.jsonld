@@ -1,0 +1,137 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/_a2-213-kaku-24-promulgation",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "新設の附則第9・10条を公布日（2024年5月17日）施行の例外に加えた。法律本体一般の施行は公布後1年以内の政令指定日であり、同日に施行されたという意味ではない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "重要経済安保情報"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "情報指定・解除と国会の保護方策に関する規定を公布日施行に指定"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E6%96%BD%E8%A1%8C%E6%97%A5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/_a2-213-kaku-24-promulgation"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第1条ただし書"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "2024年4月5日衆議院内閣委員会及び4月25日参議院内閣委員会の公式API応答を取得し、関連発言と施行関係語の該当箇所を確認。森山浩行の発言55・57・59は各規定の趣旨・実施方策を説明するが、この施行日の選択理由とは区別する。全会議録を網羅した理由不存在の認定ではない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "採用修正案の説明・関連質疑と施行関係の記述を調べたが、新設の附則第9・10条を公布日施行に指定した理由の明示説明は確認できなかった。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "unconfirmed"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/unconfirmed"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ]
+  }
+]

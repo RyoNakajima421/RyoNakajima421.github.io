@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-db5c0aae2789146e9cf3f2f3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "H6-db5c0aae2789146e9cf3f2f3"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm"
+      }
+    ]
+  }
+]

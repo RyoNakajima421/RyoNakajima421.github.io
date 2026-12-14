@@ -1,0 +1,19 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-9-working-hours",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2d0cdb4960f881fb434fa1ad04c557a1f29e51215ca9cf768e2ca65fe5a5183b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/563715673ff1e4288fcdb470f7f3875551db66c28e16c022c353d8a5927d4938"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b3b1535f9ad2fcd812ad8b3164cf67042bd2fc9d3404ceda70d3a7699df5321e"
+      }
+    ]
+  }
+]

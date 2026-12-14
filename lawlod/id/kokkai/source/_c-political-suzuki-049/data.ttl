@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-political-suzuki-049> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/49> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-political-suzuki-049> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-political-suzuki-049> <https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121304575_x00820240605__049> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-political-suzuki-049> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting> <https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121304575_x00820240605> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-political-suzuki-049> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121304575_x00820240605__049> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-political-suzuki-049> <https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence> <https://ryonakajima421.github.io/lawlod/id/evidence/_c-political-suzuki-049> .

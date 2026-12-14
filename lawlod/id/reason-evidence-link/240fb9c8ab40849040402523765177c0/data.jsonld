@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/240fb9c8ab40849040402523765177c0",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-care-20251126"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/evidence_for_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-care"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/evidence_resource": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-care-20251126"
+      }
+    ]
+  }
+]

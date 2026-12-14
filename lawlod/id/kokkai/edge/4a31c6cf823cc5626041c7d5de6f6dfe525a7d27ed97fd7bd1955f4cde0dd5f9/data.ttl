@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4a31c6cf823cc5626041c7d5de6f6dfe525a7d27ed97fd7bd1955f4cde0dd5f9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4a31c6cf823cc5626041c7d5de6f6dfe525a7d27ed97fd7bd1955f4cde0dd5f9> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c3-agri-ikehata-72> .

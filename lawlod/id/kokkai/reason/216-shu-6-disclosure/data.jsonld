@@ -1,0 +1,19 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/216-shu-6-disclosure",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/60ceea857deebf669a60fc40058e3618a5d2618d08935f4cf673191d8ec35f86"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/9eada3b902ca14233d525cf5455272a3310b31f16b8e536a76992683ba592f72"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/be1174c343e862f3979ed57d8f6d45737cdb5010481ada2c49f5c75c0e9ab2fc"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/assertion/db42d0129b43745eb8c07f56",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/base-law/325_a_c0000000211"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "http://data.europa.eu/eli/ontology#amends"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c0000000008"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000166724"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121714370X00420250325/167> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> <https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121714370_x00420250325__167> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting> <https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121714370_x00420250325> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121714370_x00420250325__167> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> <https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2-tax-kato-167> .

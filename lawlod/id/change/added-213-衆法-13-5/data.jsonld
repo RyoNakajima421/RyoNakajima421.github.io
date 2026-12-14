@@ -1,0 +1,240 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-5",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "年ごとの上限と、収支報告書公表から10年経過後の領収書等の公開制度について早期に具体化する。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "政治資金"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "政策活動費の上限設定と10年後の資料公開"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-agreement-0531"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-azuma-19"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-katsume-20"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-suzuki-81"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-104"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-58"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-94"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-96"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-final-6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-politics-fujii-80"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-politics-katsume-102"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E5%A0%B1%E5%91%8A%E3%83%BB%E7%9B%A3%E7%9D%A3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E8%A1%86%E6%B3%95-13-5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第14条"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "年間上限の目的（無限定な支出増加防止）と10年の党間協議上の選定理由を確認。10年の政策効果・全会派の動機は未確認。生API再取得は未達。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "鈴木修正案提出者は、政策活動費が法律上規定されることにより党ごとの運用が広がり、支出が際限なく増えることを避けるため年間上限を設ける趣旨を説明した。勝目提出者は、プライバシー・営業秘密・政治戦略への影響が時間経過で小さくなることと維新の案を踏まえ、10年後公開としたと説明した。東議員は、透明化を前進させつつ自民党との合意を得るための条件として10年を説明した。5月31日の署名入り合意文書にも上限設定・10年後公開が含まれる。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-agreement-0531"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-azuma-19"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-katsume-20"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-politics-suzuki-81"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-104"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-58"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-94"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-96"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-politics-final-6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-politics-fujii-80"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-politics-katsume-102"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/01554db2d87463e00b6bf18fa16471b9"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/119320c714220d8be122c514b0c24b5a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3f49231275314d59982077222770964b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3f59637ed713ff280ef355a9a2c2f74e"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/65ef629d2e480f2ab2aca6f0bffedf37"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/85064e4cba47ca08291b5969c0a31945"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/86d9adafa8b2cb9d7e705471c4037e0d"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/b384d130bbc1a10b8c2810b43a6f7ae5"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/dd314a14c43b9d95a676534dd2a2b122"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/f015270bdb3098eef2ff71a45095a067"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/f7bde25e9d736ea719c8467afae4cc56"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E8%A1%86%E6%B3%95-13-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E8%A1%86%E6%B3%95-13"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E8%A1%86%E6%B3%95-13"
+      }
+    ]
+  }
+]

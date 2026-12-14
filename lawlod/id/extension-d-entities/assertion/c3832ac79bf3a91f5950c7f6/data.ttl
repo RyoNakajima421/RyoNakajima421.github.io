@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c3832ac79bf3a91f5950c7f6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <http://www.wikidata.org/entity/Q11404655> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c3832ac79bf3a91f5950c7f6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://ryonakajima421.github.io/lawlod/id/extension-d-entities/named_related_law> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c3832ac79bf3a91f5950c7f6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://ryonakajima421.github.io/lawlod/id/law/507_a_c0000000087> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c3832ac79bf3a91f5950c7f6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c3832ac79bf3a91f5950c7f6> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji219_l.htm> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c3832ac79bf3a91f5950c7f6> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.wikidata.org/wiki/Q11404655> .

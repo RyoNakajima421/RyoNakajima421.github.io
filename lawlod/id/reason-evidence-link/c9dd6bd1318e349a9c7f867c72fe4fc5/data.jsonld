@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/c9dd6bd1318e349a9c7f867c72fe4fc5",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-teacher-management"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/evidence_for_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-management"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/evidence_resource": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-teacher-management"
+      }
+    ]
+  }
+]

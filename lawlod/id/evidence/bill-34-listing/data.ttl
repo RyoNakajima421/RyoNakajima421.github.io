@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/bill-34-listing> <http://purl.org/dc/terms/identifier> "bill-34-listing" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/bill-34-listing> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/g21709034.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/bill-34-listing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

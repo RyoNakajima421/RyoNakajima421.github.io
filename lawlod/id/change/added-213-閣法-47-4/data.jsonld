@@ -1,0 +1,159 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-4",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "施行後5年を目途に子の養育制度と支援策等を検討し、必要があると認める場合には措置を講ずる。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "離婚後の子の養育・親権"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "離婚後の子の養育制度を5年目途で見直す"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c5-213-family-062"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-47-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E9%96%A3%E6%B3%95-47-4"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-47"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AE%E7%9B%AE%E9%80%94"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-47-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-47"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-47-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E9%96%A3%E6%B3%95-47-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第19条第2項"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "5年を待たず必要な運用上の措置を講ずべきとも説明。5年が唯一最適であるとの実証ではない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "池下卓修正案提出者は、協議離婚での親権者の定めや家庭裁判所の判断傾向を十分に検証する期間を確保するため、施行後5年目途としたと説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c5-213-family-062"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E9%96%A3%E6%B3%95-47-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/37116804a77b6ade9d1289a3faa8ee54"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/9ef458ba363bca1a3b425f20245b414e"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-47-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-47-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-47"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47"
+      }
+    ]
+  }
+]

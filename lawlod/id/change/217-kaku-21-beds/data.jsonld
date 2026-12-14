@@ -1,0 +1,150 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-beds",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "都道府県は医療機関の経営安定のため緊急の病床削減を支援できる。原則として基準病床数も削減し、国は予算の範囲内で費用を負担する。新設規定は附則第1条第1号により公布日施行。第6条による両条の削除は同条第9号の施行対象から除かれ、本文の2027年4月1日施行に従う。日付は公布時の法律による。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "医療提供体制"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "緊急の病床削減支援と国の費用負担"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-21-beds"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E5%88%B6%E5%BA%A6%E3%81%AE%E8%BF%BD%E5%8A%A0"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-21-beds"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "改正法第4・6条（地域医療介護総合確保法第7条の2・3）／附則第1条本文・第1・9号"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "病床削減支援と国の費用負担の目的を区別。第219回最終五派共同修正案。 支援の先行施行と2027年4月1日の削除時期を選んだ個別の理由は未確認。 C独立査読：病床削減支援・国費負担の目的は明示。一方、独立した第6条・附則施行区分と2027年4月1日削除の選択理由は確認できず複合全体は部分確認。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "採用修正案提出者の鬼木誠議員は、病床削減への支援は医療機関の経営安定を図るためであり、国の費用負担には保険料負担の抑制と医療保険制度の持続可能性確保という趣旨があると説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-21-beds"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/4cc26b18aabe9f11e0f30efc8a3fc648"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-original"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-cyber-speech> <http://purl.org/dc/terms/identifier> "E-cyber-speech" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-cyber-speech> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%2B/000121720250408017.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-cyber-speech> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

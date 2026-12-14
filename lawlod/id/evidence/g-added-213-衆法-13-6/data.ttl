@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E8%A1%86%E6%B3%95-13-6> <http://purl.org/dc/terms/identifier> "g-added-213-衆法-13-6" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E8%A1%86%E6%B3%95-13-6> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/034321320240605008.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-added-213-%E8%A1%86%E6%B3%95-13-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

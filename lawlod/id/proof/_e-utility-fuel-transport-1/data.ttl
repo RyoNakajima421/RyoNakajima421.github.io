@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_proof_statement> .
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-1> <https://ryonakajima421.github.io/lawlod/id/url> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> .

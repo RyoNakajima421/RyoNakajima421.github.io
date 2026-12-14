@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/30acaf791bda267b215ac8d0ec8e716594c86bce96a3cf7bb1bf00fb2fea56d8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/30acaf791bda267b215ac8d0ec8e716594c86bce96a3cf7bb1bf00fb2fea56d8> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-59-pension-mitigation> .

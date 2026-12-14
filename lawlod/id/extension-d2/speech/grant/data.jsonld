@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/speech/grant",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/extension-d2/_verified_speech_passage"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/candidate_speech_u_r_l": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121704601X00620250304/4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/corresponds_to_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-grant-speech"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/verified_meeting_text": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+      }
+    ]
+  }
+]

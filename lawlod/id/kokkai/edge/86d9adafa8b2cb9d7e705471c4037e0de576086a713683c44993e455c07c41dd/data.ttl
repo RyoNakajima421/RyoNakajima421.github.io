@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/86d9adafa8b2cb9d7e705471c4037e0de576086a713683c44993e455c07c41dd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/86d9adafa8b2cb9d7e705471c4037e0de576086a713683c44993e455c07c41dd> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-politics-katsume-20> .

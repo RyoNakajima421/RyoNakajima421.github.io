@@ -1,0 +1,177 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-work-survey",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "勤務の状況を調査し、その結果に基づく状況などを勘案して検討すると明記。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "教員の働き方"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "処遇の見直しに教員の勤務状況の調査を追加"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-teacher-takahashi-002"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-teacher-ishiba-196"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-teacher-tsumura-195"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-teacher-tsumura-8"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-9"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E8%AA%BF%E6%9F%BB%E3%83%BB%E8%A6%8B%E7%9B%B4%E3%81%97"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-9"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-9-work-survey"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "改正法附則 第6条（原案附則第3条）"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "採用前の具体的提案理由と採用案の一致を確認。具体的調査手法や実施の成果までは確認しない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "津村議員は5月9日、修正案の第四項を示し、国民の理解を得ながら勤務条件を改善するため勤務状況の正確な継続把握が前提であると説明した。5月14日の採用案は第四の項目として勤務状況の調査追加を明示した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-teacher-takahashi-002"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-teacher-ishiba-196"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-teacher-tsumura-195"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c3-teacher-tsumura-8"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/4696c10865be2eae10ea0c668531e84b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/a5ca8d4dde3cda83b5feeef82f4e75e1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/ca97490a5f93948212722f8484ee2f8f"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/d72eed2dbbf742dd4256fdfc118ac8e9"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-9-original"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0d1d05d76ec5ee43029add28825e0b96> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0d1d05d76ec5ee43029add28825e0b96> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-wakuda-011> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0d1d05d76ec5ee43029add28825e0b96> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-relief-interaction> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0d1d05d76ec5ee43029add28825e0b96> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-wakuda-011> .

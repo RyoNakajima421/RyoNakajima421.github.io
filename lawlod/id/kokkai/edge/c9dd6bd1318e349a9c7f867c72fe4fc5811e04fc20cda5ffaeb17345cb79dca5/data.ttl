@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c9dd6bd1318e349a9c7f867c72fe4fc5811e04fc20cda5ffaeb17345cb79dca5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c9dd6bd1318e349a9c7f867c72fe4fc5811e04fc20cda5ffaeb17345cb79dca5> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/audit-teacher-management> .

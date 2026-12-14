@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/2444448edc7a3890a6b1600f224b3c5c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/2444448edc7a3890a6b1600f224b3c5c> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_f-216-law-1> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/2444448edc7a3890a6b1600f224b3c5c> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/_a-216-shu-6-staged-repeal> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/2444448edc7a3890a6b1600f224b3c5c> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_f-216-law-1> .

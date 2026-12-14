@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2e14fb4b28fc4a2f640d5da12044f9403bc2749df56b2279346f759639c9b418> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2e14fb4b28fc4a2f640d5da12044f9403bc2749df56b2279346f759639c9b418> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c3-labor-yoneyama-159> .

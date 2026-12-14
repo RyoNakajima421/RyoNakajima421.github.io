@@ -1,0 +1,29 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/122115385_x00920260710__019",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_api_matched_speech",
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_speech_candidate"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/122115385X00920260710/19"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/api_request_u_r_l": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/api/speech?speechID=122115385X00920260710_019&recordPacking=json"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/in_meeting": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/122115385_x00920260710"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/speaker_occurrence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speaker-occurrence/122115385_x00920260710__019"
+      }
+    ]
+  }
+]

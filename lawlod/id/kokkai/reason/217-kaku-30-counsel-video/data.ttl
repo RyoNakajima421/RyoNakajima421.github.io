@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-30-counsel-video> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-30-counsel-video> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/8058cde755443a8a498a997e287ddb6647c4ce6f8300cb096ebd6cbabbe912e4> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-30-counsel-video> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b2f06c84f353a78d7cbc8c2b801bb6aae2314d5a01f1670af7b75333e35f5df7> .

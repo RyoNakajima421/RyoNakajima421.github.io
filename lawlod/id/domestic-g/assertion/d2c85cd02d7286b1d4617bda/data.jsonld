@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/assertion/d2c85cd02d7286b1d4617bda",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_amendment_assertion"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000166760"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/affected_act": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C38%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC154%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/amending_act": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC41%E5%8F%B7"
+      }
+    ]
+  }
+]

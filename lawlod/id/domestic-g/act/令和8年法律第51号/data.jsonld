@@ -1,0 +1,64 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC51%E5%8F%B7",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_statute_key"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/amends": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%A4%A7%E6%AD%A311%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC70%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9011%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC97%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9017%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC123%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9023%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC40%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9025%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC105%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%909%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC123%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C14%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC73%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C22%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC164%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C25%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC123%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C25%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC144%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C25%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC226%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C26%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC45%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C33%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC128%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C33%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC192%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C37%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC152%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C42%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC35%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C42%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC81%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C57%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC80%E5%8F%B7"
+      }
+    ]
+  }
+]

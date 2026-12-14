@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-ehr-mhlw-20231127> <http://purl.org/dc/terms/identifier> "C2R-ehr-mhlw-20231127" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-ehr-mhlw-20231127> <http://purl.org/dc/terms/source> <https://www.mhlw.go.jp/stf/newpage_37081.html> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-ehr-mhlw-20231127> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

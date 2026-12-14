@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r6-fuel-local-penalty",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "R6-fuel-local-penalty"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/330AC0000000104?occasion_date=20240731"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/lod4all-e/mapping-1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/lod4all-e/_subject_alignment"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/lod4all-e/change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/lod4all-e/heading": [
+      {
+        "@id": "http://id.ndl.go.jp/auth/ndlsh/00575352"
+      }
+    ]
+  }
+]

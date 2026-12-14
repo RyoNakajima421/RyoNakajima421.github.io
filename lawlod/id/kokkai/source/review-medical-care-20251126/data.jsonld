@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/review-medical-care-20251126",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-care-20251126"
+      }
+    ]
+  }
+]

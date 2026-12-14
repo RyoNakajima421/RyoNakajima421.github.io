@@ -1,0 +1,21 @@
+{
+  "baseManifestSha256": "REPLACE_WITH_BASE_MANIFEST_SHA256",
+  "deltaSha256": {
+    "bill_links.csv": "REPLACE_WITH_DELTA_SHA256",
+    "bills.csv": "REPLACE_WITH_DELTA_SHA256",
+    "changes.csv": "REPLACE_WITH_DELTA_SHA256",
+    "component-review.csv": "REPLACE_WITH_DELTA_SHA256",
+    "links.csv": "REPLACE_WITH_DELTA_SHA256",
+    "readable-changes.csv": "REPLACE_WITH_DELTA_SHA256",
+    "reason-sources.csv": "REPLACE_WITH_DELTA_SHA256",
+    "sources.csv": "REPLACE_WITH_DELTA_SHA256"
+  },
+  "mode": "reviewed-append",
+  "noRawQuotationFields": false,
+  "privacyAndRightsScreened": false,
+  "publicationAuthorized": false,
+  "reasonScopeReviewed": false,
+  "schemaVersion": 1,
+  "scopeNote": "REPLACE_WITH_REVIEWED_SESSION_AND_SELECTION_SCOPE",
+  "sourceIdentityReviewed": false
+}

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/fb2a00bb298de089b0e0a85dcd11951b1e973680b2488fe0f1c0a82cbff9ee20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/fb2a00bb298de089b0e0a85dcd11951b1e973680b2488fe0f1c0a82cbff9ee20> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-civil-yoneyama-7> .

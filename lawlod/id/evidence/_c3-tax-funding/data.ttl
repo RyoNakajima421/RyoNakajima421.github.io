@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c3-tax-funding> <http://purl.org/dc/terms/identifier> "C3-tax-funding" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c3-tax-funding> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/detail?minId=121714370X00420250325> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c3-tax-funding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

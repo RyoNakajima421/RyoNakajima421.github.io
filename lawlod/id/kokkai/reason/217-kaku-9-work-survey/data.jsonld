@@ -1,0 +1,22 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-9-work-survey",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4696c10865be2eae10ea0c668531e84bdc2a7d6bb67c9e4138cde9e8e1c400a8"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/a5ca8d4dde3cda83b5feeef82f4e75e1f2c084a292d3715638e7a6aa3f007a09"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/ca97490a5f93948212722f8484ee2f8f9408f73fe592fee3195cd6a1fcea267b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/d72eed2dbbf742dd4256fdfc118ac8e9a2f4374a2387edab19e33c3a7bbea2f5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-2",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "施行日に製造場・保税地域・沖縄県内以外の場所で販売用在庫を保有する特定補助金の交付を受けた又は受けるべき製造者・販売業者がいる場合、製造者が期限内申告等を行い税率差額を控除・還付する。期限内申告書は施行日から3月経過日の属する月末までに提出する法定期限内の申告書。対象在庫自体は免税品や特定補助金を受けた又は受けるべきものを除く。既存の控除・還付との重複を除き、貯蔵場所別書類の添付を要する。地方揮発油税にも所定の計算で適用する。輸入者のみなし及び別の控除・減免との読替えは別レコード。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "ガソリン暫定税率"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "廃止時の在庫に対する税額の控除・還付"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-fuel-tanaka-235"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-wakuda-011"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E7%B5%8C%E9%81%8E%E6%8E%AA%E7%BD%AE"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-218-%E8%A1%86%E6%B3%95-1-2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第2条第1〜8項・第12項（第9〜11項は別レコード）"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "政府参考人の制度実務の説明と修正案提出者の目的を併用。個別技術的条件の理由は未確認。 C独立査読：課税・補助金時点差による流通混乱の防止は還付制度全体に明示。申告書類・準用・期限等の複数技術操作を一体で扱うため個別直接から一括明示へ。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "和久田政府参考人は、製油所からの出荷時に課税される一方、補助金はガソリンスタンドへの出荷量に応じて交付されるため、廃止時点の油槽所在庫には旧税率で課税済みだが補助金が交付されないものが生じると説明。その価格差による流通混乱を防ぐため、暫定税率相当分の還付を行うと述べた。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "package-explicit"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-fuel-tanaka-235"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-wakuda-011"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/6b3c05abd2a0eaae5c09158a05496e58"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/8cc3585dddb28ccc4266394f74cb7bce"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/c745e38b56bb02e747b350d2",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "http://id.ndl.go.jp/auth/ndlsh/00572984"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/has_policy_subject"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c0000000007"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://id.ndl.go.jp/auth/ndlsh/00572984"
+      }
+    ]
+  }
+]

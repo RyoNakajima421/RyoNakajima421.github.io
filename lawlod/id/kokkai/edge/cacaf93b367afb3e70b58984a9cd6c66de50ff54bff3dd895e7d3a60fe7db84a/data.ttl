@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/cacaf93b367afb3e70b58984a9cd6c66de50ff54bff3dd895e7d3a60fe7db84a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/cacaf93b367afb3e70b58984a9cd6c66de50ff54bff3dd895e7d3a60fe7db84a> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-medical-ito-090> .

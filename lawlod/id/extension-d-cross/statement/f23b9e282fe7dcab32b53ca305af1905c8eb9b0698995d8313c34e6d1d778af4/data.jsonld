@@ -1,0 +1,34 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/statement/f23b9e282fe7dcab32b53ca305af1905c8eb9b0698995d8313c34e6d1d778af4",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "http://eurovoc.europa.eu/695"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/eurovoc_subject"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c1000000020"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://op.europa.eu/en/web/eu-vocabularies/concept/-/resource?uri=http://eurovoc.europa.eu/695"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji217_l.htm"
+      },
+      {
+        "@id": "https://www.wikidata.org/wiki/Q40231"
+      }
+    ]
+  }
+]

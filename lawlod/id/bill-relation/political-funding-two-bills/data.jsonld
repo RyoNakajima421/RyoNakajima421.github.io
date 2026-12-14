@@ -1,0 +1,26 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill-relation/political-funding-two-bills",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/216-%E8%A1%86%E6%B3%95-6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/relation_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-other-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/216-%E8%A1%86%E6%B3%95-2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/public_scope",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "ja",
+        "@value": "理由の分類"
+      }
+    ]
+  }
+]

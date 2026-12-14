@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b3b1535f9ad2fcd812ad8b3164cf67042bd2fc9d3404ceda70d3a7699df5321e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b3b1535f9ad2fcd812ad8b3164cf67042bd2fc9d3404ceda70d3a7699df5321e> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-9-working-hours> .

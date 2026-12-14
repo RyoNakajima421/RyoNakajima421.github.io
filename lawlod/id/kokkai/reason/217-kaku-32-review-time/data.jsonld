@@ -1,0 +1,22 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-32-review-time",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/0657a70386bf41fd60b2b2abd4cf86f8a9ea05532cd9de9ba5a63c3e8112e7be"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/45466a080d67d28ff1e0619976a449d03ba3d9b3b4a2c1c925b719ec9583dea2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/55266e4dc313fffe34df36fa9f000e79709fb8d87558244a57404bdb1e652cc7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c1deddbd2c9ab1b2e092a4ee5b53646bfb16c7bdc40ccbcada50a42d508069ac"
+      }
+    ]
+  }
+]

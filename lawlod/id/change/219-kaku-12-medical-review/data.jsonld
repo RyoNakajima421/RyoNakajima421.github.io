@@ -1,0 +1,150 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/219-kaku-12-medical-review",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "対象規定の施行日（2026年4月1日）から3年を目途に、指定区域で無床診療所の新設数が廃止数を上回る場合、その開設の在り方を検討し措置を講ずる。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "医療提供体制"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "指定区域で診療所の開設が廃止を上回る場合の検討"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-medical-ito-090"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%AE%E7%9B%AE%E9%80%94"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/219-kaku-12-medical-review"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "改正法附則第2条第1項／附則第1条第2号"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "3年の期間そのものの選択理由は未確認。 C独立査読：外来医療偏在と強い規制の要望から条件付き再検討を追加した説明は確認。施行後3年という期限の選択は未説明。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "伊東信久修正案提出者は、検討会でより強い規制を求める意見があったため、施行状況を踏まえて無床診療所の新設数が廃止数を超える区域で新規開業の在り方を再検討する規定を追加したと説明。地域の外来医療の偏在を解消し、産科・小児科等の不足する医療を満たすための措置を検討する趣旨である。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-medical-ito-090"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/cacaf93b367afb3e70b58984a9cd6c66"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-medical-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-217-%E9%96%A3%E6%B3%95-21"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-medical-original"
+      }
+    ]
+  }
+]

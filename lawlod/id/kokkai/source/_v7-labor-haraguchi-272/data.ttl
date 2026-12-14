@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_v7-labor-haraguchi-272> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/txt/121315206X01720240611/272> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_v7-labor-haraguchi-272> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_v7-labor-haraguchi-272> <https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121315206_x01720240611__272> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_v7-labor-haraguchi-272> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting> <https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121315206_x01720240611> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_v7-labor-haraguchi-272> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121315206_x01720240611__272> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_v7-labor-haraguchi-272> <https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence> <https://ryonakajima421.github.io/lawlod/id/evidence/_v7-labor-haraguchi-272> .

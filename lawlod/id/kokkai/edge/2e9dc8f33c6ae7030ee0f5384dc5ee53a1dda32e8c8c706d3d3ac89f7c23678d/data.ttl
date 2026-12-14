@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2e9dc8f33c6ae7030ee0f5384dc5ee53a1dda32e8c8c706d3d3ac89f7c23678d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2e9dc8f33c6ae7030ee0f5384dc5ee53a1dda32e8c8c706d3d3ac89f7c23678d> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/audit-grant-speech> .

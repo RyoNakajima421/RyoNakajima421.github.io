@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/89982d684a710c2c672c1eaeb269ca6a3251b3c57bb279dd3314e60d20760d41> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/89982d684a710c2c672c1eaeb269ca6a3251b3c57bb279dd3314e60d20760d41> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-fuel-wakuda-011> .

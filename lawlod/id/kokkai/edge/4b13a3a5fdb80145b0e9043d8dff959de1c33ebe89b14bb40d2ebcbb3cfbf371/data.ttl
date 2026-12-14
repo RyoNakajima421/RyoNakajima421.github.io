@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4b13a3a5fdb80145b0e9043d8dff959de1c33ebe89b14bb40d2ebcbb3cfbf371> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4b13a3a5fdb80145b0e9043d8dff959de1c33ebe89b14bb40d2ebcbb3cfbf371> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-added-213-%E9%96%A3%E6%B3%95-31-1> .

@@ -1,0 +1,168 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/_a-216-shu-6-staged-repeal",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "旧改正法附則第13・15条を2025年1月8日（公布日）に削除し、第14条及び附則第3条第1項の所定の参照の削除は2026年1月1日に行う。同日施行の成立法附則第7条では、政治資金規正法第17条第4項、第18条第1項、第18条の2第1項、第25条第1項第2号から旧第13条の2に関する参照を除く。従来の政策活動費の規定を整理する措置であり、原案にあった公開方法の特例付き支出制度が成立していたことを意味しない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "政治資金の透明性"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "政策活動費関連の旧改正法規定の削除を段階化"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_f-213-law-64"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_f-216-law-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-politics-koizumi-250"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/216-%E8%A1%86%E6%B3%95-6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E6%96%BD%E8%A1%8C%E6%97%A5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_f-213-law-64"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_f-216-law-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/216-%E8%A1%86%E6%B3%95-6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/_a-216-shu-6-staged-repeal"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "原案第3条・附則第1条第1号／成立法第2条・附則第1条第1・2号、第7・8条（旧政策活動費関係の参照及び令和6年法律第64号附則第3条第1項、第13〜15条）"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "修正全体の背景と別法案との制度上の対応を確認。旧附則第13・15条を公布日、第14条等を翌年1月1日に削除することを選んだ具体的理由は未確認。別法案との対応は日程選択の因果を示さない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "小泉提出者は、政治資金の透明性を高める改革を会期内に合意するため、渡切りを禁じる条項の削除と公開方法に特例を設ける支出制度の創設見送りを説明した。渡切り禁止は別の成立法に盛り込まれた。旧規定を順に削除する措置はこれらの修正と併せて行われた。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_f-216-law-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-politics-koizumi-250"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/2444448edc7a3890a6b1600f224b3c5c"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3bd98c952c58c3565b5806c230a78045"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-original"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/4458e8e97be2282ac5e4e089",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q11499166"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/named_related_law"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c1000000001"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji216_l.htm"
+      },
+      {
+        "@id": "https://www.wikidata.org/wiki/Q11499166"
+      }
+    ]
+  }
+]

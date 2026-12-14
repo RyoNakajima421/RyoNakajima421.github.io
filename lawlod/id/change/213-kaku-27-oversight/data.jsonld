@@ -1,0 +1,159 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-27-oversight",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "政府は指定・解除、適性評価、適合事業者の認定に関する状況を、意見を付して毎年国会へ報告し、公表する。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "重要経済安保情報"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "重要経済安保情報の運用状況を毎年国会に報告・公表"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-27-oversight"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-security-specific-15"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E5%A0%B1%E5%91%8A%E3%83%BB%E5%85%AC%E8%A1%A8"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/213-kaku-27-oversight"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "本則第19条（新設）"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "会派が要求した監視強化の共通理由。具体的な有識者・国会報告の手段は同会議発言15も確認。各手段の選択理由までは独立して説明されない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "共同修正案を提出した会派の賛成討論では、政府部内と国会による監視を強め、制度の恣意的な運用を防止するための修正であると説明された。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "package-explicit"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-27-oversight"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-security-specific-15"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/65759a5cf84923e291f9eee0132e5cd6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/71bfea34ca6b2fde0a2e597debbdf028"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-amend-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-final-213-%E9%96%A3%E6%B3%95-24"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-24"
+      }
+    ]
+  }
+]

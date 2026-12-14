@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/9eada3b902ca14233d525cf5455272a3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/9eada3b902ca14233d525cf5455272a3> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/216-political-reason> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/9eada3b902ca14233d525cf5455272a3> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-disclosure> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/9eada3b902ca14233d525cf5455272a3> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/216-political-reason> .

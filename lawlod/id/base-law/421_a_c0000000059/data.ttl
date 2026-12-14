@@ -1,0 +1,5 @@
+<https://ryonakajima421.github.io/lawlod/id/base-law/421_a_c0000000059> <http://purl.org/dc/terms/source> <https://www.wikidata.org/wiki/Q11635025> .
+<https://ryonakajima421.github.io/lawlod/id/base-law/421_a_c0000000059> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.europa.eu/eli/ontology#LegalResource> .
+<https://ryonakajima421.github.io/lawlod/id/base-law/421_a_c0000000059> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_base_law> .
+<https://ryonakajima421.github.io/lawlod/id/base-law/421_a_c0000000059> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://www.wikidata.org/entity/Q11635025> .
+<https://ryonakajima421.github.io/lawlod/id/base-law/421_a_c0000000059> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://laws.e-gov.go.jp/law/421AC0000000059> .

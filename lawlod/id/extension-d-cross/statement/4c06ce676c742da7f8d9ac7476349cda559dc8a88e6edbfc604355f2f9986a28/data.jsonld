@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/statement/4c06ce676c742da7f8d9ac7476349cda559dc8a88e6edbfc604355f2f9986a28",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "http://eurovoc.europa.eu/1326"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/official_eurovoc"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "http://data.europa.eu/eli/reg_impl/2024/432/oj"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024R0432"
+      }
+    ]
+  }
+]

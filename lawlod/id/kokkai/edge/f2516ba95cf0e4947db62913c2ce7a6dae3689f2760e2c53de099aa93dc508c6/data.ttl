@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f2516ba95cf0e4947db62913c2ce7a6dae3689f2760e2c53de099aa93dc508c6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f2516ba95cf0e4947db62913c2ce7a6dae3689f2760e2c53de099aa93dc508c6> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-kato-167> .

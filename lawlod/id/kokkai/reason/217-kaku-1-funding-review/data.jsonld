@@ -1,0 +1,25 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-1-funding-review",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/1493a27667ef2f36196a4dcbcbd483653e088e3d5082287637cfc3813827bc81"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/16d12f187655a22eb64ddaba1ab32bb36eeca143ae9b69de00b849b2a8059081"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c4c6b1ca18ff94c1e151fbb2068bf14c14cf8c16f47a9db685a9450afd6aaef2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/d79c718f961f84338c5050b59fa4974a7ee7c46d54187c99f77380e536e4d823"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f98a310d1786508a8ed45edffa70032189b8d89961bb1b0fc8dbe542128ecf00"
+      }
+    ]
+  }
+]

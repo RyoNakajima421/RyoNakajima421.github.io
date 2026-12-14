@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/external-education/_e-exam-2015-29-3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/external-education/_learning_review_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/answer_source": [
+      {
+        "@id": "https://www.moj.go.jp/jinji/shihoushiken/jinji08_00114.html"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/exam_item": [
+      {
+        "@id": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/exam_source": [
+      {
+        "@id": "https://www.moj.go.jp/jinji/shihoushiken/jinji08_00113.html"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/provision": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/external-education/civil-code-819-1-2026"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/rule_source": [
+      {
+        "@id": "https://www.mofa.go.jp/mofaj/toko/todoke/pagew_000001_02496.html"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/statement": [
+      {
+        "@id": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_stmt_3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/statutory_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/external-education/tf_question": [
+      {
+        "@id": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_TFQuestion_3"
+      }
+    ]
+  }
+]

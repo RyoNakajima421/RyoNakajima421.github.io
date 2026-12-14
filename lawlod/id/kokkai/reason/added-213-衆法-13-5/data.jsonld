@@ -1,0 +1,43 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E8%A1%86%E6%B3%95-13-5",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/01554db2d87463e00b6bf18fa16471b96037793d8e5ad6c049fc69ae8279ca94"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/119320c714220d8be122c514b0c24b5a4f4c01f3ff6136a3354d533b6399cf60"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3f49231275314d59982077222770964b93e15442802b7580c1a24546b500568b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3f59637ed713ff280ef355a9a2c2f74e356f0bf08c5ffedfd90b32d3342ed02a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/65ef629d2e480f2ab2aca6f0bffedf37e65fecc5cdbe2b094e73d786658a14fa"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/85064e4cba47ca08291b5969c0a319451b2583105212cf83dd897854bedffd48"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/86d9adafa8b2cb9d7e705471c4037e0de576086a713683c44993e455c07c41dd"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b384d130bbc1a10b8c2810b43a6f7ae54065b04c08fb0fcc553599e3a6783fc1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/dd314a14c43b9d95a676534dd2a2b1229802041bfb651a7a1edd654ed81cc8c6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f015270bdb3098eef2ff71a45095a067c0e26b80b042ab890718e2f98e7c7470"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f7bde25e9d736ea719c8467afae4cc563e00de1316e883bb0f2193e799fb5d8d"
+      }
+    ]
+  }
+]

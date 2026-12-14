@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-tax-goto-156",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121714370X00320250324/156"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121714370_x00320250324"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121714370_x00320250324__156"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-tax-goto-156"
+      }
+    ]
+  }
+]

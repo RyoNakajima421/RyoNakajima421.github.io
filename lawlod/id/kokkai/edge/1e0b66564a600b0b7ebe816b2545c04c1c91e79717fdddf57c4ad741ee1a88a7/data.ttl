@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/1e0b66564a600b0b7ebe816b2545c04c1c91e79717fdddf57c4ad741ee1a88a7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/1e0b66564a600b0b7ebe816b2545c04c1c91e79717fdddf57c4ad741ee1a88a7> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r6-politics-nakagawa-142> .

@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c6-nta-pension-qa-20250530",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.nta.go.jp/publication/pamph/gensen/0025005-051.pdf#page=5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c6-nta-pension-qa-20250530"
+      }
+    ]
+  }
+]

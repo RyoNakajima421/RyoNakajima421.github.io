@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f50fff5a8cae42981fba1b4bd0bdebaf4203fa53fc9b46008534eff0c0300c43> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f50fff5a8cae42981fba1b4bd0bdebaf4203fa53fc9b46008534eff0c0300c43> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-subcontract-yamaoka-209> .

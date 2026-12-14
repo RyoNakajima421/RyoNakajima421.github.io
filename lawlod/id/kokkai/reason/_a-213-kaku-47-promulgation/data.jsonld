@@ -1,0 +1,19 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/_a-213-kaku-47-promulgation",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2ccae7b1f79d842d9065e1459280d64934d5455b921e5882f4b6eb182c37b6b4"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3b2fcb7cc31ffd2c31e7ae8384a773f10838d2b4892131e390a986948d57301b"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/fb2a00bb298de089b0e0a85dcd11951b1e973680b2488fe0f1c0a82cbff9ee20"
+      }
+    ]
+  }
+]

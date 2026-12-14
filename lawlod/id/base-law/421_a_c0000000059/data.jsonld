@@ -1,0 +1,22 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/base-law/421_a_c0000000059",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource",
+      "https://ryonakajima421.github.io/lawlod/id/_base_law"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.wikidata.org/wiki/Q11635025"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q11635025"
+      },
+      {
+        "@id": "https://laws.e-gov.go.jp/law/421AC0000000059"
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C5%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC11%E5%8F%B7",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_statute_key"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/amends": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9023%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC39%E5%8F%B7"
+      }
+    ]
+  }
+]

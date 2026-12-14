@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-3-repayment-period> <http://purl.org/dc/terms/identifier> "g-217-kaku-3-repayment-period" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-3-repayment-period> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121704601X00620250304/6> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-3-repayment-period> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

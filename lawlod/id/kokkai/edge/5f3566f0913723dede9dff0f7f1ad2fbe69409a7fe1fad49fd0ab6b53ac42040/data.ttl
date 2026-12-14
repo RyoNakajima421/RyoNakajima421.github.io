@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/5f3566f0913723dede9dff0f7f1ad2fbe69409a7fe1fad49fd0ab6b53ac42040> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/5f3566f0913723dede9dff0f7f1ad2fbe69409a7fe1fad49fd0ab6b53ac42040> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-criminal-yoneyama-020> .

@@ -1,0 +1,21 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/tax-band/2025-2026-bracket-3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/tax-band/_tax_supplement_band"
+    ],
+    "http://purl.org/dc/terms/relation": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-basic-deduction"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+      }
+    ]
+  }
+]

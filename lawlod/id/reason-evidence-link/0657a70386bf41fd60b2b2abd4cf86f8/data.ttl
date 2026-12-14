@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0657a70386bf41fd60b2b2abd4cf86f8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0657a70386bf41fd60b2b2abd4cf86f8> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c6-shugiin-217-32-proceedings> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0657a70386bf41fd60b2b2abd4cf86f8> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-32-review-time> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0657a70386bf41fd60b2b2abd4cf86f8> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c6-shugiin-217-32-proceedings> .

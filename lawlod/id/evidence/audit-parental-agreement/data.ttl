@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/audit-parental-agreement> <http://purl.org/dc/terms/identifier> "audit-parental-agreement" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/audit-parental-agreement> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/detail?minId=121305206X01120240412> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/audit-parental-agreement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

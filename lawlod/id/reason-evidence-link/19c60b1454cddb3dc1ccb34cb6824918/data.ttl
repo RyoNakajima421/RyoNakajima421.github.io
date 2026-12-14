@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/19c60b1454cddb3dc1ccb34cb6824918> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/19c60b1454cddb3dc1ccb34cb6824918> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-15-review> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/19c60b1454cddb3dc1ccb34cb6824918> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-15-review> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/19c60b1454cddb3dc1ccb34cb6824918> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-15-review> .

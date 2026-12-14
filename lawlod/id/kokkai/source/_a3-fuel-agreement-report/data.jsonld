@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-fuel-agreement-report",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.jimin.jp/news/information/211748.html"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-fuel-agreement-report"
+      }
+    ]
+  }
+]

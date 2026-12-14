@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/utility-e/speech-parent",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/utility-e/_verified_speech"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/txt/121305254X02120240416/17"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/about_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2"
+      }
+    ]
+  }
+]

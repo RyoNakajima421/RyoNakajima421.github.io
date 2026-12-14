@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/124abb048e9f24c8ec2b6e6df196c09045bad8794d25c36260c8e3a6899efbc3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-added-213-%E9%96%A3%E6%B3%95-59-1"
+      }
+    ]
+  }
+]

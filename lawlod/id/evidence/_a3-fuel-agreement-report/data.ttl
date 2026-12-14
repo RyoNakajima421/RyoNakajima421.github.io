@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_a3-fuel-agreement-report> <http://purl.org/dc/terms/identifier> "A3-fuel-agreement-report" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_a3-fuel-agreement-report> <http://purl.org/dc/terms/source> <https://www.jimin.jp/news/information/211748.html> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_a3-fuel-agreement-report> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

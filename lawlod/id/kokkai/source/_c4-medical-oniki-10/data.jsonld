@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c4-medical-oniki-10",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121914260X00420251202/10"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121914260_x00420251202__010"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121914260_x00420251202"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121914260_x00420251202__010"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-medical-oniki-10"
+      }
+    ]
+  }
+]

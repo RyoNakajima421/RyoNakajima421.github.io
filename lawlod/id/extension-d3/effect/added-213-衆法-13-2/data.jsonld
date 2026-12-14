@@ -1,0 +1,46 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d3/effect/added-213-%E8%A1%86%E6%B3%95-13-2",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/extension-d3/_subsequent_provision_effect"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d3/earlier_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d3/earlier_law": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/506_a_c1000000064"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d3/later_law": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c1000000001"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/amendment_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/earlier_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/later_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108001.htm"
+      }
+    ]
+  }
+]

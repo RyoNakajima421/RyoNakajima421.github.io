@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-4-authority",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000221720250404011.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704889_x01120250404__189"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121704889_x01120250404"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704889_x01120250404__189"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-4-authority"
+      }
+    ]
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-4",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "社会保障、公租公課の支払い、入管法・育成就労法等の趣旨と内容を周知する。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "育成就労・永住資格"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "外国人と関係者への制度周知"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-labor-maruyama-117"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-labor-futai"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-labor-june6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-labor-yoneyama-7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-59"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E9%81%8B%E7%94%A8%E3%81%AE%E6%A4%9C%E8%A8%8E%E3%83%BB%E6%8E%A8%E9%80%B2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-59"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E9%96%A3%E6%B3%95-59-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第24条第4項"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "今回、採用修正案提出者の発言7と丸山政府参考人の発言117の公式API本文を再確認した。周知の対象と実務的背景を支持するが、規定追加及び公布日施行を選んだ提出者の個別理由までは確認できない。附帯決議は法文とは別の資料であり、今回その原本を再取得したものではない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "採用修正案について米山提出者は周知対象を説明した。衆議院の附帯決議は、外国人就労者が新制度を理解して安心して働けるよう周知広報を求めた。参議院審議でも修正後の附則第24条第4項を引用し、不安解消の重要性が説明された。 丸山政府参考人は公租公課の納付と永住資格に関する不安を取り上げ、修正後の周知規定を引用し、自治体・大使館等との連携による周知や相談対応を説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-labor-maruyama-117"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-labor-futai"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-labor-june6"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_r5-labor-yoneyama-7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/089c90ea271e70c7f93a3864efad26f4"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/1af68ac8b6b30838c859602cb99a11c8"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/bad79a1ce1137b98bba9b29bfaed9efe"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/bc0ef55d5ea7c1105e54e14bb59b6048"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-213-%E9%96%A3%E6%B3%95-59-original"
+      }
+    ]
+  }
+]

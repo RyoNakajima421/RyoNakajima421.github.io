@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "changeGroupPairs": 202,
+    "changes": 95,
+    "changesWithCollapsedDuplicateLinks": 10,
+    "contextOrUnconfirmed": 31,
+    "groups": 148,
+    "mixedScopeGroups": 17,
+    "multiBillGroups": 0,
+    "reasonLinks": 213,
+    "scopeCounts": {
+      "context": 29,
+      "individual": 47,
+      "package-explicit": 17,
+      "unconfirmed": 2
+    },
+    "sharedGroups": 32,
+    "sourceRecords": 182
+  },
+  "exactRdfCsvJoin": true,
+  "inputDataSha256": {
+    "bill_links.csv": "6918d8b443b655c40eebbf4003db8e67b43c1a85b078322e5bd569f1f8f1b3d0",
+    "bills.csv": "144f513f864306850c753c6f36edbe1c95ebef1e9d6f9390f0ce2136c9b2521f",
+    "changes.csv": "38c50d7691ca57cc537db2ab1dd43a1a64e962266c95b4455645dddf5f52854b",
+    "component-review.csv": "a05d2ab487ccdb6a4d68adf379f8d635e1847d1f2093a429a0c77b82c67f3338",
+    "law-amendment-linked.ttl": "4348c65e2195acc5b62175159147c2e07c9b04ca1de259f171f6f748032cf801",
+    "links.csv": "770e00245b966ffb8c4db4604eccfb55198b6d00dc531f20b457f7f180a6e702",
+    "readable-changes.csv": "03d4bea80fd920c2411c950ff937e4d4928574ee2799b20637793e0a90822329",
+    "reason-sources.csv": "6953c21af80c2206a3c5fedf8220dd77cbaaf381abc33fd81485949205c99166",
+    "sources.csv": "db0b64c315b986b6ec42e4b4312d89367fa6d147f103665f223ed4b9b6e248ad"
+  },
+  "scope": "Developer-built independent reuse program; no third-party adoption or independently certified legal causes; selected dataset only.",
+  "sourceManifestSha256": "870aab2fde5f4f3786ca0e14b00316ddedf06fd21e5125ac62e64e18fd72acd3"
+}

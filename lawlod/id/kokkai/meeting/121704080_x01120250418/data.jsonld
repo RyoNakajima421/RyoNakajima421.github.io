@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121704080_x01120250418",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_meeting_candidate"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121704080X01120250418"
+      }
+    ]
+  }
+]

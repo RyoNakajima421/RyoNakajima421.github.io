@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/52cbbb91285f329a523f5643dae62678> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/52cbbb91285f329a523f5643dae62678> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2-tax-goto-184> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/52cbbb91285f329a523f5643dae62678> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-year-end> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/52cbbb91285f329a523f5643dae62678> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c2-tax-goto-184> .

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/49a966fd2a280086bd5c47b38b700b7370499d69cd1f109ba17798dea0111daa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/49a966fd2a280086bd5c47b38b700b7370499d69cd1f109ba17798dea0111daa> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-30-personal-information> .

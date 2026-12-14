@@ -1,0 +1,53 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/policy/tax-grant-2025",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/extension-d2/_reported_policy_dependency"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/HTML/gian/keika/1DDE0CA.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421720250304006.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_rchome.nsf/html/rchome/Horitsu/ShuseizaimuDDE341969CC4545649258C440027E8AF.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/downstream_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/reason_passage": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/speech/grant"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/response_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment-period"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/upstream_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/upstream_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-basic-deduction"
+      }
+    ]
+  }
+]

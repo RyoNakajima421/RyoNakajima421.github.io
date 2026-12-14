@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/external-education/civil-code-819-1-2026",
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_shinken/index.html"
+      },
+      {
+        "@id": "https://www.moj.go.jp/MINJI/minji07_00357.html"
+      }
+    ]
+  }
+]

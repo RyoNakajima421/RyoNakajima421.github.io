@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-side-effect-0",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_proof_statement"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/url": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm"
+      }
+    ]
+  }
+]

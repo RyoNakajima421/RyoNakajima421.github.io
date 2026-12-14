@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/71bfea34ca6b2fde0a2e597debbdf028> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/71bfea34ca6b2fde0a2e597debbdf028> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/g-security-specific-15> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/71bfea34ca6b2fde0a2e597debbdf028> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-27-oversight> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/71bfea34ca6b2fde0a2e597debbdf028> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/g-security-specific-15> .

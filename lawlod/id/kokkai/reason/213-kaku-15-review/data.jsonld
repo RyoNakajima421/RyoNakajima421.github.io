@@ -1,0 +1,16 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/213-kaku-15-review",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/19c60b1454cddb3dc1ccb34cb6824918338a096bb410f80a91a3ed595318a95e"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/853dd5b9c7995a545716cc405ccc85f7ce53a93690ca2873428f13e120142a2d"
+      }
+    ]
+  }
+]

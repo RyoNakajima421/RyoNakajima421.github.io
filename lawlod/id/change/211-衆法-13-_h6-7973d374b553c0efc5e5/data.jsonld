@@ -1,0 +1,195 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-7973d374b553c0efc5e5",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "第6条第2項は設置者の理解増進に関する努力、第10条第3項は設置者及び学校の教育・啓発等の措置に関する努力。双方の主体の差を保持。保護者の個別同意を新たな要件としたとは断定しない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "性の多様性の理解増進"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "学校の取組への家庭・地域等の協力の明記"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-01e3ac7c8e1ee53d9323f6d8"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-07a513d04734eb296500e03c"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-1201bbb52f06e21b1e3e603a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-352f6c9c01f2aadfbfa99ab1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-5085be47fd375e036215f5ee"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-6e9c3f0b50772d8e46b74a37"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-72877ca1c03c3626694d0bc5"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7a748eeea8abd6d33e7cc710"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-9f5803cfe6ac315a90490fff"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-eeaf6750fc36fee9729cba6a"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-352f6c9c01f2aadfbfa99ab1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-07a513d04734eb296500e03c"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/211-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E7%BE%A9%E5%8B%99%E3%81%AE%E5%86%85%E5%AE%B9"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-07a513d04734eb296500e03c"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-352f6c9c01f2aadfbfa99ab1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-6e9c3f0b50772d8e46b74a37"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-72877ca1c03c3626694d0bc5"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-9f5803cfe6ac315a90490fff"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-eeaf6750fc36fee9729cba6a"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-9f5803cfe6ac315a90490fff"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/211-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/211-%E8%A1%86%E6%B3%95-13-_h6-7973d374b553c0efc5e5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "第6条第2項・第10条第3項"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "教育基本法との整合・法的安定性は提出者の説明。個別保護者の同意を必要条件にしたと断定しない。反対討論には教育抑制への懸念もある。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "國重議員は教育基本法第13条と同様の趣旨を取り入れて法律の安定性を高めるためと説明し、保護者の協力がなければ取組を進められない意味ではないと述べた。新藤議員も法的安定性を挙げた。 新藤議員は、保護者の理解が得られない場合に教育が止まるのか等の解釈上の混乱を避けるためとも説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-01e3ac7c8e1ee53d9323f6d8"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-1201bbb52f06e21b1e3e603a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-5085be47fd375e036215f5ee"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7a748eeea8abd6d33e7cc710"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/30f3c9649a9391581c15801c096e9e72"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/814b19ca7f88886a4d74605639de0a3a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/892e166586c96fccfbe8d1dff164b7be"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/abffa93357e9faeb78ca8870d78c78bc"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-73624b91e853e7b7d21ef61d"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-0f6da3ad6c0148e1374431b3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-db5c0aae2789146e9cf3f2f3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-0f6da3ad6c0148e1374431b3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-73624b91e853e7b7d21ef61d"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-db5c0aae2789146e9cf3f2f3"
+      }
+    ]
+  }
+]

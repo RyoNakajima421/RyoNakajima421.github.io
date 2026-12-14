@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/utility-e/_e-exam-2017-32-4-official> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/utility-e/_official_exam_verification> .
+<https://ryonakajima421.github.io/lawlod/id/utility-e/_e-exam-2017-32-4-official> <https://ryonakajima421.github.io/lawlod/id/utility-e/answer_p_d_f> <https://www.moj.go.jp/content/001225946.pdf> .
+<https://ryonakajima421.github.io/lawlod/id/utility-e/_e-exam-2017-32-4-official> <https://ryonakajima421.github.io/lawlod/id/utility-e/question_p_d_f> <https://www.moj.go.jp/content/001224569.pdf> .
+<https://ryonakajima421.github.io/lawlod/id/utility-e/_e-exam-2017-32-4-official> <https://ryonakajima421.github.io/lawlod/id/utility-e/verifies> <https://ryonakajima421.github.io/lawlod/id/external-education/_e-exam-2017-32-4> .

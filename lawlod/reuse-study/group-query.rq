@@ -1,0 +1,6 @@
+PREFIX l: <https://ryonakajima421.github.io/lawlod/id/>
+PREFIX ex: <urn:lawlod:reuse:v1:>
+SELECT DISTINCT ?change ?group ?scope WHERE {
+ ?change l:reason_evidence ?source ; l:public_scope ?scope .
+ ?source ex:group ?group .
+} ORDER BY ?group ?change ?scope

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/5d8fcac9b81c341fdde2c59e9f5efc3eb9b982ecf6dd4fcd25beb41a9b62d1b1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/5d8fcac9b81c341fdde2c59e9f5efc3eb9b982ecf6dd4fcd25beb41a9b62d1b1> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-fuel-tanaka-235> .

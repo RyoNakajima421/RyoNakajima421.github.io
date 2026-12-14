@@ -1,0 +1,22 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/case/review-across-sessions-conditional",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_case"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/related_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-15-review"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-scope"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-time"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/219-kaku-12-medical-review"
+      }
+    ]
+  }
+]

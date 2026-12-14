@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7efd7e9a7fab7489fed2dd89> <http://purl.org/dc/terms/identifier> "H6-7efd7e9a7fab7489fed2dd89" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7efd7e9a7fab7489fed2dd89> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7efd7e9a7fab7489fed2dd89> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

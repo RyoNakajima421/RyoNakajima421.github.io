@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/provision-event/~escaped-9bc59192319dfb3dd1ee810d7111e62ef9c82182cc36f4fc213aa2deaff304f1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_provision_amendment"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251222088.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/affected_provision": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/provision/~escaped-1fcd431f747f5e6af39cc72662294adfab0a5167e4fd9fdf98e4a173d2f4f633"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/amending_act": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC88%E5%8F%B7"
+      }
+    ]
+  }
+]

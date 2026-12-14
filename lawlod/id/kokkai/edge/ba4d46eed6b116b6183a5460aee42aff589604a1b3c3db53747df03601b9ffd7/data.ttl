@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/ba4d46eed6b116b6183a5460aee42aff589604a1b3c3db53747df03601b9ffd7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/ba4d46eed6b116b6183a5460aee42aff589604a1b3c3db53747df03601b9ffd7> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-politics-suzuki-032> .

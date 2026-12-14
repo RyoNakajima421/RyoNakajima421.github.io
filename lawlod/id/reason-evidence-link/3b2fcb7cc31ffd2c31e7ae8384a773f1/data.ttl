@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3b2fcb7cc31ffd2c31e7ae8384a773f1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3b2fcb7cc31ffd2c31e7ae8384a773f1> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c4-civil-preparation> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3b2fcb7cc31ffd2c31e7ae8384a773f1> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/_a-213-kaku-47-promulgation> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/3b2fcb7cc31ffd2c31e7ae8384a773f1> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c4-civil-preparation> .

@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/review-immigration-20240517> <http://purl.org/dc/terms/identifier> "review-immigration-20240517" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/review-immigration-20240517> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/000421320240517020.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/review-immigration-20240517> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

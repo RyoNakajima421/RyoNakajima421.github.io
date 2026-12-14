@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/session/221",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_diet_session"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji221_l.htm"
+      }
+    ]
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-pension-withholding",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "2026年1月1日以降に支払う対象の公的年金等について、支払額や年に応じて控除額の読み替えを適用する。 連動する附則第10条でも、新設附則第37条の2第2項への参照と、政令で定める額を超える年金額に係る読替えの参照を整備した。これらの個別操作の理由は、現存の背景資料から追加推定しない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "所得税"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "公的年金の源泉徴収額を計算する控除額を調整"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-nta-pension"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c6-nenkin-20250604"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c6-nta-pension-qa-20250530"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E9%81%A9%E7%94%A8%E6%9D%A1%E4%BB%B6%E3%83%BB%E9%87%91%E9%A1%8D"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-1-pension-withholding"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "租税特別措置法 第41条の16の2第3・4項／改正法附則第37条の2第2項"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "公式本文の代替表示とQ&A紙面で制度上の適用日・37万円、30万円の加算を確認。正規URL直接取得・生原本保存は未達。具体額と日の選択理由は確認されず、成立後の説明は立法理由としない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "国税庁の改正案内・Q&Aは、基礎控除改正に伴い、令和8年分以後の源泉徴収税額表及び公的年金の源泉徴収計算を改め、令和8年1月1日から新しい控除額を適用すると説明する。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c4-nta-pension"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c6-nenkin-20250604"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c6-nta-pension-qa-20250530"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0ff3fd5c8ba27b790fd70d9b6e462f08"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/64932b4689db3c2c38769863f0dc82ee"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/6d4f424bffb0eb24fc07ba700985a9b2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-final-canonical"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a-tax-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-amend"
+      }
+    ]
+  }
+]

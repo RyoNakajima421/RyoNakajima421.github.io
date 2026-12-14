@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/law-reference/_e2-law-tax-grant",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_explicit_law_reference"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof_url": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260331003.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-5"
+      }
+    ]
+  }
+]

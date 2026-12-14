@@ -1,0 +1,36 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/_e2-pattern-member/added-213-%E9%96%A3%E6%B3%95-31-1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_report_design_comparison"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-31-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof_url": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121304601X02120240523/132"
+      },
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121314601X01920240613/52"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309031.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_57BE.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626065.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000121320240530031.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009421320240523021.htm"
+      }
+    ]
+  }
+]

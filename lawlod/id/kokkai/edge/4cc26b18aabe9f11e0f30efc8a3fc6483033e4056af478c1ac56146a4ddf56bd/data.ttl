@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4cc26b18aabe9f11e0f30efc8a3fc6483033e4056af478c1ac56146a4ddf56bd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4cc26b18aabe9f11e0f30efc8a3fc6483033e4056af478c1ac56146a4ddf56bd> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-21-beds> .

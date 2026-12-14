@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c-payment-saito-035> <http://purl.org/dc/terms/identifier> "C-payment-saito-035" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c-payment-saito-035> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121714370X01620250605/35> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c-payment-saito-035> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-politics-kishida-008> <http://purl.org/dc/terms/identifier> "C2R-politics-kishida-008" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-politics-kishida-008> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121314575X00920240618/8> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c2_r-politics-kishida-008> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

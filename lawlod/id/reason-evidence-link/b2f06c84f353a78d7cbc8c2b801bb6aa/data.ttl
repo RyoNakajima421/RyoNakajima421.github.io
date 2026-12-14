@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/b2f06c84f353a78d7cbc8c2b801bb6aa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/b2f06c84f353a78d7cbc8c2b801bb6aa> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_v7-criminal-yoneyama-044> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/b2f06c84f353a78d7cbc8c2b801bb6aa> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-counsel-video> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/b2f06c84f353a78d7cbc8c2b801bb6aa> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_v7-criminal-yoneyama-044> .

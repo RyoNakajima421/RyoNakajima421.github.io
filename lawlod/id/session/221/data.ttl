@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/session/221> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji221_l.htm> .
+<https://ryonakajima421.github.io/lawlod/id/session/221> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_diet_session> .

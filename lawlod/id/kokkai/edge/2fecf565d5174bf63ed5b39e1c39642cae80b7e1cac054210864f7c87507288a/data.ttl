@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2fecf565d5174bf63ed5b39e1c39642cae80b7e1cac054210864f7c87507288a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2fecf565d5174bf63ed5b39e1c39642cae80b7e1cac054210864f7c87507288a> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r6-fuel-local-penalty> .

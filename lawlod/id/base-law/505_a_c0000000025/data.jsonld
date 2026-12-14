@@ -1,0 +1,31 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/base-law/505_a_c0000000025",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/505AC0000000025"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=1&lawId=0000160208"
+      },
+      {
+        "@id": "https://www.jftc.go.jp/fllaw.html"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/ndl_index_record": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=1&lawId=0000160208"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/verified_law_text": [
+      {
+        "@id": "https://www.jftc.go.jp/fllaw.html"
+      }
+    ]
+  }
+]

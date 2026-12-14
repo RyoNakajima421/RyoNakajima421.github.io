@@ -1,0 +1,31 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/provision-event/~escaped-9635256a8485f7ce28c9e2a5908a483a836ef39ab5d78000a7cb29eef17ca8ae",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_provision_amendment"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/affected_provision": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/provision/~escaped-70b47f8e720e6e5b68ed1109c1d0a2ba70a53ad6e77a3e33306bbac3a2453691"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/amending_act": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC8%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/selected_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment-period"
+      }
+    ]
+  }
+]

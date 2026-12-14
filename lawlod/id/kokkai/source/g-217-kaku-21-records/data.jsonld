@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-21-records",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121904260X00520251126/315"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121904260_x00520251126__315"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121904260_x00520251126"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121904260_x00520251126__315"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-21-records"
+      }
+    ]
+  }
+]

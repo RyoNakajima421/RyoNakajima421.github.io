@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c6-meti-20251107> <http://purl.org/dc/terms/source> <https://www.meti.go.jp/speeches/kaiken/2025/20251107001.html> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c6-meti-20251107> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c6-meti-20251107> <https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence> <https://ryonakajima421.github.io/lawlod/id/evidence/_c6-meti-20251107> .

@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e2-ndl-education> <http://purl.org/dc/terms/identifier> "E2-ndl-education" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e2-ndl-education> <http://purl.org/dc/terms/source> <https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000168064> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e2-ndl-education> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

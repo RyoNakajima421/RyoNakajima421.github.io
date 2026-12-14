@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/93aa665ff1cb3fe5bc6a9c94> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/domestic-g/_identifier_mapping> .
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/93aa665ff1cb3fe5bc6a9c94> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000003534> .
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/93aa665ff1cb3fe5bc6a9c94> <https://ryonakajima421.github.io/lawlod/id/domestic-g/local_or_external_record> <https://ryonakajima421.github.io/lawlod/id/base-law/129_a_c0000000089> .
+<https://ryonakajima421.github.io/lawlod/id/domestic-g/mapping/93aa665ff1cb3fe5bc6a9c94> <https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key> <https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%8E%E6%B2%BB29%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC89%E5%8F%B7> .

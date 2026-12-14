@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/tax-sponsor-20250304> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/tax-sponsor-20250304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/tax-sponsor-20250304> <https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence> <https://ryonakajima421.github.io/lawlod/id/evidence/tax-sponsor-20250304> .

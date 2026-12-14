@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/a6977e219fcaedee97fe311efe5d2325> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/a6977e219fcaedee97fe311efe5d2325> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c-political-suzuki-047> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/a6977e219fcaedee97fe311efe5d2325> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-2> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/a6977e219fcaedee97fe311efe5d2325> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c-political-suzuki-047> .

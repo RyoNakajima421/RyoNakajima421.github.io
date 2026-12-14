@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47> <http://purl.org/dc/terms/identifier> "text-original-213-閣法-47" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/text-original-213-%E9%96%A3%E6%B3%95-47> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/6d9766e2a2d475e93950da1df1d975b99ca222cdb4ba3724a57cf0c89ab6e6dd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/6d9766e2a2d475e93950da1df1d975b99ca222cdb4ba3724a57cf0c89ab6e6dd> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c3-security-moriyama-57> .

@@ -1,0 +1,34 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/statement/c26fcc861d7fb532d36015feb0b79dc995a67004c4a767dd14acf125acfc2c0f",
+    "@type": [
+      "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement"
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#object": [
+      {
+        "@id": "http://eurovoc.europa.eu/3030"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate": [
+      {
+        "@id": "http://www.w3.org/2004/02/skos/core#closeMatch"
+      }
+    ],
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject": [
+      {
+        "@id": "http://id.ndl.go.jp/auth/ndlsh/00574798"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://id.ndl.go.jp/auth/ndlsh/00574798"
+      },
+      {
+        "@id": "https://op.europa.eu/en/web/eu-vocabularies/concept/-/resource?uri=http://eurovoc.europa.eu/3030"
+      },
+      {
+        "@id": "https://www.wikidata.org/wiki/Q11660"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-21-ehr",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/2c5a146600e05d6bb5ce627af68efe800bd7d92a55902c1b33bb57fe2d14c84e"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/ba3af7a6ab4c028f8f5d698f98cf778bb6a695e707f27810b0fa3fe87a79c663"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/d2bc58347210c6cdf57fd975512b7d7fcd5cfdd27f9d39d33765f1f689cc140a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/e1f3f766c267a717be03bad075f8fa608efbdf980967ee4752e916c101d9f7f0"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/ffce1a193b81a8892807aea6aef5e2c544c721ab5a60a1c1b21bb916cb0f94ac"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/case/political-funding-two-bills> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_case> .
+<https://ryonakajima421.github.io/lawlod/id/case/political-funding-two-bills> <https://ryonakajima421.github.io/lawlod/id/related_change> <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-payment> .

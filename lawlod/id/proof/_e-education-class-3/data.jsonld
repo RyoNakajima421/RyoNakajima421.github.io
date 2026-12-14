@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-education-class-3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_proof_statement"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/source": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_efinal-education-speech192"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/url": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/122115104X00220260326/192"
+      }
+    ]
+  }
+]

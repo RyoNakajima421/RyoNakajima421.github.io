@@ -1,0 +1,112 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill/216-%E8%A1%86%E6%B3%95-6",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "216-衆法-6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/adopted_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/resulting_statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC2%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC2%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/egov_audit_source": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/323AC1000000194?occasion_date=20250131"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c1000000002"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/507AC1000000002"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/216"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d/ndl_index_record": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000166023"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d3/verified_bill_record": [
+      {
+        "@id": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/216/meisai/m216090216006.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/final_reference": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/has_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-date"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-disclosure"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-payment"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/_a-216-shu-6-staged-repeal"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/official_listing": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji216.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/original_reference": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/216-political-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/progress_document": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDDB5E.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgation_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji216_l.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/related_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/216-%E8%A1%86%E6%B3%95-2"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/senate_progress_document": [
+      {
+        "@id": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/216/meisai/m216090216006.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/submitted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/216"
+      }
+    ]
+  }
+]

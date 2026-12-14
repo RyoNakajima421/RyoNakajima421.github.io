@@ -1,0 +1,39 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c1000000010",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource",
+      "https://ryonakajima421.github.io/lawlod/id/_enacted_law"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji217_l.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC10%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/507AC1000000010"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/ndl_law_reference": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=-1&lawId=0000166726"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/originating_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E8%A1%86%E6%B3%95-16"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgated_text_candidate": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331010.htm"
+      }
+    ]
+  }
+]

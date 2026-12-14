@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c4-medical-oniki-10> <http://purl.org/dc/terms/identifier> "C4-medical-oniki-10" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c4-medical-oniki-10> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121914260X00420251202/10> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c4-medical-oniki-10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

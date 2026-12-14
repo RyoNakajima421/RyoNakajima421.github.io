@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-medical-three-party-agreement",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "A3-medical-three-party-agreement"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/"
+      }
+    ]
+  }
+]

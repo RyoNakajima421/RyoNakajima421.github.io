@@ -1,0 +1,27 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/_e2-pattern-member/213-kaku-27-oversight",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_report_design_comparison"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-27-oversight"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof_url": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309024.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8466.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      },
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/000121320240409019.htm"
+      }
+    ]
+  }
+]

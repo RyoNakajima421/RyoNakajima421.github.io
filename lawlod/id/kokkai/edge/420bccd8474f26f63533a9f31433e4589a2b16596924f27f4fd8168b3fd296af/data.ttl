@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/420bccd8474f26f63533a9f31433e4589a2b16596924f27f4fd8168b3fd296af> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/420bccd8474f26f63533a9f31433e4589a2b16596924f27f4fd8168b3fd296af> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r6-fuel-existing-penalty> .

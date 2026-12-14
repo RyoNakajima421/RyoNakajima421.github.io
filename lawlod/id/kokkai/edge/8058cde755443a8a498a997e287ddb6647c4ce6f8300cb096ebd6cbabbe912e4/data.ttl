@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/8058cde755443a8a498a997e287ddb6647c4ce6f8300cb096ebd6cbabbe912e4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/8058cde755443a8a498a997e287ddb6647c4ce6f8300cb096ebd6cbabbe912e4> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-30-counsel-video> .

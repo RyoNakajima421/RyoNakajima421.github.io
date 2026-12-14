@@ -1,0 +1,16 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/case/teacher-working-hours",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_case"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/related_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-class-size"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-working-hours"
+      }
+    ]
+  }
+]

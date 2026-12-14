@@ -1,0 +1,173 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "運輸事業振興助成交付金の取扱い等にも対応し、2026年4月1日に軽油引取税の当分の間税率を廃止するための必要な措置を講ずると規定。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "ガソリン暫定税率"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "軽油引取税の特例も2026年4月に廃止する方針"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-fuel-tanaka-235"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-katayama-041"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/followup-fuel"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E7%9B%AE%E6%A8%99%E3%83%BB%E6%9C%9F%E9%99%90"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-218-%E8%A1%86%E6%B3%95-1-3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "附則第5条"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "4月1日が地方団体の財政年度開始日であることは確認。日付選択の独立した意思決定理由は未確認。本法は軽油引取税自体を直接廃止しない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "田中健修正案提出者は、六党協議の結果を反映し、軽油固有の実務課題や地方財政に配慮した上で補助金から税率廃止へ移行する方針を説明した。片山財務大臣は、合意された廃止日が地方団体の財政年度の開始日である2026年4月1日だと説明した。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "package-explicit"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-fuel-tanaka-235"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-katayama-041"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/followup-fuel"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/5d8fcac9b81c341fdde2c59e9f5efc3e"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/a186cf044d34323c7db198d2babc3238"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/b242bb15b649a724b004ff778f62d73b"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/date_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+      }
+    ]
+  }
+]

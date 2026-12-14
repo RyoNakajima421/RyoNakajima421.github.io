@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E6%98%AD%E5%92%8C34%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC147%E5%8F%B7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.europa.eu/eli/ontology#LegalResource> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E6%98%AD%E5%92%8C34%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC147%E5%8F%B7> <https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key> <https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C34%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC147%E5%8F%B7> .

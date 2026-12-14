@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c1deddbd2c9ab1b2e092a4ee5b53646bfb16c7bdc40ccbcada50a42d508069ac> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c1deddbd2c9ab1b2e092a4ee5b53646bfb16c7bdc40ccbcada50a42d508069ac> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-whistle-ito-118> .

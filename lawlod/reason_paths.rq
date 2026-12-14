@@ -1,0 +1,3 @@
+PREFIX l: <https://ryonakajima421.github.io/lawlod/id/>
+PREFIX dct: <http://purl.org/dc/terms/>
+SELECT DISTINCT ?change ?source ?url WHERE { ?change l:reason_evidence ?source . ?source dct:source ?url . } ORDER BY ?change ?source ?url

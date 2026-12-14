@@ -1,0 +1,168 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-4",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "歳出見直しを前提とした税制措置は2025年末、その他の具体策は公布後おおむね1年、地方の安定財源は速やかに結論を得る。完成までの地方財政措置も求める。原案の明示的な全額補填規定は残っていない。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "ガソリン暫定税率"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "暫定税率廃止の安定財源確保方針"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-fuel-agreement-report"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-fuel-tanaka-235"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-goto-013"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E8%B2%A1%E6%BA%90%E3%83%BB%E5%84%9F%E9%82%84"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-218-%E8%A1%86%E6%B3%95-1-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "原案附則第3条／公布法附則第6条"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "党公式の合意報告で修正協議との対応を補強したが、署名原本とは区別する。原案の地方減収の即時全額補填規定を削除した理由、各期限設定の理由はなお未確認。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "後藤修正案提出者は、道路関連インフラの老朽化に伴う保全財源を確保する必要があるため、その観点を修正案附則に盛り込み、おおむね一年をめどに議論すると説明した。 自民党の11月6日付公式報告は、11月5日の6党合意における安定財源の確保方針と地方財政への対応を示している。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_a3-fuel-agreement-report"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c-fuel-tanaka-235"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_c2-fuel-goto-013"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/0567449685a0959ff7fdaa8793de44b9"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/51c1a2af726561d168f600b97ea19e9d"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/bfc3839735336f0ecc541a4bb8771eb6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/context"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c070e4a9e132dafeeb84cbe99dfb0e19eff35c27873e02c3de6f1655b2b5053d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c070e4a9e132dafeeb84cbe99dfb0e19eff35c27873e02c3de6f1655b2b5053d> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-34-condo-review> .

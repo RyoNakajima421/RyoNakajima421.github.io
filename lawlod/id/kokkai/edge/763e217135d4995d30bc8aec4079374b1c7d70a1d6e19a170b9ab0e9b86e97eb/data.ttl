@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/763e217135d4995d30bc8aec4079374b1c7d70a1d6e19a170b9ab0e9b86e97eb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/763e217135d4995d30bc8aec4079374b1c7d70a1d6e19a170b9ab0e9b86e97eb> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c4-politics-fujii-6> .

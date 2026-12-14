@@ -1,0 +1,16 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/213-kaku-24-designation",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c8027dc26cd648747590a8003574f3d8316bd0e5e414d8e49dbae99b698ee2ca"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/fb831a4234d933ffcdde1c137fc47e4f143ded4cd96eb954dfa22a099c7cc808"
+      }
+    ]
+  }
+]

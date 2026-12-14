@@ -1,0 +1,39 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/g-revision-api/event/414_a_c0000000147__20180925__430_a_c0000000026",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/domestic-g/_amendment_assertion",
+      "https://ryonakajima421.github.io/lawlod/id/g-revision-api/_revision_event"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_revisions/%E5%B9%B3%E6%88%90%E5%8D%81%E5%9B%9B%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC%E7%99%BE%E5%9B%9B%E5%8D%81%E4%B8%83%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/affected_act": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9014%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC147%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/amending_act": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9030%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC26%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/g-revision-api/affected_law": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/414AC0000000147"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/g-revision-api/affected_statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E5%B9%B3%E6%88%9014%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC147%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/g-revision-api/amending_law": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/430AC0000000026"
+      }
+    ]
+  }
+]

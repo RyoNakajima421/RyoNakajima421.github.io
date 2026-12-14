@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/491cf80396ec124e5f7b4ed2363f7f3f06fb13f61c9e792fa3fc6c25862f258e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/491cf80396ec124e5f7b4ed2363f7f3f06fb13f61c9e792fa3fc6c25862f258e> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-teacher-takahashi-002> .

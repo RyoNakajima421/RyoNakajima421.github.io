@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/speech/freelance",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/extension-d2/_verified_speech_passage"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009721720250516017.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/candidate_speech_u_r_l": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/txt/121704260X01720250516/191"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/corresponds_to_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/review-freelance-20250516"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/verified_meeting_text": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009721720250516017.htm"
+      }
+    ]
+  }
+]

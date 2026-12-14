@@ -1,0 +1,10 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/input-base-graph",
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "input-base-graph"
+      }
+    ]
+  }
+]

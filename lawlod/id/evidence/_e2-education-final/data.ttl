@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e2-education-final> <http://purl.org/dc/terms/identifier> "E2-education-final" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e2-education-final> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260331007.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e2-education-final> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

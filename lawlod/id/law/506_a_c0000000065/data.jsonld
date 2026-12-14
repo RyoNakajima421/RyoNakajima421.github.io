@@ -1,0 +1,84 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/law/506_a_c0000000065",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource",
+      "https://ryonakajima421.github.io/lawlod/id/_enacted_law"
+    ],
+    "http://data.europa.eu/eli/ontology#amends": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/base-law/322_a_c0000000067"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%9014%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC101%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%9015%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC118%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%9016%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC59%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%9019%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC94%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%9020%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC80%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%9028%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC73%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E5%B9%B3%E6%88%905%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC88%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E6%98%AD%E5%92%8C25%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC226%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E6%98%AD%E5%92%8C27%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC292%E5%8F%B7"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/target/%E6%98%AD%E5%92%8C55%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC36%E5%8F%B7"
+      }
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji213_l.htm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=1&lawId=0000164844"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC65%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/506AC0000000065"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/has_policy_subject": [
+      {
+        "@id": "http://id.ndl.go.jp/auth/ndlsh/00572986"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/named_related_law": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q2480675"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/originating_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-31"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgated_text_candidate": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626065.htm"
+      }
+    ]
+  }
+]

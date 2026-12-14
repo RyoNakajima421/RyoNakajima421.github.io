@@ -1,0 +1,204 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-3592726d655164fd7a57",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_change"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "ja",
+        "@value": "原案にある33箇所の語を置換。第11条の会議名称・本文及び附則の内閣府設置法改正文は同一用語変更の連動操作であり、独立した新制度ではない。法制上の意味を変えないとの説明は提出者の見解として記録。"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@language": "ja",
+        "@value": "性の多様性の理解増進"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ja",
+        "@value": "定義語及び関連名称の変更"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-2d81257391190bb0ceea9ac1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-656d7a3c9d5ef2c6f593b606"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-72babecf0922f9bf2f466f92"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-75ea29bd5c8b8c172f956d83"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7b98d9bc04952b663b09dbee"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7efd7e9a7fab7489fed2dd89"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-a400f8fb4b342ec1882d9c61"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-bc49ba7c61716f0836064a5a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-bf1c7ba56b2eae4d7c8cd486"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-c5997410937184d347ae9a50"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-c701da1c67f2e5be6763d8cd"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-f7e4602443c3d032e4cb0bc6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/after_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-75ea29bd5c8b8c172f956d83"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/before_excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-2d81257391190bb0ceea9ac1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/211-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/category_concept": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E7%94%A8%E8%AA%9E%E3%83%BB%E5%AE%9A%E7%BE%A9"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/change_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-2d81257391190bb0ceea9ac1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-656d7a3c9d5ef2c6f593b606"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-72babecf0922f9bf2f466f92"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-75ea29bd5c8b8c172f956d83"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7efd7e9a7fab7489fed2dd89"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-a400f8fb4b342ec1882d9c61"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-bc49ba7c61716f0836064a5a"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-bf1c7ba56b2eae4d7c8cd486"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-c701da1c67f2e5be6763d8cd"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/excerpt_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-c701da1c67f2e5be6763d8cd"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/211-%E8%A1%86%E6%B3%95-13"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/has_reason": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/211-%E8%A1%86%E6%B3%95-13-_h6-3592726d655164fd7a57"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_article": [
+      {
+        "@language": "ja",
+        "@value": "題名、本則第1〜11条の該当箇所（第2条第2項、第11条見出し・本文を含む）、附則第3条"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonLimit": [
+      {
+        "@language": "ja",
+        "@value": "用語の法制上の意味が変わらないとの判断は提出者の説明。法律全体の一般的な解釈や全会派の動機の網羅ではない。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_reasonSummary": [
+      {
+        "@language": "ja",
+        "@value": "國重・阿部両議員は、各案の訳語の違いを争点化して混乱することを避け、同じ法制的意味を維持したまま共通の外来語を採用したと説明した。社会への定着性にも問題がないと判断した旨を述べた。"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/public_scope": [
+      {
+        "@value": "individual"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-7b98d9bc04952b663b09dbee"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-c5997410937184d347ae9a50"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-f7e4602443c3d032e4cb0bc6"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/31561f03f2047b4816845f28b9135c70"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/5c6c6cf1c37557452ee0938e859993c1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/954bc9996c8c7c2d78a4812870986c68"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/reason_status": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/reason-status/direct"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-73624b91e853e7b7d21ef61d"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_final": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-0f6da3ad6c0148e1374431b3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/review_original": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-db5c0aae2789146e9cf3f2f3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/selection_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-0f6da3ad6c0148e1374431b3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-73624b91e853e7b7d21ef61d"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/_h6-db5c0aae2789146e9cf3f2f3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-3-repayment> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121704601X00620250304/6> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-3-repayment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_cited_source> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-3-repayment> <https://ryonakajima421.github.io/lawlod/id/kokkai/api_matched_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704601_x00620250304__006> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-3-repayment> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_meeting> <https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121704601_x00620250304> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-3-repayment> <https://ryonakajima421.github.io/lawlod/id/kokkai/candidate_speech> <https://ryonakajima421.github.io/lawlod/id/kokkai/speech/121704601_x00620250304__006> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/source/g-217-kaku-3-repayment> <https://ryonakajima421.github.io/lawlod/id/kokkai/existing_evidence> <https://ryonakajima421.github.io/lawlod/id/evidence/g-217-kaku-3-repayment> .

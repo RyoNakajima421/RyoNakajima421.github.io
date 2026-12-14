@@ -1,0 +1,28 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-1-tax-review",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3c7aef2a409937338245ba038e0955cfadfca39aa36b48ed3e84bfbb997724bf"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/45ec68a86cdc22a286921a89c995b81deb59f24adc36e492c59873d0fc6a3a59"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/4d61a459b72f3ae9877856c23b7f3f6fc0e5c5dd85574e1ffc4f6a8e94f3f323"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/9717091a823ad2f62664c5bc4675a0b9434b0ea43dc952399e7cf0f8653cd052"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/cf26099dacc41ba64be83733f91973b691dc2e03dcf37607f6de0fafe202b229"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f2516ba95cf0e4947db62913c2ce7a6dae3689f2760e2c53de099aa93dc508c6"
+      }
+    ]
+  }
+]

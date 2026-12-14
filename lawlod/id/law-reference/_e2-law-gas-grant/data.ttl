@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/law-reference/_e2-law-gas-grant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_explicit_law_reference> .
+<https://ryonakajima421.github.io/lawlod/id/law-reference/_e2-law-gas-grant> <https://ryonakajima421.github.io/lawlod/id/from_bill> <https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1> .
+<https://ryonakajima421.github.io/lawlod/id/law-reference/_e2-law-gas-grant> <https://ryonakajima421.github.io/lawlod/id/proof_url> <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260331003.htm> .
+<https://ryonakajima421.github.io/lawlod/id/law-reference/_e2-law-gas-grant> <https://ryonakajima421.github.io/lawlod/id/to_bill> <https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-5> .

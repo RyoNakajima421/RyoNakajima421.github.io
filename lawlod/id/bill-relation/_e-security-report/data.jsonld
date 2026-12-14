@@ -1,0 +1,37 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill-relation/_e-security-report",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence_annotated_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/213-%E9%96%A3%E6%B3%95-24"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-27-oversight"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-security-report-0"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-security-report-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-security-report-2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-security-report-3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E8%A1%86%E6%B3%95-28"
+      }
+    ]
+  }
+]

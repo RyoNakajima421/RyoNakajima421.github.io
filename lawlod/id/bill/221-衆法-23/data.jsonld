@@ -1,0 +1,68 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E8%A1%86%E6%B3%95-23",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "221-衆法-23"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/resulting_statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC63%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC63%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/egov_audit_source": [
+      {
+        "@id": "https://laws.e-gov.go.jp/api/2/law_revisions/%E6%98%AD%E5%92%8C%E4%BA%8C%E5%8D%81%E5%85%AB%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC%E4%BA%8C%E7%99%BE%E4%B8%89%E5%8D%81%E5%85%AB%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/508_a_c1000000063"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/508AC1000000063"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/221"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/official_listing": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji221.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/progress_document": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2A2A.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgation_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji221_l.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/status_evidence": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_rchome.nsf/html/rchome/Shiryo/221yoshi_2_gianshinsakeika.pdf/$File/221yoshi_2_gianshinsakeika.pdf#page=8"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/submitted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/221"
+      }
+    ]
+  }
+]

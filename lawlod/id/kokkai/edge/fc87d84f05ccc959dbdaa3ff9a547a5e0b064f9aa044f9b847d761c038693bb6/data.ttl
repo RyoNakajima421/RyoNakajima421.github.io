@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/fc87d84f05ccc959dbdaa3ff9a547a5e0b064f9aa044f9b847d761c038693bb6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/fc87d84f05ccc959dbdaa3ff9a547a5e0b064f9aa044f9b847d761c038693bb6> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r5-teacher-tsumura-68> .

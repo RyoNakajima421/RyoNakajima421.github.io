@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/has_change> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Property> .
+<https://ryonakajima421.github.io/lawlod/id/has_change> <http://www.w3.org/2000/01/rdf-schema#domain> <https://ryonakajima421.github.io/lawlod/id/_bill> .
+<https://ryonakajima421.github.io/lawlod/id/has_change> <http://www.w3.org/2000/01/rdf-schema#range> <https://ryonakajima421.github.io/lawlod/id/_change> .

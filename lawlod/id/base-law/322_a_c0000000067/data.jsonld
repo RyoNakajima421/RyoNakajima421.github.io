@@ -1,0 +1,27 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/base-law/322_a_c0000000067",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource",
+      "https://ryonakajima421.github.io/lawlod/id/_base_law"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.wikidata.org/wiki/Q2480675"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q2480675"
+      },
+      {
+        "@id": "https://laws.e-gov.go.jp/law/322AC0000000067"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E6%98%AD%E5%92%8C22%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC67%E5%8F%B7"
+      }
+    ]
+  }
+]

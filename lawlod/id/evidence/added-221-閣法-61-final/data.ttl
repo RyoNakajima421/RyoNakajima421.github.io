@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final> <http://purl.org/dc/terms/identifier> "added-221-閣法-61-final" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724067.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/added-221-%E9%96%A3%E6%B3%95-61-final> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

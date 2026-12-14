@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-27-oversight> <http://purl.org/dc/terms/identifier> "g-213-kaku-27-oversight" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-27-oversight> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121305254X01920240409/17> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/g-213-kaku-27-oversight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

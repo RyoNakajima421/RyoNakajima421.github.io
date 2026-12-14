@@ -1,0 +1,19 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-1-year-end",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/06c8a422e4b43f199ecf96b6af9d415f652d750257f28b9e2d721c3edd5ebcfd"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/52cbbb91285f329a523f5643dae62678b280f202c2d6b2bfaebe2dc9532db077"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/802c25f8c8c3443e94173837c03bfce90e82471521af1771a9cff4f22ea14dca"
+      }
+    ]
+  }
+]

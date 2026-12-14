@@ -1,0 +1,54 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/law/508_a_c1000000004",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource",
+      "https://ryonakajima421.github.io/lawlod/id/_enacted_law"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji221_l.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC4%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/508AC1000000004"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/eurovoc_subject": [
+      {
+        "@id": "http://eurovoc.europa.eu/5890"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/mesh_subject": [
+      {
+        "@id": "http://id.nlm.nih.gov/mesh/D055866"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d-cross/title_subject": [
+      {
+        "@id": "http://id.ndl.go.jp/auth/ndlsh/00574860"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d-entities/has_policy_subject": [
+      {
+        "@id": "http://id.ndl.go.jp/auth/ndlsh/01171860"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/originating_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E8%A1%86%E6%B3%95-5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgated_text_candidate": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260331004.htm"
+      }
+    ]
+  }
+]

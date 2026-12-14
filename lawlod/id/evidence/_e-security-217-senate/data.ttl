@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-security-217-senate> <http://purl.org/dc/terms/identifier> "E-security-217-senate" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-security-217-senate> <http://purl.org/dc/terms/source> <https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217090217028.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-security-217-senate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

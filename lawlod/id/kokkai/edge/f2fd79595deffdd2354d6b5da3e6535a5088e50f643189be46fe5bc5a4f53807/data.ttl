@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f2fd79595deffdd2354d6b5da3e6535a5088e50f643189be46fe5bc5a4f53807> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f2fd79595deffdd2354d6b5da3e6535a5088e50f643189be46fe5bc5a4f53807> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-allocation-shimajiri-006> .

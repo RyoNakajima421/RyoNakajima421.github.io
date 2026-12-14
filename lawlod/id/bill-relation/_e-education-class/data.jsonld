@@ -1,0 +1,40 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill-relation/_e-education-class",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence_annotated_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-9"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-class-size"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-education-class-0"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-education-class-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-education-class-2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-education-class-3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-education-class-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E9%96%A3%E6%B3%95-9"
+      }
+    ]
+  }
+]

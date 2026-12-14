@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-21-care> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-21-care> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/240fb9c8ab40849040402523765177c0aeca2b54427ee94f1b715205f221c5be> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-21-care> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/5694c8030c66452b3c00d2153e1a77e8f034fad258244875a3a72e06fa39e9a6> .

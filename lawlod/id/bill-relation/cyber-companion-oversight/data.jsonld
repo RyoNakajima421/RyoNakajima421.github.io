@@ -1,0 +1,29 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill-relation/cyber-companion-oversight",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/relation_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-4-amend"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/bill-4-final"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/cyber-companion-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/217-%E9%96%A3%E6%B3%95-5"
+      }
+    ]
+  }
+]

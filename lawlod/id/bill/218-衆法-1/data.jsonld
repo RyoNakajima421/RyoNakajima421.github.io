@@ -1,0 +1,106 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_bill"
+    ],
+    "http://purl.org/dc/terms/identifier": [
+      {
+        "@value": "218-衆法-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/adopted_amendment": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-amend"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/resulting_statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC81%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/domestic-g/statute_key": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/domestic-g/act/%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC81%E5%8F%B7"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/egov_audit_source": [
+      {
+        "@id": "https://laws.e-gov.go.jp/document?lawid=423AC0000000029_20251231_507AC1000000081"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c1000000081"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate": [
+      {
+        "@id": "https://laws.e-gov.go.jp/law/507AC1000000081"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/enacted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/219"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/final_reference": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-final"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/has_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-importer-eligibility"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-relief-interaction"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-4"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-5"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/official_listing": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/kaiji219.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/original_reference": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/added-218-%E8%A1%86%E6%B3%95-1-original"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/progress_document": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE024E.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/promulgation_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/kaiji219_l.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/senate_progress_document": [
+      {
+        "@id": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/219/meisai/m219090218001.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/submitted_session": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/session/218"
+      }
+    ]
+  }
+]

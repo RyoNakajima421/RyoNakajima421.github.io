@@ -1,0 +1,5 @@
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/05f4c8d7fa7b9208cd742cad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <http://www.wikidata.org/entity/Q130599766> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/05f4c8d7fa7b9208cd742cad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://ryonakajima421.github.io/lawlod/id/extension-d-entities/matched_legal_resource> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/05f4c8d7fa7b9208cd742cad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://ryonakajima421.github.io/lawlod/id/law/506_a_c1000000070> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/05f4c8d7fa7b9208cd742cad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d-entities/assertion/05f4c8d7fa7b9208cd742cad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.wikidata.org/wiki/Q130599766> .

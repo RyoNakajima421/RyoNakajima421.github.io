@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-education-221-senate> <http://purl.org/dc/terms/identifier> "E-education-221-senate" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-education-221-senate> <http://purl.org/dc/terms/source> <https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221080221009.htm> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_e-education-221-senate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

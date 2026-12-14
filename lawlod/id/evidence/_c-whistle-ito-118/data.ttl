@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c-whistle-ito-118> <http://purl.org/dc/terms/identifier> "C-whistle-ito-118" .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c-whistle-ito-118> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/simple/txt/121704536X00820250424/118> .
+<https://ryonakajima421.github.io/lawlod/id/evidence/_c-whistle-ito-118> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_evidence> .

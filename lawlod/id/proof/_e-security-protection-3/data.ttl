@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-security-protection-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_proof_statement> .
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-security-protection-3> <https://ryonakajima421.github.io/lawlod/id/source> <https://ryonakajima421.github.io/lawlod/id/evidence/_e-security-217-senate> .
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-security-protection-3> <https://ryonakajima421.github.io/lawlod/id/url> <https://www.sangiin.go.jp/japanese/joho1/kousei/gian/217/meisai/m217090217028.htm> .

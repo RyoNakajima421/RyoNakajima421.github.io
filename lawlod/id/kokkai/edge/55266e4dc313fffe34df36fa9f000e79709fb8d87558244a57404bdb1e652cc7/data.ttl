@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/55266e4dc313fffe34df36fa9f000e79709fb8d87558244a57404bdb1e652cc7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/55266e4dc313fffe34df36fa9f000e79709fb8d87558244a57404bdb1e652cc7> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c-whistle-onishi-120> .

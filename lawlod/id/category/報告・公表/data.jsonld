@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/category/%E5%A0%B1%E5%91%8A%E3%83%BB%E5%85%AC%E8%A1%A8",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broader": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category-group/%E5%A0%B1%E5%91%8A%E3%83%BB%E7%9B%A3%E7%9D%A3%E3%83%BB%E6%A8%A9%E9%99%90"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/category-scheme"
+      }
+    ]
+  }
+]

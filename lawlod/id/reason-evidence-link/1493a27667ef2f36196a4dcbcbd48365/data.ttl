@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/1493a27667ef2f36196a4dcbcbd48365> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/1493a27667ef2f36196a4dcbcbd48365> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/_c3-tax-funding> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/1493a27667ef2f36196a4dcbcbd48365> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-funding-review> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/1493a27667ef2f36196a4dcbcbd48365> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/_c3-tax-funding> .

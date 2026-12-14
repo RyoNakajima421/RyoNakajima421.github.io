@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/utility-e/speech-politics",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/utility-e/_verified_speech"
+    ],
+    "http://purl.org/dc/terms/source": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/txt/121304575X00820240605/39"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/about_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-2"
+      }
+    ]
+  }
+]

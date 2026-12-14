@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f98a310d1786508a8ed45edffa70032189b8d89961bb1b0fc8dbe542128ecf00> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/f98a310d1786508a8ed45edffa70032189b8d89961bb1b0fc8dbe542128ecf00> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_r5-tax-goto-196> .

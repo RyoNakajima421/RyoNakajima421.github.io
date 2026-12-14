@@ -1,0 +1,26 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/policy-relation/tax-and-grant",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_policy_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-basic-deduction"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/relation_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/audit-grant-speech"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment-period"
+      }
+    ]
+  }
+]

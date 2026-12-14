@@ -1,0 +1,34 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource"
+    ],
+    "http://data.europa.eu/eli/ontology#cites": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-3"
+      }
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/law/507_a_c0000000063"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250611063.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/context_provision": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/14"
+      }
+    ]
+  }
+]

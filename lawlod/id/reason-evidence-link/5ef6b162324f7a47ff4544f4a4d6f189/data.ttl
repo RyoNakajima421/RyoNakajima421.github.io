@@ -1,0 +1,4 @@
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/5ef6b162324f7a47ff4544f4a4d6f189> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/5ef6b162324f7a47ff4544f4a4d6f189> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://ryonakajima421.github.io/lawlod/id/evidence/g-added-221-%E8%A1%86%E6%B3%95-27-2> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/5ef6b162324f7a47ff4544f4a4d6f189> <https://ryonakajima421.github.io/lawlod/id/evidence_for_change> <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-2> .
+<https://ryonakajima421.github.io/lawlod/id/reason-evidence-link/5ef6b162324f7a47ff4544f4a4d6f189> <https://ryonakajima421.github.io/lawlod/id/evidence_resource> <https://ryonakajima421.github.io/lawlod/id/evidence/g-added-221-%E8%A1%86%E6%B3%95-27-2> .

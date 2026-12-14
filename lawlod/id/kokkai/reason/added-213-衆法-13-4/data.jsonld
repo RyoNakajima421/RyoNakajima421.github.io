@@ -1,0 +1,19 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/reason/added-213-%E8%A1%86%E6%B3%95-13-4",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/a17b58676107ecee0d1df21caae9275ffb945b2c868c8a3b1ea819915850d451"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/a90be60f98b397fed8b9d5e54be1c4d6dccc9344131845ef37471831f30ca281"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/kokkai/edge/b98e582547814b0193e1e86f392fddd60da3392e3c6bab3d2425b81a35e8f14e"
+      }
+    ]
+  }
+]

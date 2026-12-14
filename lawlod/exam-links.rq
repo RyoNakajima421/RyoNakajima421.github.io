@@ -1,0 +1,2 @@
+PREFIX e: <https://ryonakajima421.github.io/lawlod/id/external-education/>
+SELECT ?record ?change ?exam WHERE { ?record e:change ?change ; e:exam_item ?exam . } ORDER BY ?record ?change ?exam

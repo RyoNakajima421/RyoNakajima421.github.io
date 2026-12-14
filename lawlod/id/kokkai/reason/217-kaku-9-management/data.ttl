@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-9-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_snapshot> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-9-management> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/491cf80396ec124e5f7b4ed2363f7f3f06fb13f61c9e792fa3fc6c25862f258e> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/reason/217-kaku-9-management> <https://ryonakajima421.github.io/lawlod/id/kokkai/evidence_link> <https://ryonakajima421.github.io/lawlod/id/kokkai/edge/c9dd6bd1318e349a9c7f867c72fe4fc5811e04fc20cda5ffaeb17345cb79dca5> .

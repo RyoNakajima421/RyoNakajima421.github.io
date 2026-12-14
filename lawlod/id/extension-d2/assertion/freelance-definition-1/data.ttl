@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/assertion/freelance-definition-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-1> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/assertion/freelance-definition-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <http://data.europa.eu/eli/ontology#cites> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/assertion/freelance-definition-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/assertion/freelance-definition-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/assertion/freelance-definition-1> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.jftc.go.jp/fllaw.html> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/assertion/freelance-definition-1> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250611063.htm> .

@@ -1,0 +1,15 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d/locator/0000164844",
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://hourei.ndl.go.jp/simple/detail?current=1&lawId=0000164844"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d/meeting_reference": [
+      {
+        "@id": "https://kokkai.ndl.go.jp/simple/detail?minId=121304601X02120240523&spkNum=128"
+      }
+    ]
+  }
+]

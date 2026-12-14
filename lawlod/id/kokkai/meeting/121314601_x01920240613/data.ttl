@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121314601_x01920240613> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_meeting_candidate> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/meeting/121314601_x01920240613> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://kokkai.ndl.go.jp/simple/txt/121314601X01920240613> .

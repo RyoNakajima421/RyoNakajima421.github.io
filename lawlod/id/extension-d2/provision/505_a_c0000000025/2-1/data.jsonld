@@ -1,0 +1,18 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-1",
+    "@type": [
+      "http://data.europa.eu/eli/ontology#LegalResource"
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/base-law/505_a_c0000000025"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.jftc.go.jp/fllaw.html"
+      }
+    ]
+  }
+]

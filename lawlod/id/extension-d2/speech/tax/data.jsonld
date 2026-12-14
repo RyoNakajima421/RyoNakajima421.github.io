@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/extension-d2/speech/tax",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/extension-d2/_verified_speech_passage"
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/corresponds_to_evidence": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/evidence/tax-sponsor-20250304"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/extension-d2/verified_meeting_text": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009521720250304007.htm"
+      }
+    ]
+  }
+]

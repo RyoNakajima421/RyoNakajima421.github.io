@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-3",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_proof_statement"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/url": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260331009.htm"
+      }
+    ]
+  }
+]

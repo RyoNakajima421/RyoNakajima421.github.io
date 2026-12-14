@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/utility-e/speech-parent> <http://purl.org/dc/terms/source> <https://kokkai.ndl.go.jp/txt/121305254X02120240416/17> .
+<https://ryonakajima421.github.io/lawlod/id/utility-e/speech-parent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/utility-e/_verified_speech> .
+<https://ryonakajima421.github.io/lawlod/id/utility-e/speech-parent> <https://ryonakajima421.github.io/lawlod/id/utility-e/about_change> <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2> .

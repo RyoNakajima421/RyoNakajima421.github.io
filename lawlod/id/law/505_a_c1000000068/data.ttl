@@ -1,0 +1,6 @@
+<https://ryonakajima421.github.io/lawlod/id/law/505_a_c1000000068> <http://purl.org/dc/terms/source> <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> .
+<https://ryonakajima421.github.io/lawlod/id/law/505_a_c1000000068> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.europa.eu/eli/ontology#LegalResource> .
+<https://ryonakajima421.github.io/lawlod/id/law/505_a_c1000000068> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_enacted_law> .
+<https://ryonakajima421.github.io/lawlod/id/law/505_a_c1000000068> <https://ryonakajima421.github.io/lawlod/id/enacted_law_reference_candidate> <https://laws.e-gov.go.jp/law/505AC1000000068> .
+<https://ryonakajima421.github.io/lawlod/id/law/505_a_c1000000068> <https://ryonakajima421.github.io/lawlod/id/originating_bill> <https://ryonakajima421.github.io/lawlod/id/bill/211-%E8%A1%86%E6%B3%95-13> .
+<https://ryonakajima421.github.io/lawlod/id/law/505_a_c1000000068> <https://ryonakajima421.github.io/lawlod/id/promulgated_text_candidate> <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> .

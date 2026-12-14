@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3c7aef2a409937338245ba038e0955cfadfca39aa36b48ed3e84bfbb997724bf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/3c7aef2a409937338245ba038e0955cfadfca39aa36b48ed3e84bfbb997724bf> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-tax-takaichi-327> .

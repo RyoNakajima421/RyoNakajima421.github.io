@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/a5ca8d4dde3cda83b5feeef82f4e75e1f2c084a292d3715638e7a6aa3f007a09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/a5ca8d4dde3cda83b5feeef82f4e75e1f2c084a292d3715638e7a6aa3f007a09> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c2-teacher-ishiba-196> .

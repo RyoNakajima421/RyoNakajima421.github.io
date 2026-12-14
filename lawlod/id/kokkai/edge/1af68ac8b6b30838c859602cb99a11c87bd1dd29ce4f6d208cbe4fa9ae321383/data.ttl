@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/1af68ac8b6b30838c859602cb99a11c87bd1dd29ce4f6d208cbe4fa9ae321383> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/1af68ac8b6b30838c859602cb99a11c87bd1dd29ce4f6d208cbe4fa9ae321383> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_a3-labor-maruyama-117> .

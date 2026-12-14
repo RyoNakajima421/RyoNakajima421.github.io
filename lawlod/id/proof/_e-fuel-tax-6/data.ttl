@@ -1,0 +1,3 @@
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-tax-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/_proof_statement> .
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-tax-6> <https://ryonakajima421.github.io/lawlod/id/source> <https://ryonakajima421.github.io/lawlod/id/evidence/_e2-fuel-ndlspeech> .
+<https://ryonakajima421.github.io/lawlod/id/proof/_e-fuel-tax-6> <https://ryonakajima421.github.io/lawlod/id/url> <https://kokkai.ndl.go.jp/simple/txt/121904376X00220251121/257> .

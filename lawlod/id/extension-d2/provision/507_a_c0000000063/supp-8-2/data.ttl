@@ -1,0 +1,7 @@
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <http://data.europa.eu/eli/ontology#cites> <https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-1> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <http://data.europa.eu/eli/ontology#cites> <https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-2> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <http://data.europa.eu/eli/ontology#cites> <https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/2-3> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <http://purl.org/dc/terms/isPartOf> <https://ryonakajima421.github.io/lawlod/id/law/507_a_c0000000063> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.europa.eu/eli/ontology#LegalResource> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250611063.htm> .
+<https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/507_a_c0000000063/supp-8-2> <https://ryonakajima421.github.io/lawlod/id/extension-d2/context_provision> <https://ryonakajima421.github.io/lawlod/id/extension-d2/provision/505_a_c0000000025/14> .

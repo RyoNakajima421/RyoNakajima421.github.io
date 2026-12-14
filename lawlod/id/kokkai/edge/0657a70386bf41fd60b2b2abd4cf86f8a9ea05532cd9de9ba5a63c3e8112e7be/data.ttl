@@ -1,0 +1,2 @@
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/0657a70386bf41fd60b2b2abd4cf86f8a9ea05532cd9de9ba5a63c3e8112e7be> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://ryonakajima421.github.io/lawlod/id/kokkai/_reason_evidence_link> .
+<https://ryonakajima421.github.io/lawlod/id/kokkai/edge/0657a70386bf41fd60b2b2abd4cf86f8a9ea05532cd9de9ba5a63c3e8112e7be> <https://ryonakajima421.github.io/lawlod/id/kokkai/cited_source> <https://ryonakajima421.github.io/lawlod/id/kokkai/source/_c6-shugiin-217-32-proceedings> .

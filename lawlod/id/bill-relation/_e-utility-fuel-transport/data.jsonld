@@ -1,0 +1,55 @@
+[
+  {
+    "@id": "https://ryonakajima421.github.io/lawlod/id/bill-relation/_e-utility-fuel-transport",
+    "@type": [
+      "https://ryonakajima421.github.io/lawlod/id/_evidence_annotated_relation"
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/218-%E8%A1%86%E6%B3%95-1"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/from_change": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-3"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/proof": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-0"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-1"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-2"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-3"
+      },
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/proof/_e-utility-fuel-transport-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/to_bill": [
+      {
+        "@id": "https://ryonakajima421.github.io/lawlod/id/bill/221-%E8%A1%86%E6%B3%95-4"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/identity_source": [
+      {
+        "@id": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221090221004.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/implementation_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260331009.htm"
+      }
+    ],
+    "https://ryonakajima421.github.io/lawlod/id/utility-e/purpose_source": [
+      {
+        "@id": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/009922120260310002.htm"
+      }
+    ]
+  }
+]
