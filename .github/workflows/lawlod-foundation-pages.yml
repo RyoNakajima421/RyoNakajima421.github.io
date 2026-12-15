@@ -1,0 +1,109 @@
+name: Publish LawLOD foundation release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lawlod-foundation-pages.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-user-pages
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.install.outputs.commit }}
+      manifest: ${{ steps.install.outputs.manifest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - run: python3 -m pip install rdflib==7.5.0 playwright==1.56.0 beautifulsoup4==4.14.3 PyMuPDF==1.26.6 pyshacl==0.31.0
+      - name: Build article-index foundation from verified source observations
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          cp .nojekyll index.html "$RUNNER_TEMP/site/"
+          python3 -B tools/lawlod_foundation/probe.py lawlod "$RUNNER_TEMP/foundation-observations"
+          python3 -B tools/lawlod_foundation/build.py "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/foundation-observations"
+          python3 -B "$RUNNER_TEMP/site/lawlod/verify_release.py"
+          python3 -B "$RUNNER_TEMP/site/lawlod/review/score_evaluation.py" --self-test
+      - name: Re-run browser acceptance and research reproducibility checks
+        run: |
+          python3 -m playwright install --with-deps chromium
+          python3 -B tools/lawlod_v4/browser.py "$RUNNER_TEMP/site/lawlod"
+          python3 -B tools/lawlod_ui/browser.py "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/ui-review"
+          python3 -B "$RUNNER_TEMP/site/lawlod/review/research.py" "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/reproduced"
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          r=Path(os.environ["RUNNER_TEMP"])
+          for f in (r/"reproduced").iterdir():
+              assert f.read_bytes()==(r/"site/lawlod/review/study"/f.name).read_bytes(),f.name
+          PY
+      - name: Install only verified public files, preserve pinned historical commit
+        id: install
+        run: |
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          cp -a "$RUNNER_TEMP/site/lawlod/." lawlod/
+          python3 -B lawlod/verify_release.py
+          git add -- lawlod
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Install verified LawLOD foundation release'
+          git push origin HEAD:main
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "manifest=$(sha256sum lawlod/publication-manifest.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: ${{ runner.temp }}/site
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: foundation-release-receipts
+          path: |
+            ${{ runner.temp }}/ui-review
+            ${{ runner.temp }}/site/lawlod/foundation/results.json
+            ${{ runner.temp }}/site/lawlod/foundation/source-observations.json
+            ${{ runner.temp }}/site/lawlod/foundation/shacl-report.ttl
+          retention-days: 30
+  deploy:
+    needs: stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ needs.stage.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment
+      - name: Verify actual anonymous download and reproduce analysis
+        run: |
+          python3 -m pip install rdflib==7.5.0 beautifulsoup4==4.14.3
+          test "$(sha256sum lawlod/publication-manifest.json | cut -d' ' -f1)" = "${{ needs.stage.outputs.manifest }}"
+          python3 -B tools/lawlod_ui/finalize.py live lawlod
+          python3 - <<'PY'
+          import hashlib,json,urllib.request
+          from pathlib import Path
+          p=Path("lawlod");m=json.loads((p/"publication-manifest.json").read_bytes())
+          for name in ["foundation/index.html","foundation/query.html","foundation/article-index.json","foundation/article-bridge.csv","foundation/current-reason-assessments.csv","foundation/foundation.ttl","foundation/results.json"]:
+              req=urllib.request.Request(m["baseUrl"]+name,headers={"Cache-Control":"no-cache","User-Agent":"LawLOD public verification/1.0"})
+              with urllib.request.urlopen(req,timeout=45) as r:
+                  assert r.status==200 and hashlib.sha256(r.read()).hexdigest()==m["files"][name]["sha256"],name
+          print("FOUNDATION_LIVE_OK",m["edition"],hashlib.sha256((p/"publication-manifest.json").read_bytes()).hexdigest(),hashlib.sha256((p/"LawLOD_PUBLIC.zip").read_bytes()).hexdigest(),len(m["files"]))
+          PY
