@@ -1,27 +1,36 @@
 {
-  "baseManifest": "2428a49f1f3f00921e71bf3dadb2be66bd69d6e448db612b9bb8f39ecd14b894",
-  "bridgeRows": 101,
-  "correctedVisibleHTML": 13,
-  "currentGraphTriples": 5630,
-  "edition": "R6.11-public-projection-5-foundation",
+  "awardJudgmentDatasetJoinVerified": true,
+  "baseManifest": "95eb0d282e032397e8679b8efa8e7a80837df55ab3da21b65d28def87331f69a",
+  "billOperationConfirmedRows": 0,
+  "bridgeRows": 229,
+  "currentGraphTriples": 9078,
+  "documentPositionBills": 0,
+  "documentPositionChanges": 0,
+  "documentPositionRows": 0,
+  "documentSourcesRetrieved": 84,
+  "documentSourcesTargeted": 84,
+  "edition": "R6.11-public-projection-6-continuity",
+  "explicitReferenceRows": 1,
   "externalRealJoinRows": 1,
   "historicalRecordMixed": [
     17,
     32
   ],
   "humanAuthorConfirmed": 0,
-  "humanIndependentReviewed": 0,
   "limitations": [
-    "条項照合は成分単位。全95変更の確定条項対応ではない。",
-    "著者本人確認は記録なし。",
-    "元の公開版を再現用の歴史層として保持。"
+    "公布法の文書位置と被改正法の履歴を区別。",
+    "旧同番号比較は連続性を示さないため候補に戻した。",
+    "原案からの削除は既存法の廃止ではない。",
+    "未確認の条項対応と本人確認を認定しない。"
   ],
   "negativeSHACLTest": true,
+  "officialJudgmentJoinVerified": true,
   "queryRows": {
+    "continuity": 1,
     "external": 1,
     "mixed-source": 5,
     "multiple-reasons": 34,
-    "reverse": 48,
+    "reverse": 330,
     "source-scope": 11,
     "unknown": 88
   },
@@ -32,6 +41,7 @@
     5,
     24
   ],
-  "verifiedDirectBills": 7,
-  "verifiedDirectClauseRows": 14
+  "strictDirectBills": 2,
+  "strictDirectChanges": 2,
+  "strictDirectRows": 2
 }

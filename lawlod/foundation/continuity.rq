@@ -1,0 +1,4 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?law ?before ?after ?type ?status WHERE {
+ ?m a f:ProvisionMovement; f:targetLawId ?law; f:before_article ?before; f:after_article ?after; f:change_type ?type; f:continuity_status ?status .
+}

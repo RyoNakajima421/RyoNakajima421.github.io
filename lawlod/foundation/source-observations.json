@@ -1,969 +1,152 @@
 {
-  "articleObservations": [
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "88c4afdb029fa9160d8ef9ed7aa4cb66388410f6321bbba895ffced956bd92a2",
-      "afterResponse": {
-        "bytes": 90596,
-        "sha256": "dfbc9f219432e3f6c6795e64e3a2dea099d4b6bc89bfff322edd95ba537674b0",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000106_20240605_506AC0000000044"
-      },
-      "amendingLawId": "506AC0000000044",
-      "article": "30",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "00ee1fe29c416a67b1f89e2413c8ef845eda04b8ec6778f9c0e341c0eefefcca",
-      "beforeResponse": {
-        "bytes": 70148,
-        "sha256": "fa1088e9d9bff5acbd8798d5608d36a1dd8f2f2e4ddd43848d9924805a8141e6",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000106_20230526_504AC0000000055"
-      },
-      "changeId": "added-213-閣法-26-1",
-      "effectiveDate": "2024-06-05",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000106_20230526_504AC0000000055",
-        "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000106_20240605_506AC0000000044",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000106",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240605044.htm"
-      ],
-      "historyResponse": {
-        "bytes": 9577,
-        "sha256": "c081eeea1081bee94473f95088a68d2e53dce7a4f218c2be35b9cdd36464d6d3",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000106"
-      },
-      "lawTitle": "食料・農業・農村基本法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "多収"
-      ],
-      "paragraph": "",
-      "relation": "direct",
-      "revisionAfter": "411AC0000000106_20240605_506AC0000000044",
-      "revisionBefore": "411AC0000000106_20230526_504AC0000000055",
-      "targetLawId": "411AC0000000106"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "695ea9d8dfb27e8e529a1c82210902cd727d1a3de41e29c366c22cfe5e079275",
-      "afterResponse": {
-        "bytes": 2463207,
-        "sha256": "c9738d1ce30e4608e9b501e2e7ac98233c919535df54a6f744c7e7210b3761b3",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240926_506AC0000000065"
-      },
-      "amendingLawId": "506AC0000000065",
-      "article": "252_26_5",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 2424022,
-        "sha256": "ec26354805bf6fd62e82d88e1524a69b6516905b251af504c1fd552d3564f7ff",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240626_506AC0000000065"
-      },
-      "changeId": "added-213-閣法-31-1",
-      "effectiveDate": "2024-09-26",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240626_506AC0000000065",
-        "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240926_506AC0000000065",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626065.htm"
-      ],
-      "historyResponse": {
-        "bytes": 157505,
-        "sha256": "8d474d981789e750ab0e9b71178a6e858dd0781cff8c1d1f524d04d14322ea34",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067"
-      },
-      "lawTitle": "地方自治法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "国会"
-      ],
-      "paragraph": "4",
-      "relation": "direct",
-      "revisionAfter": "322AC0000000067_20240926_506AC0000000065",
-      "revisionBefore": "322AC0000000067_20240626_506AC0000000065",
-      "targetLawId": "322AC0000000067"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "68e87af152d665b98e27ec33e005d43767c1fea2ce05ad771ee0a72732b2f983",
-      "afterResponse": {
-        "bytes": 14358382,
-        "sha256": "daa6461acc5ea08bc6e685704514d20930142060a0cf8674e0d86d011fc544e9",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013"
-      },
-      "amendingLawId": "507AC0000000013",
-      "article": "41_16_2",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 14347404,
-        "sha256": "286687889c020e1ecbbd57d621779f63a89f66dc613151c5a67cf9e6c60dc039",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013"
-      },
-      "changeId": "217-kaku-1-basic-deduction",
-      "effectiveDate": "2025-12-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013",
-        "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026",
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
-      ],
-      "historyResponse": {
-        "bytes": 136112,
-        "sha256": "a1610720edab8cb0c58c69ee654e3dd2019ddbd46d7e5b567eb1565a2b51302c",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026"
-      },
-      "lawTitle": "租税特別措置法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "基礎控除"
-      ],
-      "paragraph": "1",
-      "relation": "direct",
-      "revisionAfter": "332AC0000000026_20251201_507AC0000000013",
-      "revisionBefore": "332AC0000000026_20251121_507AC0000000013",
-      "targetLawId": "332AC0000000026"
-    },
-    {
-      "amendingLawId": "507AC0000000013",
-      "article": "41_16_2",
-      "changeId": "217-kaku-1-year-end",
-      "effectiveDate": "",
-      "evidenceURLs": [
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
-      ],
-      "lawTitle": "租税特別措置法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "candidate",
-      "paragraph": "2",
-      "relation": "direct",
-      "revisionAfter": "",
-      "revisionBefore": "",
-      "targetLawId": "332AC0000000026"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "66423bd5227f79beb7ac9d33627df971506b020566b149ff90735138de7aad03",
-      "afterResponse": {
-        "bytes": 14358382,
-        "sha256": "daa6461acc5ea08bc6e685704514d20930142060a0cf8674e0d86d011fc544e9",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013"
-      },
-      "amendingLawId": "507AC0000000013",
-      "article": "41_16_2",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 14347404,
-        "sha256": "286687889c020e1ecbbd57d621779f63a89f66dc613151c5a67cf9e6c60dc039",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013"
-      },
-      "changeId": "217-kaku-1-pension-withholding",
-      "effectiveDate": "2025-12-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013",
-        "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026",
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
-      ],
-      "historyResponse": {
-        "bytes": 136112,
-        "sha256": "a1610720edab8cb0c58c69ee654e3dd2019ddbd46d7e5b567eb1565a2b51302c",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026"
-      },
-      "lawTitle": "租税特別措置法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "公的年金"
-      ],
-      "paragraph": "3",
-      "relation": "direct",
-      "revisionAfter": "332AC0000000026_20251201_507AC0000000013",
-      "revisionBefore": "332AC0000000026_20251121_507AC0000000013",
-      "targetLawId": "332AC0000000026"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "8d38c5fd799f655c14e76d6afdbe781e144e324e89d8df9c5128bf3a2c58e268",
-      "afterResponse": {
-        "bytes": 14358382,
-        "sha256": "daa6461acc5ea08bc6e685704514d20930142060a0cf8674e0d86d011fc544e9",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013"
-      },
-      "amendingLawId": "507AC0000000013",
-      "article": "41_16_2",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 14347404,
-        "sha256": "286687889c020e1ecbbd57d621779f63a89f66dc613151c5a67cf9e6c60dc039",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013"
-      },
-      "changeId": "217-kaku-1-pension-withholding",
-      "effectiveDate": "2025-12-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013",
-        "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026",
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
-      ],
-      "historyResponse": {
-        "bytes": 136112,
-        "sha256": "a1610720edab8cb0c58c69ee654e3dd2019ddbd46d7e5b567eb1565a2b51302c",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026"
-      },
-      "lawTitle": "租税特別措置法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "公的年金"
-      ],
-      "paragraph": "4",
-      "relation": "direct",
-      "revisionAfter": "332AC0000000026_20251201_507AC0000000013",
-      "revisionBefore": "332AC0000000026_20251121_507AC0000000013",
-      "targetLawId": "332AC0000000026"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "93a5247f5b00b72a23430f3404f4f249f1b454bbeeab80e93b4836003c39a4e9",
-      "afterResponse": {
-        "bytes": 1140085,
-        "sha256": "18a5d76e330fed48d2e0af946956d9a10ad497e0cc96c9f15e8e529b21341d49",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251212_507AC0000000087"
-      },
-      "amendingLawId": "507AC0000000087",
-      "article": "30_8",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 1116415,
-        "sha256": "80500bbc6eaee9b463da59bb014c8e4e9a48ce8df530ab6f58bab9ec7109178e",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251120_507AC0000000037"
-      },
-      "changeId": "217-kaku-21-advice",
-      "effectiveDate": "2025-12-12",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251120_507AC0000000037",
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251212_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000205",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
-      ],
-      "historyResponse": {
-        "bytes": 40138,
-        "sha256": "a75aa81c78e13b3e8d6d6c4cfd5d61aadda5d720bfc0d6b7953ac9937519885b",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000205"
-      },
-      "lawTitle": "医療法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "助言"
-      ],
-      "paragraph": "2",
-      "relation": "direct",
-      "revisionAfter": "323AC0000000205_20251212_507AC0000000087",
-      "revisionBefore": "323AC0000000205_20251120_507AC0000000037",
-      "targetLawId": "323AC0000000205"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "1b985c3dfee101ce792b11f635c03f0a3c85d96da1e962adf3f0736fe4add8a6",
-      "afterResponse": {
-        "bytes": 221734,
-        "sha256": "7f3839d4ca88822a337b364ad40c78d28b450aebdd1a385e0ae89ee37a669b04",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087"
-      },
-      "amendingLawId": "507AC0000000087",
-      "article": "7_2",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 194605,
-        "sha256": "207fb4444a4aa78caf35d4e2b6a00be48d2a2073acb4f4b8fcc3c2b51f95167b",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068"
-      },
-      "changeId": "217-kaku-21-beds",
-      "effectiveDate": "2025-12-12",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068",
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
-      ],
-      "historyResponse": {
-        "bytes": 33766,
-        "sha256": "4e712a51faa3a5438ae562686db7da463c87c222d5db49a532912dae4d43b58d",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064"
-      },
-      "lawTitle": "地域における医療及び介護の総合的な確保の促進に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "病床"
-      ],
-      "paragraph": "",
-      "relation": "direct",
-      "revisionAfter": "401AC0000000064_20251212_507AC0000000087",
-      "revisionBefore": "401AC0000000064_20250601_504AC0000000068",
-      "targetLawId": "401AC0000000064"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "8d8d8f8ef142c14adc19db7be7267273b36d42eab9641c2765f8e43e1b48879e",
-      "afterResponse": {
-        "bytes": 221734,
-        "sha256": "7f3839d4ca88822a337b364ad40c78d28b450aebdd1a385e0ae89ee37a669b04",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087"
-      },
-      "amendingLawId": "507AC0000000087",
-      "article": "7_3",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 194605,
-        "sha256": "207fb4444a4aa78caf35d4e2b6a00be48d2a2073acb4f4b8fcc3c2b51f95167b",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068"
-      },
-      "changeId": "217-kaku-21-beds",
-      "effectiveDate": "2025-12-12",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068",
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
-      ],
-      "historyResponse": {
-        "bytes": 33766,
-        "sha256": "4e712a51faa3a5438ae562686db7da463c87c222d5db49a532912dae4d43b58d",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064"
-      },
-      "lawTitle": "地域における医療及び介護の総合的な確保の促進に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "国"
-      ],
-      "paragraph": "",
-      "relation": "direct",
-      "revisionAfter": "401AC0000000064_20251212_507AC0000000087",
-      "revisionBefore": "401AC0000000064_20250601_504AC0000000068",
-      "targetLawId": "401AC0000000064"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "ef2a3b79bcf56b744d7314db6610624715651dae45a60fe4c55a24df7bd93dc2",
-      "afterResponse": {
-        "bytes": 232398,
-        "sha256": "359d484bf902c951203cb96d7d4aba5cb2bec7e712e6ede7810a161991586e1a",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087"
-      },
-      "amendingLawId": "507AC0000000087",
-      "article": "12_3",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 221734,
-        "sha256": "7f3839d4ca88822a337b364ad40c78d28b450aebdd1a385e0ae89ee37a669b04",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087"
-      },
-      "changeId": "217-kaku-21-ehr",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
-      ],
-      "historyResponse": {
-        "bytes": 33766,
-        "sha256": "4e712a51faa3a5438ae562686db7da463c87c222d5db49a532912dae4d43b58d",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064"
-      },
-      "lawTitle": "地域における医療及び介護の総合的な確保の促進に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "電子診療録"
-      ],
-      "paragraph": "4",
-      "relation": "direct",
-      "revisionAfter": "401AC0000000064_20260401_507AC0000000087",
-      "revisionBefore": "401AC0000000064_20251212_507AC0000000087",
-      "targetLawId": "401AC0000000064"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "9fedf962275be12bba10dc6fa5ca603f10b1a7c79d060e415c3b4f0c57db555e",
-      "afterResponse": {
-        "bytes": 232398,
-        "sha256": "359d484bf902c951203cb96d7d4aba5cb2bec7e712e6ede7810a161991586e1a",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087"
-      },
-      "amendingLawId": "507AC0000000087",
-      "article": "12_3",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 221734,
-        "sha256": "7f3839d4ca88822a337b364ad40c78d28b450aebdd1a385e0ae89ee37a669b04",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087"
-      },
-      "changeId": "217-kaku-21-records",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
-      ],
-      "historyResponse": {
-        "bytes": 33766,
-        "sha256": "4e712a51faa3a5438ae562686db7da463c87c222d5db49a532912dae4d43b58d",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064"
-      },
-      "lawTitle": "地域における医療及び介護の総合的な確保の促進に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "電子"
-      ],
-      "paragraph": "3",
-      "relation": "direct",
-      "revisionAfter": "401AC0000000064_20260401_507AC0000000087",
-      "revisionBefore": "401AC0000000064_20251212_507AC0000000087",
-      "targetLawId": "401AC0000000064"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "8ec08e1475496ec35076e3e992f6292c9dcf65ce6f027728c3737ecd659bb95f",
-      "afterResponse": {
-        "bytes": 1282932,
-        "sha256": "dfd8e7e7152e38f7c01ef4aefd42fd22f0691332cec8a5193084c8889c092735",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039"
-      },
-      "amendingLawId": "507AC0000000039",
-      "article": "218",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "f9c3a9ee7d5de9d9f45ea979e10d61fd5c3c35b2e5a602e1a08ed0317cb210b1",
-      "beforeResponse": {
-        "bytes": 1248958,
-        "sha256": "51be912a6987ca5a5adf7fa4037a7efd41604b68e4d730990171a8dce2ddd533",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_504AC0000000048"
-      },
-      "changeId": "217-kaku-30-secrecy",
-      "effectiveDate": "2026-05-21",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_504AC0000000048",
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131",
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
-      ],
-      "historyResponse": {
-        "bytes": 27565,
-        "sha256": "188a2e6440459f2a8aaa31ea26b8e604f386cc6cc505fc50b2a73588b12b0a2f",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131"
-      },
-      "lawTitle": "刑事訴訟法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "一年"
-      ],
-      "paragraph": "3",
-      "relation": "direct",
-      "revisionAfter": "323AC0000000131_20260521_507AC0000000039",
-      "revisionBefore": "323AC0000000131_20260521_504AC0000000048",
-      "targetLawId": "323AC0000000131"
-    },
-    {
-      "amendingLawId": "507AC0000000039",
-      "article": "219",
-      "changeId": "217-kaku-30-secrecy",
-      "effectiveDate": "",
-      "evidenceURLs": [
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
-      ],
-      "lawTitle": "刑事訴訟法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "candidate",
-      "paragraph": "3",
-      "relation": "direct",
-      "revisionAfter": "",
-      "revisionBefore": "",
-      "targetLawId": "323AC0000000131"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "2677af5f7b475c52c968b0a25c03c88fdd94a9e076d748d4544f216af754e7b5",
-      "afterResponse": {
-        "bytes": 441742,
-        "sha256": "8112c024b8496dd49b8df4d73fc0d2a6a7d2d570c37a51d6dc3d5ae1d85ddcf3",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064"
-      },
-      "amendingLawId": "506AC1000000064",
-      "article": "12",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "331b2a7257e2c022c326c05e4286a28fb4cfa0b291fa8096f40a199fec618be4",
-      "beforeResponse": {
-        "bytes": 407235,
-        "sha256": "d80ef6184d6595559df5f891f2ea68f288963b13552391a1658e2b7e1d2b3441",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20251001_506AC1000000064"
-      },
-      "changeId": "added-213-衆法-13-1",
-      "effectiveDate": "2026-01-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20251001_506AC1000000064",
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
-      ],
-      "historyResponse": {
-        "bytes": 11376,
-        "sha256": "c04c2231e94acec7510a8e94caa68c5d54bb4ec116a7f36b317d4dca6babb412",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194"
-      },
-      "lawTitle": "政治資金規正法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "五万円"
-      ],
-      "paragraph": "1",
-      "relation": "direct",
-      "revisionAfter": "323AC1000000194_20260101_506AC1000000064",
-      "revisionBefore": "323AC1000000194_20251001_506AC1000000064",
-      "targetLawId": "323AC1000000194"
-    },
-    {
-      "amendingLawId": "506AC1000000064",
-      "article": "13_2",
-      "changeId": "added-213-衆法-13-2",
-      "effectiveDate": "",
-      "evidenceURLs": [
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
-      ],
-      "lawTitle": "政治資金規正法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "candidate",
-      "paragraph": "",
-      "relation": "direct",
-      "revisionAfter": "",
-      "revisionBefore": "",
-      "targetLawId": "323AC1000000194"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "93f3ae8d043f8560cd7e9275ced2b8c4f27e382f8f9ecba5c82b7db41603e90b",
-      "afterResponse": {
-        "bytes": 441742,
-        "sha256": "8112c024b8496dd49b8df4d73fc0d2a6a7d2d570c37a51d6dc3d5ae1d85ddcf3",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064"
-      },
-      "amendingLawId": "506AC1000000064",
-      "article": "21_2",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "ec80b2d323b947db687016d2a21f7cb324efb239b5c76e2ff4f6e7c09a237f59",
-      "beforeResponse": {
-        "bytes": 407235,
-        "sha256": "d80ef6184d6595559df5f891f2ea68f288963b13552391a1658e2b7e1d2b3441",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20251001_506AC1000000064"
-      },
-      "changeId": "added-213-衆法-13-3",
-      "effectiveDate": "2026-01-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20251001_506AC1000000064",
-        "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
-      ],
-      "historyResponse": {
-        "bytes": 11376,
-        "sha256": "c04c2231e94acec7510a8e94caa68c5d54bb4ec116a7f36b317d4dca6babb412",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194"
-      },
-      "lawTitle": "政治資金規正法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "寄附"
-      ],
-      "paragraph": "",
-      "relation": "direct",
-      "revisionAfter": "323AC1000000194_20260101_506AC1000000064",
-      "revisionBefore": "323AC1000000194_20251001_506AC1000000064",
-      "targetLawId": "323AC1000000194"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "1ae64a928d98fe47e1111c3f0c29a8976081a523103fc8e9069101718c7e5570",
-      "afterResponse": {
-        "bytes": 1613983,
-        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
-      },
-      "amendingLawId": "506AC0000000033",
-      "article": "819",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "08eb9f5f1820ae0683cefbc5489ba8472feb82043baa0756416fb76f72ee7a36",
-      "beforeResponse": {
-        "bytes": 1586026,
-        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
-      },
-      "changeId": "added-213-閣法-47-2",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      ],
-      "historyResponse": {
-        "bytes": 28019,
-        "sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089"
-      },
-      "lawTitle": "民法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "referenced-clause-version-difference-confirmed",
-      "markerMatches": [
-        "双方又は一方"
-      ],
-      "paragraph": "1",
-      "referenceProof": {
-        "bytes": 60933,
-        "explicitReference": "民法第819条各項",
-        "locator": "改正法附則第18条",
-        "sha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
-        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      },
-      "relation": "explicit-reference",
-      "revisionAfter": "129AC0000000089_20260401_506AC0000000033",
-      "revisionBefore": "129AC0000000089_20251001_505AC0000000053",
-      "targetLawId": "129AC0000000089"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "8c845b6b7a177e6b1896c91884f4aa9146f91c8aa136b7c69824c989f2c7cf47",
-      "afterResponse": {
-        "bytes": 1613983,
-        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
-      },
-      "amendingLawId": "506AC0000000033",
-      "article": "824_2",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 1586026,
-        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
-      },
-      "changeId": "added-213-閣法-47-2",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      ],
-      "historyResponse": {
-        "bytes": 28019,
-        "sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089"
-      },
-      "lawTitle": "民法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "referenced-clause-version-difference-confirmed",
-      "markerMatches": [
-        "急迫"
-      ],
-      "paragraph": "1",
-      "referenceProof": {
-        "bytes": 60933,
-        "explicitReference": "民法第819条各項",
-        "locator": "改正法附則第18条",
-        "sha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
-        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      },
-      "relation": "explicit-reference",
-      "revisionAfter": "129AC0000000089_20260401_506AC0000000033",
-      "revisionBefore": "129AC0000000089_20251001_505AC0000000053",
-      "targetLawId": "129AC0000000089"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "1d8d29f18fb81986477fed353a77ccd78130d4bdeab27a7976a2c5863ee96b58",
-      "afterResponse": {
-        "bytes": 1613983,
-        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
-      },
-      "amendingLawId": "506AC0000000033",
-      "article": "824_2",
-      "beforeClauseExists": false,
-      "beforeClauseSha256": "",
-      "beforeResponse": {
-        "bytes": 1586026,
-        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
-      },
-      "changeId": "added-213-閣法-47-2",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      ],
-      "historyResponse": {
-        "bytes": 28019,
-        "sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089"
-      },
-      "lawTitle": "民法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "referenced-clause-version-difference-confirmed",
-      "markerMatches": [
-        "日常"
-      ],
-      "paragraph": "2",
-      "referenceProof": {
-        "bytes": 60933,
-        "explicitReference": "民法第819条各項",
-        "locator": "改正法附則第18条",
-        "sha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
-        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      },
-      "relation": "explicit-reference",
-      "revisionAfter": "129AC0000000089_20260401_506AC0000000033",
-      "revisionBefore": "129AC0000000089_20251001_505AC0000000053",
-      "targetLawId": "129AC0000000089"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "1ae64a928d98fe47e1111c3f0c29a8976081a523103fc8e9069101718c7e5570",
-      "afterResponse": {
-        "bytes": 1613983,
-        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
-      },
-      "amendingLawId": "506AC0000000033",
-      "article": "819",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "08eb9f5f1820ae0683cefbc5489ba8472feb82043baa0756416fb76f72ee7a36",
-      "beforeResponse": {
-        "bytes": 1586026,
-        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
-      },
-      "changeId": "added-213-閣法-47-3",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      ],
-      "historyResponse": {
-        "bytes": 28019,
-        "sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089"
-      },
-      "lawTitle": "民法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "referenced-clause-version-difference-confirmed",
-      "markerMatches": [
-        "双方又は一方"
-      ],
-      "paragraph": "1",
-      "relation": "explicit-reference",
-      "revisionAfter": "129AC0000000089_20260401_506AC0000000033",
-      "revisionBefore": "129AC0000000089_20251001_505AC0000000053",
-      "targetLawId": "129AC0000000089"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "319c5b615faf916baa901463c4811e5561ef4ab9163578926a2b05fbe122f340",
-      "afterResponse": {
-        "bytes": 1613983,
-        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
-      },
-      "amendingLawId": "506AC0000000033",
-      "article": "766",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "68a16cce39df490d9d0e252124880f5cbe513feb43719c9f172584bf1cf5d0ec",
-      "beforeResponse": {
-        "bytes": 1586026,
-        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
-      },
-      "changeId": "added-213-閣法-47-1",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
-        "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089",
-        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
-      ],
-      "historyResponse": {
-        "bytes": 28019,
-        "sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089"
-      },
-      "lawTitle": "民法",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "referenced-clause-version-difference-confirmed",
-      "markerMatches": [
-        "子の監護"
-      ],
-      "paragraph": "",
-      "relation": "explicit-reference",
-      "revisionAfter": "129AC0000000089_20260401_506AC0000000033",
-      "revisionBefore": "129AC0000000089_20251001_505AC0000000053",
-      "targetLawId": "129AC0000000089"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "27850393ba18251bacfdbeaea3fa4b127faa05810ad5f00c5c1a7bf7b8e5049a",
-      "afterResponse": {
-        "bytes": 578498,
-        "sha256": "9ed547cba32a889d5595a94445b6f4a781fd7b29deb808e6e3738808b5f8f90e",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000069_20260401_507AC0000000047"
-      },
-      "amendingLawId": "507AC0000000047",
-      "article": "26",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "64dcbd43a7ad65343cdee24621d5be61a1473f7c92e80ab65415be02a8aebd87",
-      "beforeResponse": {
-        "bytes": 213484,
-        "sha256": "30ac9ab0ace3a31c640fcec88c79491644733634793fd7d6e6c415f48ff4a9cc",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000069_20250530_507AC0000000047"
-      },
-      "changeId": "217-kaku-34-condo-review",
-      "effectiveDate": "2026-04-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000069_20250530_507AC0000000047",
-        "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000069_20260401_507AC0000000047",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/337AC0000000069",
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm"
-      ],
-      "historyResponse": {
-        "bytes": 8005,
-        "sha256": "5d93fd8a6b654903b03fd4524c501a9967342fec6310df8ab5ace1d4213dd9f9",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/337AC0000000069"
-      },
-      "lawTitle": "建物の区分所有等に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "referenced-clause-version-difference-confirmed",
-      "markerMatches": [],
-      "paragraph": "2",
-      "relation": "related-not-direct",
-      "revisionAfter": "337AC0000000069_20260401_507AC0000000047",
-      "revisionBefore": "337AC0000000069_20250530_507AC0000000047",
-      "targetLawId": "337AC0000000069"
-    },
-    {
-      "afterClauseExists": true,
-      "afterClauseSha256": "1ec0cfa2d4f2ac9da401c8b2319de0a47e25b5b16eb82a1db71454dfe6fc2d97",
-      "afterResponse": {
-        "bytes": 184511,
-        "sha256": "2121102565613bf6027d341ba934dcb628573a1dfe953ed6ad34635636095b2b",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20261001_507AC0000000063"
-      },
-      "amendingLawId": "507AC0000000063",
-      "article": "33",
-      "beforeClauseExists": true,
-      "beforeClauseSha256": "4a8ea05da6390a3c5884234c6a584891b74e1d7cc74ce0bd08c56f00bf79a421",
-      "beforeResponse": {
-        "bytes": 175942,
-        "sha256": "704b349ad368df329c7f89ac79cc741bc2a9497f14f0edf4b3f2b867e61e007e",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20260401_507AC0000000063"
-      },
-      "changeId": "217-kaku-50-deterrence",
-      "effectiveDate": "2026-10-01",
-      "evidenceURLs": [
-        "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20260401_507AC0000000063",
-        "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20261001_507AC0000000063",
-        "https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132",
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm"
-      ],
-      "historyResponse": {
-        "bytes": 17544,
-        "sha256": "922c8530755d4f25e5338fff47e7b2d2f2f8156b99567500c829d9cc4b04e138",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132"
-      },
-      "lawTitle": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "version-clause-difference-confirmed",
-      "markerMatches": [
-        "抑止"
-      ],
-      "paragraph": "1",
-      "relation": "direct",
-      "revisionAfter": "341AC0000000132_20261001_507AC0000000063",
-      "revisionBefore": "341AC0000000132_20260401_507AC0000000063",
-      "targetLawId": "341AC0000000132"
-    },
-    {
-      "amendingLawId": "507AC0000000063",
-      "article": "34",
-      "changeId": "217-kaku-50-deterrence",
-      "effectiveDate": "",
-      "evidenceURLs": [
-        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm"
-      ],
-      "lawTitle": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律",
-      "limit": "The selected record may cover additional components. No attribution of the full consolidated change to parliamentary amendment.",
-      "mappingStatus": "candidate",
-      "paragraph": "1",
-      "relation": "direct",
-      "revisionAfter": "",
-      "revisionBefore": "",
-      "targetLawId": "341AC0000000132"
-    }
-  ],
-  "errors": [],
+  "currentContinuityReceipts": "continuity-source-receipts.json",
+  "edition": "R6.11-public-projection-6-continuity",
   "external": {
-    "answersRegraded": false,
-    "authors": "西野文人・佐藤健",
-    "externalGraphQuery": "SELECT ?tf WHERE { <http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29> <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf . }",
-    "externalTriples": 94840,
-    "issueURIs": [
-      "http://ds.rois.ac.jp/barexam/resource/内縁への類推",
-      "http://ds.rois.ac.jp/barexam/resource/姻族関係",
-      "http://ds.rois.ac.jp/barexam/resource/婚姻解消の効果",
-      "http://ds.rois.ac.jp/barexam/resource/復氏",
-      "http://ds.rois.ac.jp/barexam/resource/親権者の指定"
-    ],
-    "item": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29",
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "observedLegalTopic": "離婚時の親権者の定め方",
-    "officialReference": {
-      "bytes": 60933,
-      "explicitReference": "民法第819条各項",
-      "locator": "改正法附則第18条",
-      "sha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
-      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+    "access": {
+      "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing": {
+        "bytes": 350574,
+        "finalURL": "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing",
+        "normalizedCharacters": 536,
+        "sha256": "8815980a80d6770ea0412efd3ec87ecf7fbc005bf42fa9d2233639c24cc6fe37",
+        "status": 200,
+        "textSha256": "93c1de9bbd9e255495f7640e40a371e60a7e32d13a5d05ed0a482e012fd31541",
+        "url": "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing"
+      },
+      "https://idea.linkdata.org/idea/idea1s4030i": {
+        "bytes": 33354,
+        "finalURL": "https://idea.linkdata.org/idea/idea1s4030i",
+        "normalizedCharacters": 1227,
+        "sha256": "947fdce36d3896bbb1688f75f2ad3ce8a8a1c5565188cee658d41df9e7f44977",
+        "status": 200,
+        "textSha256": "a65b6c72f5c869b1fe763a27b34d3e2097366cd833202be3ae7387778a648156",
+        "url": "https://idea.linkdata.org/idea/idea1s4030i"
+      },
+      "https://www.nii.ac.jp/dsc/idr/rdata/HANREI/documents/HANREI-policy.html": {
+        "academicOnlyMarker": true,
+        "bytes": 7088,
+        "finalURL": "https://www.nii.ac.jp/dsc/idr/rdata/HANREI/documents/HANREI-policy.html",
+        "normalizedCharacters": 2191,
+        "redistributionProhibitionMarker": true,
+        "sha256": "e2a5f23ec254ce525809ad902ad8740483a1cbed7ac9e10acf4c374e15511039",
+        "status": 200,
+        "textSha256": "06c1ae902e872fc95e732a736cac2caf3af0b5452718f2804949e39372ba2240",
+        "url": "https://www.nii.ac.jp/dsc/idr/rdata/HANREI/documents/HANREI-policy.html"
+      }
     },
-    "realExternalJoinQuery": "SELECT ?item ?tf ?key WHERE { ?j <https://ryonakajima421.github.io/lawlod/foundation/#examItem> ?item; <https://ryonakajima421.github.io/lawlod/foundation/#examTF> ?tf; <https://ryonakajima421.github.io/lawlod/foundation/#articleKey> ?key . ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf . }",
-    "realExternalJoinRows": 1,
-    "sourceURL": "https://idea.linkdata.org/idea/idea1s4574i",
-    "statement": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_stmt_3",
-    "statementCharacters": 80,
-    "statementHash": "dd61b9c21daf89688dceaed4a759c2aecf8bd43789dac63b1da416e77046f9fa",
-    "tfQuestion": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_TFQuestion_3",
-    "topicEvidence": "statement contains parental authority and divorce/marriage language; official historical and revised Art.819 plus supplementary Art.18 explicitly referencing it",
-    "version": "2026-03-13",
-    "voidMatchesPinned": true,
-    "voidSha256": "93a2a7135eda834bca340baf1eaa6f77691f68a99d80a7b05a847467a11d0dbb",
-    "zipSha256": "f3d61c260d39c5fea9e52f9b74def29ec15a1fc01aca66b6b8c8b063e45d57aa"
+    "actualExternalQuery": "PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>\nSELECT DISTINCT ?item ?tf ?statement ?examVersion ?judgment ?caseVersion ?awardCase ?revision ?change ?source WHERE {\n ?x a f:ExamLegalReference; f:examItem ?item; f:examTF ?tf; f:examStatement ?statement; f:examComparisonRevision ?examVersion; f:articleKey ?key; f:changeURI ?change .\n ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf .\n ?statement ?p ?literal . FILTER(isLiteral(?literal))\n ?j a f:OfficialJudgmentReference; f:articleKey ?key; f:judgmentURL ?judgment; f:historicalRevision ?caseVersion .\n ?j f:awardCaseResource ?awardCase; f:awardEvidencePredicate ?ap; f:awardEvidenceObject ?ao .\n ?awardCase ?ap ?ao .\n ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?change; f:mappingStatus \"explicit-reference-and-versions-confirmed\"; f:revisionAfter ?revision .\n ?r a f:CurrentReasonAssessment; f:changeURI ?change; f:sourceURL ?source .\n} ORDER BY ?source",
+    "actualExternalResultRows": 1,
+    "awardDataset": "https://idea.linkdata.org/idea/idea1s4030i",
+    "awardDatasetReuse": "exact target-only RDF edge retrieved from original CC BY 4.0 release; full archive not conformant",
+    "awardFolder": "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing",
+    "awardIdentityEdge": [
+      "http://ds.rois.ac.jp/caselaw/resource/D090204",
+      "http://ds.rois.ac.jp/caselaw/property/reflaw",
+      "http://lod4all.net/law/resource/129AC0000000089_819_6"
+    ],
+    "awardIdentityScope": "case identifier and official document URI or cited article IRI; independent PDF verifies exact paragraph",
+    "awardOriginalEdition": {
+      "archiveBytes": 191776687,
+      "authors": "西野文人・佐藤健",
+      "fullParseRun": "https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49444037937",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "readmeSha256": "63b8f6660898a73880551620d396a70586f0d15c8b92f0f1166a8effb10fa8c4",
+      "targetProbeRun": "https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49444543974",
+      "version": "V1.1 (2024-12-12)",
+      "voidSha256": "73548e2676d589f7480585c3c80e5587daa84d982c63775dadc7e6b726aa8aa9",
+      "voidURL": "https://drive.google.com/file/d/1y8jSDMCX0_lkc5lQ8Z4kADJ9EtoS7yth/view"
+    },
+    "awardTargetProbe": {
+      "archive": {
+        "sha256": "d726e15e9648e31a187fc8007c60d1474584013947aba2556f951cfb06c85cb6",
+        "size": 191776687,
+        "url": "https://drive.usercontent.google.com/download?id=1FP0Bhst5m-ovxmFm_vcUctmaCKi4gEds&export=download&confirm=t"
+      },
+      "candidateEdges": 528,
+      "members": [
+        {
+          "bytes": 1856893190,
+          "failedTargetBlocks": 0,
+          "name": "hanrei.ttl",
+          "parsedTargetBlocks": 520,
+          "targetBlocks": 520
+        }
+      ],
+      "scope": "Exact target-ID-containing blocks only; not whole-archive RDF conformance. Earlier strict full parse failed on unrelated malformed Turtle."
+    },
+    "examGraphTriples": 94840,
+    "examItem": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29",
+    "examLawVersion": {
+      "article": "819",
+      "clauseSha256": "08eb9f5f1820ae0683cefbc5489ba8472feb82043baa0756416fb76f72ee7a36",
+      "date": "2015-05-17",
+      "paragraph": "1",
+      "response": {
+        "bytes": 1124942,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20161013_428AC1000000027",
+        "revisionId": "129AC0000000089_20161013_428AC1000000027",
+        "sha256": "4dca1b3fc350a2996e5dfbf4a16d067484158c0e21acf12181d79adcf5ff4e04",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20161013_428AC1000000027"
+      },
+      "revisionId": "129AC0000000089_20161013_428AC1000000027",
+      "versionScope": "earliest-available-post-exam-comparison"
+    },
+    "examSource": {
+      "bytes": 915891,
+      "finalURL": "https://drive.usercontent.google.com/download?id=1kzGKVSv7shgE33KS1nlxrpkRyOkyBZGJ&export=download&confirm=t",
+      "sha256": "f3d61c260d39c5fea9e52f9b74def29ec15a1fc01aca66b6b8c8b063e45d57aa",
+      "status": 200,
+      "url": "https://drive.usercontent.google.com/download?id=1kzGKVSv7shgE33KS1nlxrpkRyOkyBZGJ&export=download&confirm=t"
+    },
+    "examStatement": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_stmt_3",
+    "examStatementSha256": "dd61b9c21daf89688dceaed4a759c2aecf8bd43789dac63b1da416e77046f9fa",
+    "examTF": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_TFQuestion_3",
+    "judgmentLawVersion": {
+      "article": "819",
+      "clauseSha256": "b01dc55f53b6d33da0ad63b74d6f6ce0335956d7b6df2c480fbfd260d46f1d3e",
+      "date": "2021-02-17",
+      "paragraph": "2",
+      "response": {
+        "bytes": 1473764,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20200401_501AC0000000034",
+        "revisionId": "129AC0000000089_20200401_501AC0000000034",
+        "sha256": "4cfd85a11c088f2f4b168287f11b4f4c167327a58fd1bf821bc13b68168bb4bd",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20200401_501AC0000000034"
+      },
+      "revisionId": "129AC0000000089_20200401_501AC0000000034",
+      "versionScope": "applicable-revision-observed"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "limit": "判決の参照条項と旧司法試験の論点、公布法の周知参照を法令ID・条番号で結合。判決が後の国会修正の原因であるとは認定しない。受賞版の対象判決の実RDF辺を限定再利用。",
+    "officialJudgment": {
+      "bytes": 501096,
+      "caseNumber": "平成31年(ワ)第7514号",
+      "decisionDate": "2021-02-17",
+      "finalURL": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90204.pdf",
+      "pages": 41,
+      "reference": "民法819条2項",
+      "referencePages": [
+        1,
+        2,
+        5,
+        22
+      ],
+      "sha256": "d909a89d21102edae89067b0dba1b6e1d57d08696e2c11dc4c6d99eab5c58887",
+      "status": 200,
+      "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90204.pdf"
+    },
+    "revisedCivilLaw": {
+      "bytes": 1613983,
+      "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
+      "revisionId": "129AC0000000089_20260401_506AC0000000033",
+      "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
+      "status": 200,
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
+    },
+    "sourceWork": "https://idea.linkdata.org/idea/idea1s4574i",
+    "tfToStatementPredicates": []
   },
-  "verifiedDirectBills": 7,
-  "verifiedDirectClauseRows": 14
+  "previousEdition": "4a03192517374402fc50205dd0339f2087d8b3c4",
+  "warning": "The prior edition's same-number clause observations were not continuity proof."
 }

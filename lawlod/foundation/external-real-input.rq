@@ -1,1 +1,11 @@
-SELECT ?item ?tf ?key WHERE { ?j <https://ryonakajima421.github.io/lawlod/foundation/#examItem> ?item; <https://ryonakajima421.github.io/lawlod/foundation/#examTF> ?tf; <https://ryonakajima421.github.io/lawlod/foundation/#articleKey> ?key . ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf . }
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT DISTINCT ?item ?tf ?statement ?examVersion ?judgment ?caseVersion ?awardCase ?revision ?change ?source WHERE {
+ ?x a f:ExamLegalReference; f:examItem ?item; f:examTF ?tf; f:examStatement ?statement; f:examComparisonRevision ?examVersion; f:articleKey ?key; f:changeURI ?change .
+ ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf .
+ ?statement ?p ?literal . FILTER(isLiteral(?literal))
+ ?j a f:OfficialJudgmentReference; f:articleKey ?key; f:judgmentURL ?judgment; f:historicalRevision ?caseVersion .
+ ?j f:awardCaseResource ?awardCase; f:awardEvidencePredicate ?ap; f:awardEvidenceObject ?ao .
+ ?awardCase ?ap ?ao .
+ ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?change; f:mappingStatus "explicit-reference-and-versions-confirmed"; f:revisionAfter ?revision .
+ ?r a f:CurrentReasonAssessment; f:changeURI ?change; f:sourceURL ?source .
+} ORDER BY ?source

@@ -1,0 +1,162 @@
+{
+  "rows": [
+    [
+      "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29",
+      "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_TFQuestion_3",
+      "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_stmt_3",
+      "129AC0000000089_20161013_428AC1000000027",
+      "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90204.pdf",
+      "129AC0000000089_20200401_501AC0000000034",
+      "http://ds.rois.ac.jp/caselaw/resource/D090204",
+      "129AC0000000089_20260401_506AC0000000033",
+      "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2",
+      "https://kokkai.ndl.go.jp/simple/txt/121305254X02120240416/17"
+    ]
+  ],
+  "source": {
+    "access": {
+      "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing": {
+        "bytes": 350574,
+        "finalURL": "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing",
+        "normalizedCharacters": 536,
+        "sha256": "8815980a80d6770ea0412efd3ec87ecf7fbc005bf42fa9d2233639c24cc6fe37",
+        "status": 200,
+        "textSha256": "93c1de9bbd9e255495f7640e40a371e60a7e32d13a5d05ed0a482e012fd31541",
+        "url": "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing"
+      },
+      "https://idea.linkdata.org/idea/idea1s4030i": {
+        "bytes": 33354,
+        "finalURL": "https://idea.linkdata.org/idea/idea1s4030i",
+        "normalizedCharacters": 1227,
+        "sha256": "947fdce36d3896bbb1688f75f2ad3ce8a8a1c5565188cee658d41df9e7f44977",
+        "status": 200,
+        "textSha256": "a65b6c72f5c869b1fe763a27b34d3e2097366cd833202be3ae7387778a648156",
+        "url": "https://idea.linkdata.org/idea/idea1s4030i"
+      },
+      "https://www.nii.ac.jp/dsc/idr/rdata/HANREI/documents/HANREI-policy.html": {
+        "academicOnlyMarker": true,
+        "bytes": 7088,
+        "finalURL": "https://www.nii.ac.jp/dsc/idr/rdata/HANREI/documents/HANREI-policy.html",
+        "normalizedCharacters": 2191,
+        "redistributionProhibitionMarker": true,
+        "sha256": "e2a5f23ec254ce525809ad902ad8740483a1cbed7ac9e10acf4c374e15511039",
+        "status": 200,
+        "textSha256": "06c1ae902e872fc95e732a736cac2caf3af0b5452718f2804949e39372ba2240",
+        "url": "https://www.nii.ac.jp/dsc/idr/rdata/HANREI/documents/HANREI-policy.html"
+      }
+    },
+    "actualExternalQuery": "PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>\nSELECT DISTINCT ?item ?tf ?statement ?examVersion ?judgment ?caseVersion ?awardCase ?revision ?change ?source WHERE {\n ?x a f:ExamLegalReference; f:examItem ?item; f:examTF ?tf; f:examStatement ?statement; f:examComparisonRevision ?examVersion; f:articleKey ?key; f:changeURI ?change .\n ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf .\n ?statement ?p ?literal . FILTER(isLiteral(?literal))\n ?j a f:OfficialJudgmentReference; f:articleKey ?key; f:judgmentURL ?judgment; f:historicalRevision ?caseVersion .\n ?j f:awardCaseResource ?awardCase; f:awardEvidencePredicate ?ap; f:awardEvidenceObject ?ao .\n ?awardCase ?ap ?ao .\n ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?change; f:mappingStatus \"explicit-reference-and-versions-confirmed\"; f:revisionAfter ?revision .\n ?r a f:CurrentReasonAssessment; f:changeURI ?change; f:sourceURL ?source .\n} ORDER BY ?source",
+    "actualExternalResultRows": 1,
+    "awardDataset": "https://idea.linkdata.org/idea/idea1s4030i",
+    "awardDatasetReuse": "exact target-only RDF edge retrieved from original CC BY 4.0 release; full archive not conformant",
+    "awardFolder": "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing",
+    "awardIdentityEdge": [
+      "http://ds.rois.ac.jp/caselaw/resource/D090204",
+      "http://ds.rois.ac.jp/caselaw/property/reflaw",
+      "http://lod4all.net/law/resource/129AC0000000089_819_6"
+    ],
+    "awardIdentityScope": "case identifier and official document URI or cited article IRI; independent PDF verifies exact paragraph",
+    "awardOriginalEdition": {
+      "archiveBytes": 191776687,
+      "authors": "西野文人・佐藤健",
+      "fullParseRun": "https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49444037937",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "readmeSha256": "63b8f6660898a73880551620d396a70586f0d15c8b92f0f1166a8effb10fa8c4",
+      "targetProbeRun": "https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49444543974",
+      "version": "V1.1 (2024-12-12)",
+      "voidSha256": "73548e2676d589f7480585c3c80e5587daa84d982c63775dadc7e6b726aa8aa9",
+      "voidURL": "https://drive.google.com/file/d/1y8jSDMCX0_lkc5lQ8Z4kADJ9EtoS7yth/view"
+    },
+    "awardTargetProbe": {
+      "archive": {
+        "sha256": "d726e15e9648e31a187fc8007c60d1474584013947aba2556f951cfb06c85cb6",
+        "size": 191776687,
+        "url": "https://drive.usercontent.google.com/download?id=1FP0Bhst5m-ovxmFm_vcUctmaCKi4gEds&export=download&confirm=t"
+      },
+      "candidateEdges": 528,
+      "members": [
+        {
+          "bytes": 1856893190,
+          "failedTargetBlocks": 0,
+          "name": "hanrei.ttl",
+          "parsedTargetBlocks": 520,
+          "targetBlocks": 520
+        }
+      ],
+      "scope": "Exact target-ID-containing blocks only; not whole-archive RDF conformance. Earlier strict full parse failed on unrelated malformed Turtle."
+    },
+    "examGraphTriples": 94840,
+    "examItem": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29",
+    "examLawVersion": {
+      "article": "819",
+      "clauseSha256": "08eb9f5f1820ae0683cefbc5489ba8472feb82043baa0756416fb76f72ee7a36",
+      "date": "2015-05-17",
+      "paragraph": "1",
+      "response": {
+        "bytes": 1124942,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20161013_428AC1000000027",
+        "revisionId": "129AC0000000089_20161013_428AC1000000027",
+        "sha256": "4dca1b3fc350a2996e5dfbf4a16d067484158c0e21acf12181d79adcf5ff4e04",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20161013_428AC1000000027"
+      },
+      "revisionId": "129AC0000000089_20161013_428AC1000000027",
+      "versionScope": "earliest-available-post-exam-comparison"
+    },
+    "examSource": {
+      "bytes": 915891,
+      "finalURL": "https://drive.usercontent.google.com/download?id=1kzGKVSv7shgE33KS1nlxrpkRyOkyBZGJ&export=download&confirm=t",
+      "sha256": "f3d61c260d39c5fea9e52f9b74def29ec15a1fc01aca66b6b8c8b063e45d57aa",
+      "status": 200,
+      "url": "https://drive.usercontent.google.com/download?id=1kzGKVSv7shgE33KS1nlxrpkRyOkyBZGJ&export=download&confirm=t"
+    },
+    "examStatement": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_stmt_3",
+    "examStatementSha256": "dd61b9c21daf89688dceaed4a759c2aecf8bd43789dac63b1da416e77046f9fa",
+    "examTF": "http://ds.rois.ac.jp/barexam/resource/SA_2015_民法_29_TFQuestion_3",
+    "judgmentLawVersion": {
+      "article": "819",
+      "clauseSha256": "b01dc55f53b6d33da0ad63b74d6f6ce0335956d7b6df2c480fbfd260d46f1d3e",
+      "date": "2021-02-17",
+      "paragraph": "2",
+      "response": {
+        "bytes": 1473764,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20200401_501AC0000000034",
+        "revisionId": "129AC0000000089_20200401_501AC0000000034",
+        "sha256": "4cfd85a11c088f2f4b168287f11b4f4c167327a58fd1bf821bc13b68168bb4bd",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20200401_501AC0000000034"
+      },
+      "revisionId": "129AC0000000089_20200401_501AC0000000034",
+      "versionScope": "applicable-revision-observed"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "limit": "判決の参照条項と旧司法試験の論点、公布法の周知参照を法令ID・条番号で結合。判決が後の国会修正の原因であるとは認定しない。受賞版の対象判決の実RDF辺を限定再利用。",
+    "officialJudgment": {
+      "bytes": 501096,
+      "caseNumber": "平成31年(ワ)第7514号",
+      "decisionDate": "2021-02-17",
+      "finalURL": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90204.pdf",
+      "pages": 41,
+      "reference": "民法819条2項",
+      "referencePages": [
+        1,
+        2,
+        5,
+        22
+      ],
+      "sha256": "d909a89d21102edae89067b0dba1b6e1d57d08696e2c11dc4c6d99eab5c58887",
+      "status": 200,
+      "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90204.pdf"
+    },
+    "revisedCivilLaw": {
+      "bytes": 1613983,
+      "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
+      "revisionId": "129AC0000000089_20260401_506AC0000000033",
+      "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
+      "status": 200,
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
+    },
+    "sourceWork": "https://idea.linkdata.org/idea/idea1s4574i",
+    "tfToStatementPredicates": []
+  }
+}

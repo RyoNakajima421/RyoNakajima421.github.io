@@ -1,7 +1,9 @@
 PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
-SELECT ?exam ?statement ?title ?relation ?before ?after ?source WHERE {
- ?j a f:ExamLegalReference ; f:examItem ?exam ; f:examStatement ?statement ; f:articleKey ?key ; f:changeURI ?c .
- ?b a f:ArticleBridge ; f:articleKey ?key ; f:changeURI ?c ; f:relation ?relation ; f:revisionBefore ?before ; f:revisionAfter ?after .
- ?c f:title ?title .
- ?a a f:CurrentReasonAssessment ; f:changeURI ?c ; f:sourceURL ?source .
+SELECT ?exam ?examVersion ?judgment ?caseVersion ?awardCase ?title ?after ?source WHERE {
+ ?x a f:ExamLegalReference; f:examItem ?exam; f:articleKey ?key; f:changeURI ?c; f:examComparisonRevision ?examVersion .
+ ?j a f:OfficialJudgmentReference; f:articleKey ?key; f:judgmentURL ?judgment; f:historicalRevision ?caseVersion .
+ ?j f:awardCaseResource ?awardCase; f:awardEvidencePredicate ?ap; f:awardEvidenceObject ?ao .
+ ?awardCase ?ap ?ao .
+ ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?c; f:mappingStatus "explicit-reference-and-versions-confirmed"; f:revisionAfter ?after .
+ ?c f:title ?title . ?r a f:CurrentReasonAssessment; f:changeURI ?c; f:sourceURL ?source .
 } ORDER BY ?source

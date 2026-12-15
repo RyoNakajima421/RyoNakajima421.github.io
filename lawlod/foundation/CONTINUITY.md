@@ -1,0 +1,11 @@
+# 連続性対応の現行版
+旧 Foundation版は固定コミット 4a03192517374402fc50205dd0339f2087d8b3c4。
+旧版の同番号差分は同一規定の証明ではない。新版の article-bridge.csv は
+before_article/after_article、change_type、continuity_status、amendment_operation、
+bill_version_before/bill_version_after を含む。文書位置は document_* 列に分離。
+document-position-cross-source-confirmed は公布文書位置のe-Gov本文断片照合であり、
+採択修正や被改正法の連続性を保証しない。adopted-operation-and-version-confirmed は
+指定成分の採択修正と法令版を照合したもの。参照条項は別の関係。
+source-observations.json と continuity-source-receipts.json が現行の来歴。
+build.py/probe.py は旧 Foundation 版の再現用。現行の構築コードは continuity-build.py。
+作者本人の確認は未記録。独立査読は認定しない。受賞判例LODの利用可否と限定再利用の有無は external-continuity-results.json を参照。

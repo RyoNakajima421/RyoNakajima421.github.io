@@ -1,0 +1,6 @@
+@prefix ns1: <http://ds.rois.ac.jp/caselaw/property/> .
+
+<http://ds.rois.ac.jp/caselaw/resource/D090204> ns1:reflaw <http://lod4all.net/law/resource/129AC0000000089_819>,
+        <http://lod4all.net/law/resource/129AC0000000089_819_2>,
+        <http://lod4all.net/law/resource/129AC0000000089_819_6> .
+
