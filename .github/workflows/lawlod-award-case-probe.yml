@@ -18,3 +18,5 @@ jobs:
         with:
           name: award-case-receipt
           path: ${{ runner.temp }}/award/receipt.json
+
+# Target-only strict extraction after malformed source passage.
