@@ -1,0 +1,20 @@
+name: Inspect 2024 public judicial LOD release
+on:
+  push:
+    paths:
+      - '.github/workflows/lawlod-award-case-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: python3 -m pip install pyoxigraph==0.5.2 rdflib==7.5.0
+      - run: python3 -B tools/lawlod_continuity/case_probe.py "$RUNNER_TEMP/award"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: award-case-receipt
+          path: ${{ runner.temp }}/award/receipt.json
