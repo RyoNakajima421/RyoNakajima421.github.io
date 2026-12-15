@@ -1,4 +1,4 @@
-# LODチャレンジ2026 応募用最終原稿（Foundation版）
+# LODチャレンジ2026 応募用最終原稿（条項連続性・判例LOD連携版）
 
 ## 応募作品名・部門
 法律のこの一文は、なぜ変わった？ ― 立法過程LOD（LawLOD）
@@ -12,9 +12,9 @@
 
 独自性は、変更と理由資料を結ぶだけでなく、同じ資料が各変更をどこまで説明できるかを構造化した点です。213理由リンクのうち178リンクは国会発言全文をAI支援で確認し、重複を除いた167発言×変更組を分析した結果、複数変更に対応する24発言のうち5発言で資料単位の説明範囲が混在しました。一つの発言を関連するすべての変更の個別理由として扱うと誤解を招き得ることを示しています。
 
-さらに、法令ID・条項・法令版を介して変更と理由資料を逆引きできるデータ基盤へ拡張しました。全95変更の対応状況を明示し、代表7法案の14直接改正候補行でe-Gov改正版の条項差を実測確認しました。6参照条項行で改正版の差を確認し、直接改正、明示参照、候補、未確認を区別しています。
+さらに、法令ID・条項・法令版から変更と理由資料を逆引きできます。同番号を同一規定と扱わず、施行法の新設・移動、国会の原案から採択修正への変更、公布法の文書位置、明示参照を区別しました。例えば食料・農業・農村基本法の旧第30条から第39条への移動と、新第30条の多収化・導入促進に関する国会修正を分離しています。全95変更の原案・採択修正案・公布法84種類を取得し、対応表229行に確認水準を明記。厳格な直接改正の照合は6行・5変更・3法案、公布法自身の附則の新設・移動等は4行・4変更、明示参照の法令版照合は1行です。残る候補は確定扱いしません。初期版14行の同番号差分と同じ確認指標ではありません。
 
-過去のLODチャレンジ受賞作品「司法試験問題LOD」の実データ94,840トリプルを取得し、離婚時の親権者に関する2015年民法第29問の第3ステートメント、改正前後の民法819条、同条を明示的に参照する令和6年法律第33号附則18条を接続する事例を構築しました。外部RDFとの横断SPARQLを実行して1件の接続を確認しました。旧試験の正答を再認定するものではありません。
+過去の受賞作品「司法試験問題LOD」の94,840トリプルと、2024年度最優秀賞「日本の判例データ」の公開原版（V1.1、CC BY 4.0）を実取得しました。2015年司法試験民法第29問第3ステートメント、2021年2月17日東京地裁判決の判例LOD文書D090204から民法819条2項への実RDF参照、2026年施行の民法819条と同条各項を明示参照する令和6年法律第33号附則18条を接続し、横断SPARQLを実行して1行を確認しました。2015年当時の正確な法令版IDは取得範囲外のため未確認で、取得可能な最古版を旧法比較に用います。判例が国会修正の原因だったとの認定や旧設問の再採点はしません。判例LODの全件厳密パースでは構文エラーが生じたため、対象IDの520ブロックの解析に成功した範囲から3つの条項参照辺のみを限定再利用しました。
 
 現行の理由判定・条項接続はRDF・JSON-LD・CSV・静的JSONで公開し、ブラウザ内SPARQLと探究教材を提供します。選定データの記述統計であって国会全体の推定や政治的因果関係・個々の議員の動機の確定ではありません。条項差の照合は成分単位で、すべての変更の確定条項対応を意味しません。
 
@@ -22,17 +22,23 @@
 - 法令条項の逆引き、外部LOD連携、同一発言の説明範囲の図解、教材: https://ryonakajima421.github.io/lawlod/foundation/index.html
 - 代表SPARQL: https://ryonakajima421.github.io/lawlod/foundation/query.html
 - 全95件の対応状況: https://ryonakajima421.github.io/lawlod/foundation/all-95-mapping-status.csv
-- 101行の条項橋渡し: https://ryonakajima421.github.io/lawlod/foundation/article-bridge.csv
+- 229行の条項橋渡し: https://ryonakajima421.github.io/lawlod/foundation/article-bridge.csv
 - 機械取得用JSON: https://ryonakajima421.github.io/lawlod/foundation/article-index.json
 - 現行213理由リンク: https://ryonakajima421.github.io/lawlod/foundation/current-reason-assessments.csv
 - RDF: https://ryonakajima421.github.io/lawlod/foundation/foundation.ttl
 - 外部実データ結合・e-Gov照合の記録: https://ryonakajima421.github.io/lawlod/foundation/source-observations.json
 - 実測検証結果: https://ryonakajima421.github.io/lawlod/foundation/results.json
-- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49440877396
+- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49445555681
+
+- 条項履歴・一次資料の照合記録: https://ryonakajima421.github.io/lawlod/foundation/continuity-source-receipts.json
+- 判例・司法試験・立法過程の横断実行: https://ryonakajima421.github.io/lawlod/foundation/external-continuity-results.json
+- 判例LOD限定抽出: https://ryonakajima421.github.io/lawlod/foundation/award-case-extract.ttl
 
 ## 再利用・ライセンス
 再利用作品: 司法試験問題LOD（西野文人・佐藤健）https://idea.linkdata.org/idea/idea1s4574i
-ライセンス CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+再利用作品: 日本の判例データ（西野文人・佐藤健）https://idea.linkdata.org/idea/idea1s4030i
+両作品のライセンス CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+判例LODは2024年12月12日V1.1の原版VoIDで確認。研究用途限定のNII版は利用せず、対象文書の3本の参照IRI辺のみ再配布。
 元作品の原問題・正答・原RDF全体を配布せず、独自作成の接続関係と出典を配布。元作品のZIPとVoIDのハッシュ照合を実施。
 LawLOD独自編集データ CC BY 4.0、独自コード MIT。第三者資料はリンク先の権利条件に従う。
 e-Gov法令API・国会会議録等の来歴と検証記録は公開データに記載。
@@ -42,11 +48,11 @@ e-Gov法令API・国会会議録等の来歴と検証記録は公開データに
 本人確認用: https://ryonakajima421.github.io/lawlod/foundation/author-confirmation-template.csv
 
 ## 応募対象の固定
-版: R6.11-public-projection-5-foundation
-固定コミット: 4a03192517374402fc50205dd0339f2087d8b3c4
-manifest SHA-256: 95eb0d282e032397e8679b8efa8e7a80837df55ab3da21b65d28def87331f69a
-ZIP SHA-256: 4ad5cb1cda2a08b0f29683c352b2b7d9956af6b20ffdadacf2ef51be972c685f
-24,843ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・6クエリの実ブラウザ検査が合格。公開先から匿名取得したZIPの全24,843ファイルのハッシュ照合と分析再現も合格（deployジョブの FOUNDATION_LIVE_OK および FINAL_UI_ANONYMOUS_OK）。
+版: R6.11-public-projection-7-final-continuity
+固定コミット: f2bd7d7c4bdcc2a213d25527d8d5a9c0642b63b3
+manifest SHA-256: 69f03c3d10a76c0cab8fe8eaa527670ad870b79139ffe640de20edd946e69f1c
+ZIP SHA-256: 71bd34a72cddbdbf88f87eb1305540788268eb69d854b1ac75cb279fc2423b84
+24,850ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・7クエリの実ブラウザ検査が合格。公開先の匿名取得検証は上記Actionsのdeployジョブの結果を参照。
 旧版は再現用の歴史層であり、現行版はfoundation配下の資料単位判定を参照。
 
 ## 応募前の本人による手続き
