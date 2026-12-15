@@ -177,7 +177,7 @@ def doc_position(lines,section,article,paragraph):
     if len(t)<15:return None
     return {"heading":label(article),"section":section,"paragraph":paragraph,"firstLine":a+1,"lastLine":b,"spanSha256":sha(t.encode()),"spanCharacters":len(t),"indent":depth},t
 # Test synthetic document with nested target article and spaced numeral.
-assert doc_position(["第一条 本則本文","  第二条 被改正法の本文","第 二 条 次の本文","附 則","第一条 施行期日を定める本文です。"],"supp","1","")
+assert doc_position(["第一条 本則本文","  第二条 被改正法の本文","第 二 条 次の本文","附 則","第一条 この法律は公布の日から施行するものとする。"],"supp","1","")
 # Correct source-position rows from actual parsed official document.
 posfail=[];positionproof={}
 for r in bridges:
@@ -222,6 +222,58 @@ def versions(l,aid):
     rr,hr=hist(l);own=[x for x in rr if x["law_revision_id"].endswith("_"+aid)]
     assert own;idx=rr.index(own[0]);assert idx>0
     return rr[idx-1],own,hr
+# For newly enacted laws, e-Gov's initial revision suffix is fifteen zeros,
+# NOT the law's own ID. Only new enactments after the archive baseline may
+# be treated as original editions. Official documentation:
+# https://laws.e-gov.go.jp/docs/law-data-basic/da91fe9-law-revisions/
+B={x["billId"]:x for x in read("bills.csv")}
+docversions={};docversion_attempts=[]
+def probe_own(item):
+    aid,bid=item
+    try:
+        rr,hr=history(aid)
+        orig=[v for v in rr if v["law_revision_id"].endswith("_000000000000000") or v["law_revision_id"].endswith("_"+aid)]
+        assert orig,"no original/baseline revision"
+        # The original date must be independently established by the law info.
+        # For a staged initial law, inspect every original revision, not a
+        # later revision introduced by some other law.
+        results=[]
+        for rv in orig[:12]:
+            rid=rv["law_revision_id"];j,r=law(rid,aid)
+            promulgated=str(j["law_info"].get("promulgation_date",""))
+            if not promulgated:
+                # Official revision metadata may carry the promulgation date.
+                promulgated=str(j["revision_info"].get("amendment_promulgate_date") or rv.get("amendment_promulgate_date") or "")
+            if promulgated.replace("-","")!=B[bid]["published"].replace("-",""):continue
+            r["history"]=hr;r["promulgationDate"]=promulgated
+            results.append((j,r))
+        assert results,"initial revision date not matched"
+        return aid,results,None
+    except Exception as e:return aid,[],str(e)[:180]
+pairs=sorted({(r["document_law_id"],r["billId"]) for r in bridges if r["document_law_id"]})
+with ThreadPoolExecutor(max_workers=6) as ex:
+    for aid,results,error in ex.map(probe_own,pairs):
+        docversions[aid]=results
+        docversion_attempts.append({"lawId":aid,"retrievedRevisionIds":[r["revisionId"] for j,r in results],"error":error})
+# Match actual content with the official promulgation source, not merely a
+# law ID, title, article number or a generic marker. E-Gov clause and exact
+# source anchor are recorded separately. Document own-law version != target
+# consolidated law history.
+for r in bridges:
+    if not r["document_law_id"] or not r["document_article"]:continue
+    cid=r["changeId"]
+    final=txt(cid,"sourceFinal")
+    for j,rec in docversions.get(r["document_law_id"],[]):
+        t=clause(j,r["document_article"],r["document_paragraph"],r["document_section"])
+        if not t:continue
+        # Require at least two non-overlapping substantive fragments (or the
+        # entire short clause), and unique occurrence in final official source.
+        chunks=[t[i:i+24] for i in range(0,len(t)-23,24)]
+        hits=[v for v in chunks if len(v)>=24 and final.count(v)==1]
+        if not (len(set(hits))>=2 or (len(t)>=12 and final.count(t)==1)):continue
+        r.update(document_revision_id=rec["revisionId"],document_clause_sha256=sha(t.encode()),mappingStatus="document-position-cross-source-confirmed",proof_scope="新規制定時等の法令履歴ID（末尾ゼロを含む）・公布日の一致と、e-Gov条項の実本文と公布法の特徴的な原文一致を確認。施行法の同一条項の履歴とは別。",limit="公布文書自身の条項位置と法令版の確認。採択修正による全構成要素や、他の被改正法の条項同一性は認定しない。",evidenceURLs="|".join(sorted(set(r["evidenceURLs"].split("|")+[rec["url"],rec["history"]["url"]]))))
+        positionproof[r["bridgeURI"]]={"status":"document-position-cross-source-confirmed","revision":rec,"clauseSha256":sha(t.encode()),"exactDistinct24CharAnchors":len(set(hits)),"fullClauseMatched":final.count(t)==1,"sourceURLs":refs(cid,"sourceFinal")}
+        break
 def getclause(j,art,par,sub=""):
     if not sub:return clause(j,art,par)
     a=legal_articles(j,"main").get(art)
@@ -294,7 +346,7 @@ for cid,art,par,anchor in [
 ("added-213-閣法-47-2","824_2","2","第八百二十四条の二")]:
     r=oldrow(cid,"129AC0000000089",art,par)
     try:
-        assert contains(txt(cid,"sourceFinal"),[anchor])
+        assert any(anchor in span for u in refs(cid,"sourceFinal") for proof,span in [doc_position(D[u][0],"supp","17" if cid.endswith("-1") else "18","") or ({}, "")]),"reference not localized to selected supplementary article"
         assert r["revisionBefore"] and r["revisionAfter"]
         j0,b=load(r["revisionBefore"],r["targetLawId"]);j1,a=load(r["revisionAfter"],r["targetLawId"])
         c0=clause(j0,art,par);c1=clause(j1,art,par);assert c1 and c0!=c1
@@ -319,7 +371,7 @@ ix=json.loads((p/"article-index.json").read_bytes());idx=defaultdict(list)
 for r in bridges:
     if r["articleKey"]:idx[r["articleKey"]].append(dict(r,title=R[r["changeId"]]["title"],reasons=AR[r["changeId"]]))
 ix.update(edition=ED,entries=dict(sorted(idx.items())));dump(p/"article-index.json",ix)
-audit={"edition":ED,"baseManifestSha256":PIN,"officialDocumentHashesRechecked":len(D),"sourceTriplets":95,"positionProofs":positionproof,"unresolvedPositions":posfail,"consolidatedComponentAttempts":attempts,"explicitReferenceAttempts":reference_attempts,"scope":"文書位置、改正成分、条項同一性、参照を区別。候補を確定数に含めない。"}
+audit={"edition":ED,"baseManifestSha256":PIN,"officialDocumentHashesRechecked":len(D),"sourceTriplets":95,"positionProofs":positionproof,"unresolvedPositions":posfail,"ownDocumentVersionAttempts":docversion_attempts,"consolidatedComponentAttempts":attempts,"explicitReferenceAttempts":reference_attempts,"scope":"文書位置、改正成分、条項同一性、参照を区別。候補を確定数に含めない。"}
 dump(p/"expanded-source-audit.json",audit)
 # Rebuild RDF with all bridge nodes; add explicit audit-node provenance.
 G=Graph().parse(p/"foundation.ttl")
@@ -353,7 +405,7 @@ for cid in sorted(R):
     G.add((u,N.strictComponentCount,Literal(sum(strict(r) for r in zz))))
     G.add((u,N.documentPositionCount,Literal(sum(ispos(r) for r in zz))))
     G.add((u,N.referenceCount,Literal(sum(ref(r) for r in zz))))
-    review.append({"changeId":cid,"changeURI":zz[0]["changeURI"],"billId":rr["billId"],"title":rr["title"],"article":rr["article"],"description":rr["description"],"reasonSummary":rr["reasonSummary"],"reasonLimit":rr["reasonLimit"],"documents":source_groups,"operationIDs":d["operationIDs"],"mappingStatus":[{"key":r["articleKey"],"status":r["mappingStatus"],"relation":r["relation"],"limit":r["limit"]} for r in zz],"reasons":[{k:a[k] for k in ("sourceURL","assessment","finding","limit","sourceId")} for a in AR[cid]],"authorConfirmation":"not-recorded"})
+    review.append({"changeId":cid,"changeURI":zz[0]["changeURI"],"billId":rr["billId"],"title":rr["title"],"article":rr["article"],"description":rr["description"],"reasonSummary":rr["reasonSummary"],"reasonLimit":rr["reasonLimit"].replace("C独立査読","C段階のAI支援照合"),"documents":source_groups,"operationIDs":d["operationIDs"],"mappingStatus":[{"key":r["articleKey"],"status":r["mappingStatus"],"relation":r["relation"],"limit":r["limit"]} for r in zz],"reasons":[{k:a[k] for k in ("sourceURL","assessment","finding","limit","sourceId")} for a in AR[cid]],"authorConfirmation":"not-recorded"})
 assert len(review)==95 and sum(len(x["reasons"]) for x in review)==213
 dump(p/"author-review-data.json",{"edition":ED,"records":review,"notice":"自己確認記録用。公開データは未確認を維持し、個人情報・送信は不要。"})
 # SHACL: reject false predecessor, false deletion successor, and a direct
@@ -387,7 +439,7 @@ erows=list((G+eg).query(ext["source"]["actualExternalQuery"]));assert erows
 ext["source"]["actualExternalResultRows"]=len(erows);ext["rows"]=[[str(v) for v in rr] for rr in erows];dump(p/"external-continuity-results.json",ext)
 obs=json.loads((p/"source-observations.json").read_bytes());obs.update(edition=ED,external=ext["source"],expandedAudit="expanded-source-audit.json");dump(p/"source-observations.json",obs)
 res=json.loads((p/"results.json").read_bytes());direct=[r for r in bridges if strict(r)];pos=[r for r in bridges if ispos(r)];references=[r for r in bridges if ref(r)];components=[r for r in bridges if component(r)]
-res.update(edition=ED,baseManifest=PIN,bridgeRows=len(bridges),strictDirectRows=len(direct),strictDirectChanges=len({r["changeId"] for r in direct}),strictDirectBills=len({r["billId"] for r in direct}),documentPositionRows=len(pos),documentPositionChanges=len({r["changeId"] for r in pos}),documentPositionBills=len({r["billId"] for r in pos}),explicitReferenceRows=len(references),versionComponentContinuityUnresolvedRows=len(components),recordsWithAnyVerifiedComponent=len({r["changeId"] for r in direct+pos+references+components}),currentGraphTriples=len(G),queryRows={k:len(v["rows"]) for k,v in queries.items()},externalRealJoinRows=len(erows),officialSourceTripletsRetrieved=95,authorReviewPrepared=95,authorConfirmed=0)
+res.update(edition=ED,baseManifest=PIN,bridgeRows=len(bridges),strictDirectRows=len(direct),strictDirectChanges=len({r["changeId"] for r in direct}),strictDirectBills=len({r["billId"] for r in direct}),documentPositionRows=len(pos),documentPositionChanges=len({r["changeId"] for r in pos}),documentPositionBills=len({r["billId"] for r in pos}),explicitReferenceRows=len(references),versionComponentContinuityUnresolvedRows=len(components),recordsWithAnyVerifiedComponent=len({r["changeId"] for r in direct+pos+references+components}),currentGraphTriples=len(G),queryRows={k:len(v["rows"]) for k,v in queries.items()},externalRealJoinRows=len(erows),officialSourceTripletsRetrieved=95,authorReviewPrepared=95,authorConfirmed=0,ownDocumentVersionRows=sum(bool(r["document_revision_id"]) and ispos(r) for r in bridges))
 dump(p/"results.json",res)
 # Author review page, available offline after initial load. No remote forms or
 # trackers; local decisions are deliberately not committed to public RDF.
