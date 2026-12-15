@@ -46,7 +46,7 @@ e-Gov法令API・国会会議録等の来歴と検証記録は公開データに
 固定コミット: 4a03192517374402fc50205dd0339f2087d8b3c4
 manifest SHA-256: 95eb0d282e032397e8679b8efa8e7a80837df55ab3da21b65d28def87331f69a
 ZIP SHA-256: 4ad5cb1cda2a08b0f29683c352b2b7d9956af6b20ffdadacf2ef51be972c685f
-24,843ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・6クエリの実ブラウザ検査が合格。公開先での最終照合結果は上記Actions実行のdeployジョブで確認する。
+24,843ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・6クエリの実ブラウザ検査が合格。公開先から匿名取得したZIPの全24,843ファイルのハッシュ照合と分析再現も合格（deployジョブの FOUNDATION_LIVE_OK および FINAL_UI_ANONYMOUS_OK）。
 旧版は再現用の歴史層であり、現行版はfoundation配下の資料単位判定を参照。
 
 ## 応募前の本人による手続き
