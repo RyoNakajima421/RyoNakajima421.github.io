@@ -1,5 +1,5 @@
 {
-  "edition": "R6.11-public-projection-8-source-audit",
+  "edition": "R6.11-public-projection-9-final-coverage",
   "notice": "自己確認記録用。公開データは未確認を維持し、個人情報・送信は不要。",
   "records": [
     {
@@ -874,10 +874,10 @@
       },
       "mappingStatus": [
         {
-          "key": "",
-          "limit": "法案からの削除。別法による成立や現行法の廃止と同一視しない。",
-          "relation": "amendment-document-locator",
-          "status": "candidate"
+          "key": "507AC1000000002/bill-original/1",
+          "limit": "この法案からの削除であり、他の成立法案による規定の成立又は既存法の廃止とは別。",
+          "relation": "deleted-proposed-provision",
+          "status": "bill-deletion-confirmed"
         }
       ],
       "operationIDs": [
@@ -941,10 +941,10 @@
       },
       "mappingStatus": [
         {
-          "key": "",
-          "limit": "法案からの削除。別法による成立や現行法の廃止と同一視しない。",
-          "relation": "amendment-document-locator",
-          "status": "candidate"
+          "key": "507AC1000000002/bill-original/1",
+          "limit": "この法案からの削除であり、他の成立法案による規定の成立又は既存法の廃止とは別。",
+          "relation": "deleted-proposed-provision",
+          "status": "bill-deletion-confirmed"
         }
       ],
       "operationIDs": [
@@ -2237,7 +2237,7 @@
           "key": "323AC0000000131/218",
           "limit": "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。",
           "relation": "direct-amendment-component",
-          "status": "adopted-component-version-confirmed-continuity-unresolved"
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "323AC0000000131/219",
@@ -3809,10 +3809,16 @@
       },
       "mappingStatus": [
         {
-          "key": "",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "amendment-document-locator",
-          "status": "candidate"
+          "key": "420AC0100000063/97",
+          "limit": "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
+        },
+        {
+          "key": "420AC0100000063/97",
+          "limit": "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
         }
       ],
       "operationIDs": [
@@ -4988,10 +4994,16 @@
       },
       "mappingStatus": [
         {
-          "key": "",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "amendment-document-locator",
-          "status": "candidate"
+          "key": "413AC0000000137/28",
+          "limit": "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
+        },
+        {
+          "key": "413AC0000000137/28",
+          "limit": "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
         }
       ],
       "operationIDs": [
@@ -6419,10 +6431,10 @@
       },
       "mappingStatus": [
         {
-          "key": "",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "amendment-document-locator",
-          "status": "candidate"
+          "key": "420AC0100000063/97",
+          "limit": "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
         }
       ],
       "operationIDs": [

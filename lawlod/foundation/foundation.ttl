@@ -3678,23 +3678,36 @@ ns1:bridge-052dff8c579f4d14cb495848 a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-070f99c76ecd507710cb4ffd a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/law/508AC0000000059>,
-        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2432.htm>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047>,
+        <https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059>,
+        <https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm> ;
+    ns1:afterClauseSha256 "caf8e9c4c1e47385e521f19318a00418e0a858c82590c8f8b6307fa772ba3e92" ;
+    ns1:after_article "97" ;
+    ns1:after_paragraph "1" ;
     ns1:amendingLawId "508AC0000000059" ;
-    ns1:amendmentDocumentLocator "改正後第97条第1項・見出し" ;
+    ns1:amendmentDocumentLocator "改正後第97条第1項" ;
     ns1:amendment_operation "221-閣法-41-op003" ;
+    ns1:article "97" ;
+    ns1:articleKey "420AC0100000063/97" ;
     ns1:billId "221-閣法-41" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm" ;
+    ns1:bill_version_after "採択修正により新第97条の貸付け規定を変更" ;
+    ns1:bill_version_before "原案の新第97条" ;
     ns1:changeId "added-221-閣法-41-1" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-41-1> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "candidate" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "amendment-document-locator" .
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
+    ns1:effectiveDate "2027-04-16" ;
+    ns1:limit "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:paragraph "1" ;
+    ns1:proof_scope "原案の新第97条に採択修正の3操作を適用し、公布法第97条全文と一致。" ;
+    ns1:relation "direct-amendment-component" ;
+    ns1:revisionAfter "420AC0100000063_20270416_508AC0000000059" ;
+    ns1:revisionBefore "420AC0100000063_20250401_505AC0000000047" ;
+    ns1:targetLawId "420AC0100000063" .
 
 ns1:bridge-074463b7ef8ededc6cd89e2d a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/law/507AC0000000013>,
@@ -3825,12 +3838,10 @@ ns1:bridge-1144689e06dde92463ec266f a ns1:ArticleBridge ;
 
 ns1:bridge-123abd3ada25e187d41ec974 a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028>,
-        <https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_504AC0000000048>,
         <https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039>,
-        <https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131>,
-        <https://laws.e-gov.go.jp/law/507AC0000000039>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm>,
-        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE7BA.htm> ;
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm> ;
     ns1:afterClauseSha256 "8ec08e1475496ec35076e3e992f6292c9dcf65ce6f027728c3737ecd659bb95f" ;
     ns1:after_article "218" ;
     ns1:after_paragraph "3" ;
@@ -3844,13 +3855,13 @@ ns1:bridge-123abd3ada25e187d41ec974 a ns1:ArticleBridge ;
     ns1:bill_version_before "原案の当該改正成分を確認。施行法の旧条項とは別。" ;
     ns1:changeId "217-kaku-30-secrecy" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-secrecy> ;
-    ns1:change_type "introduced-component" ;
-    ns1:continuity_status "old-number-occupied-identity-unresolved" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2026-05-21" ;
     ns1:limit "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。" ;
-    ns1:mappingStatus "adopted-component-version-confirmed-continuity-unresolved" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "3" ;
-    ns1:proof_scope "採択修正・公布法の特定文言と被改正法の施行版の該当成分を照合。旧番号の先行規定との同一性は未認定。" ;
+    ns1:proof_scope "原案・採択修正・公布法の新設指示と法令版の対象成分を照合。旧同番号の先行規定は別の規定であり移動先はこの行で認定しない。" ;
     ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "323AC0000000131_20260521_507AC0000000039" ;
     ns1:revisionBefore "323AC0000000131_20250515_505AC0000000028" ;
@@ -4276,23 +4287,36 @@ ns1:bridge-343d5171875b0b02755b335c a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-36da9a631d0236d7952fc33b a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/law/506AC0000000025>,
-        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDBACE.htm>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20230614_505AC0000000053>,
+        <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20250401_506AC0000000025>,
+        <https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000137>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm> ;
+    ns1:afterClauseSha256 "964fb1e3446459eb124ed61cc525556c9346fc0c455d18ba609bbc8ea626c1ca" ;
+    ns1:after_article "28" ;
+    ns1:after_paragraph "1" ;
     ns1:amendingLawId "506AC0000000025" ;
-    ns1:amendmentDocumentLocator "改正後第28条第4・5号" ;
+    ns1:amendmentDocumentLocator "改正後第28条第4号" ;
     ns1:amendment_operation "213-閣法-34-G003|213-閣法-34-G004" ;
+    ns1:article "28" ;
+    ns1:articleKey "413AC0000000137/28" ;
     ns1:billId "213-閣法-34" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm" ;
+    ns1:bill_version_after "採択修正により第28条第4号を追加" ;
+    ns1:bill_version_before "原案第28条に当該号なし" ;
     ns1:changeId "added-213-閣法-34-1" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "candidate" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "amendment-document-locator" .
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
+    ns1:effectiveDate "2025-04-01" ;
+    ns1:limit "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:paragraph "1" ;
+    ns1:proof_scope "原案・採択修正の2号挿入指示・公布法第28条の当該号を確認。" ;
+    ns1:relation "direct-amendment-component" ;
+    ns1:revisionAfter "413AC0000000137_20250401_506AC0000000025" ;
+    ns1:revisionBefore "413AC0000000137_20230614_505AC0000000053" ;
+    ns1:targetLawId "413AC0000000137" .
 
 ns1:bridge-3c16de9763339a1774247e97 a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/law/506AC0000000060>,
@@ -5617,12 +5641,13 @@ ns1:bridge-ec5431df68714320d8551466 a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-ece06fcb24c4ca064bf20283 a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/law/507AC1000000002>,
-        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDDB5E.htm>,
+    dcterms:source <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm> ;
     ns1:amendingLawId "507AC1000000002" ;
     ns1:amendmentDocumentLocator "原案第1条・附則第2条／原案第3条（令和6年法律第64号附則第5条第4項の改正の一部）" ;
     ns1:amendment_operation "216-衆法-6-op002|216-衆法-6-op008|216-衆法-6-op019" ;
+    ns1:articleKey "507AC1000000002/bill-original/1" ;
     ns1:billId "216-衆法-6" ;
     ns1:bill_version_after "当該原案規定の削除（既存法の廃止とは別）" ;
     ns1:bill_version_before "原案第1条・附則第2条／原案第3条（令和6年法律第64号附則第5条第4項の改正の一部）" ;
@@ -5630,10 +5655,10 @@ ns1:bridge-ece06fcb24c4ca064bf20283 a ns1:ArticleBridge ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-disclosure> ;
     ns1:change_type "deleted-from-bill" ;
     ns1:continuity_status "no-enacted-counterpart-asserted" ;
-    ns1:limit "法案からの削除。別法による成立や現行法の廃止と同一視しない。" ;
-    ns1:mappingStatus "candidate" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "amendment-document-locator" .
+    ns1:limit "この法案からの削除であり、他の成立法案による規定の成立又は既存法の廃止とは別。" ;
+    ns1:mappingStatus "bill-deletion-confirmed" ;
+    ns1:proof_scope "原案の対象規定、採択修正による原案第1条等の削除指示、公布法に当該原案規定がないことを照合。" ;
+    ns1:relation "deleted-proposed-provision" .
 
 ns1:bridge-eed26f225c81d61365d148e6 a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20251001_506AC1000000064>,
@@ -5671,12 +5696,13 @@ ns1:bridge-eed26f225c81d61365d148e6 a ns1:ArticleBridge ;
     ns1:targetLawId "323AC1000000194" .
 
 ns1:bridge-f1002d660522ff6e54a08567 a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/law/507AC1000000002>,
-        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDDB5E.htm>,
+    dcterms:source <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm> ;
     ns1:amendingLawId "507AC1000000002" ;
     ns1:amendmentDocumentLocator "原案第1条（政治資金規正法第8条の2の2等）" ;
     ns1:amendment_operation "216-衆法-6-op002" ;
+    ns1:articleKey "507AC1000000002/bill-original/1" ;
     ns1:billId "216-衆法-6" ;
     ns1:bill_version_after "当該原案規定の削除（既存法の廃止とは別）" ;
     ns1:bill_version_before "原案第1条（政治資金規正法第8条の2の2等）" ;
@@ -5684,10 +5710,10 @@ ns1:bridge-f1002d660522ff6e54a08567 a ns1:ArticleBridge ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-payment> ;
     ns1:change_type "deleted-from-bill" ;
     ns1:continuity_status "no-enacted-counterpart-asserted" ;
-    ns1:limit "法案からの削除。別法による成立や現行法の廃止と同一視しない。" ;
-    ns1:mappingStatus "candidate" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "amendment-document-locator" .
+    ns1:limit "この法案からの削除であり、他の成立法案による規定の成立又は既存法の廃止とは別。" ;
+    ns1:mappingStatus "bill-deletion-confirmed" ;
+    ns1:proof_scope "原案の対象規定、採択修正による原案第1条等の削除指示、公布法に当該原案規定がないことを照合。" ;
+    ns1:relation "deleted-proposed-provision" .
 
 ns1:bridge-f12203bdb9ff02327155f95d a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068>,
@@ -5742,23 +5768,36 @@ ns1:bridge-f2817a6b7c769851343a847d a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-f60e27a57857f1ee6e9c05b9 a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/law/508AC0000000059>,
-        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2432.htm>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047>,
+        <https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059>,
+        <https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm> ;
+    ns1:afterClauseSha256 "caf8e9c4c1e47385e521f19318a00418e0a858c82590c8f8b6307fa772ba3e92" ;
+    ns1:after_article "97" ;
+    ns1:after_paragraph "1" ;
     ns1:amendingLawId "508AC0000000059" ;
-    ns1:amendmentDocumentLocator "改正後第97条第1・2項" ;
+    ns1:amendmentDocumentLocator "改正後第97条第1項" ;
     ns1:amendment_operation "221-閣法-41-op002|221-閣法-41-op004" ;
+    ns1:article "97" ;
+    ns1:articleKey "420AC0100000063/97" ;
     ns1:billId "221-閣法-41" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm" ;
+    ns1:bill_version_after "採択修正により新第97条の貸付け規定を変更" ;
+    ns1:bill_version_before "原案の新第97条" ;
     ns1:changeId "A-221-kaku-41-property-rules" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "candidate" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "amendment-document-locator" .
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
+    ns1:effectiveDate "2027-04-16" ;
+    ns1:limit "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:paragraph "1" ;
+    ns1:proof_scope "原案の新第97条に採択修正の3操作を適用し、公布法第97条全文と一致。" ;
+    ns1:relation "direct-amendment-component" ;
+    ns1:revisionAfter "420AC0100000063_20270416_508AC0000000059" ;
+    ns1:revisionBefore "420AC0100000063_20250401_505AC0000000047" ;
+    ns1:targetLawId "420AC0100000063" .
 
 ns1:bridge-f89ee8a2457ec1cb83cd8cfc a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087>,
@@ -9010,955 +9049,1209 @@ ns1:expanded-c70420adfbc46362e343414a a ns1:ArticleBridge ;
     ns1:revisionBefore "323AC1000000194_20220617_504AC0000000068" ;
     ns1:targetLawId "323AC1000000194" .
 
+ns1:final-item-b100dcea43126ef2ae11303d a ns1:ArticleBridge ;
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20230614_505AC0000000053>,
+        <https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20250401_506AC0000000025>,
+        <https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000137>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm> ;
+    ns1:afterClauseSha256 "b1eeb44db55d085b31aab52d92f897d8e80a42136d32c593c0f917b475f51f2c" ;
+    ns1:after_article "28" ;
+    ns1:after_paragraph "1" ;
+    ns1:amendingLawId "506AC0000000025" ;
+    ns1:amendmentDocumentLocator "改正後第28条第5号" ;
+    ns1:amendment_operation "213-閣法-34-G003|213-閣法-34-G004" ;
+    ns1:article "28" ;
+    ns1:articleKey "413AC0000000137/28" ;
+    ns1:billId "213-閣法-34" ;
+    ns1:bill_version_after "採択修正により第28条第5号を追加" ;
+    ns1:bill_version_before "原案第28条に当該号なし" ;
+    ns1:changeId "added-213-閣法-34-1" ;
+    ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1> ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
+    ns1:effectiveDate "2025-04-01" ;
+    ns1:limit "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:paragraph "1" ;
+    ns1:proof_scope "原案・採択修正の2号挿入指示・公布法第28条の当該号を確認。" ;
+    ns1:relation "direct-amendment-component" ;
+    ns1:revisionAfter "413AC0000000137_20250401_506AC0000000025" ;
+    ns1:revisionBefore "413AC0000000137_20230614_505AC0000000053" ;
+    ns1:targetLawId "413AC0000000137" .
+
+ns1:final-paragraph-f180299ee2ed969861a2c666 a ns1:ArticleBridge ;
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047>,
+        <https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059>,
+        <https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm> ;
+    ns1:afterClauseSha256 "ae42302a39db8051cb318a12a3656d7da1f133bce7783feedc3f0561a8ccfc4c" ;
+    ns1:after_article "97" ;
+    ns1:after_paragraph "2" ;
+    ns1:amendingLawId "508AC0000000059" ;
+    ns1:amendmentDocumentLocator "改正後第97条第2項" ;
+    ns1:amendment_operation "221-閣法-41-op002|221-閣法-41-op004" ;
+    ns1:article "97" ;
+    ns1:articleKey "420AC0100000063/97" ;
+    ns1:billId "221-閣法-41" ;
+    ns1:bill_version_after "採択修正により新第97条の貸付け規定を変更" ;
+    ns1:bill_version_before "原案の新第97条" ;
+    ns1:changeId "A-221-kaku-41-property-rules" ;
+    ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules> ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
+    ns1:effectiveDate "2027-04-16" ;
+    ns1:limit "選定成分の新設と法令版の照合。未施行版は現行法と区別。政策効果や理由全体は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:paragraph "2" ;
+    ns1:proof_scope "原案の新第97条に採択修正の3操作を適用し、公布法第97条全文と一致。" ;
+    ns1:relation "direct-amendment-component" ;
+    ns1:revisionAfter "420AC0100000063_20270416_508AC0000000059" ;
+    ns1:revisionBefore "420AC0100000063_20250401_505AC0000000047" ;
+    ns1:targetLawId "420AC0100000063" .
+
 ns1:source-audit-0508f61d6d7123534d5c75e2 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-5> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-0bd78062f4491953b6475eae a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-8> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-0c163cf67dfb6fd677e57e9f a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-1> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7B4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22105027.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-1a23c78f8dcd38796c2c5d7e a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-4-authority> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/11_7CD2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709004.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-1b030dcdbd1811945f2f70a9 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-59ef1991788524bb18db> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-1c621c1c09b278753420dcea a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-1> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-1f9e9dd35c43645ab0650710 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-4> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57E6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-204ac4ab08a9051cb64cf672 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-insurers> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-22444ab0b312ecdf4889ec8c a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-61-2> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_888E.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724067.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109061.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-2342252eed9109ccf39c19e4 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 1 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-payment> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-2571fd6d688b48c70393719a a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-3> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-26c9deffad18c1e7a2c271ee a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a-213-kaku-47-promulgation> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-28a0e3ddf9e4637a03511eff a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-4> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-28caef03b1523c1f6aa80d94 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 3 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 4 .
 
 ns1:source-audit-31d43443ef796601862d2287 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-15-review> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9E06.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240424021.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309009.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-333128168379b1ee31caaf90 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-freelance> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_5812.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709050.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-3361085a2d82c83a3c4f4eef a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-4-oversight> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/11_7CD2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709004.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-35a443027b28e098582b190d a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-6> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-38ea9b6b73d673371025d70d a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-3> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-3f7b33a87af813932c5ba2dc a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-counsel-video> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-462e3c5c8e41924a19ee1f0b a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-class-size> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-49435e7c88712dc75257898a a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-7973d374b553c0efc5e5> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-4a731577be00f32855fe518a a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-date> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-4ada6ec4d16401bb12835b32 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-start> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-4c45e680c74cedcb6b9f7126 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-5> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57E6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-507da5f73511ebaf6f147cd0 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_912.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709003.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-509fab584f85154dda61bdb6 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-41-1> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-5378d5002daef197d31c7cce a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-31-1> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_57BE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626065.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309031.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-582a757eebda73bb190ee0fe a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-26-1> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7A22.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240605044.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309026.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-599155b7808e24f67d80f3b5 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-24-diet-protection> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8466.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309024.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-5b24819352100b83ab328084 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-correction> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-5f5a91c263f29183e5080905 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 1 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-disclosure> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-61e49d9663325922f911b036 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 2 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-621166c751b4bf5e8dc488a2 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-2> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57E6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-63318fcf0737e5c43fd7ed12 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a-213-shu-13-promulgation> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-66d81e73fa9ba000847ad7cf a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-3592726d655164fd7a57> ;
     ns1:documentPositionCount 3 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-6aaec3439e9ef9e34adb42cd a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-2> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-6e105acc5990370a36b73dfc a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-records> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-70343a1b44722baca63f0145 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-34-condo-review> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/8_818A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709034.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-72e506dd4234c78acc9a883f a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-ehr> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-72f76a211efb1a8137154b99 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-33-purpose> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/5_7A3A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613067.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709033.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-7362339a3c53cc630835f7b5 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a2-217-kaku-30-staged-start> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-7bc745f2f98a5d8711547d15 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a-216-shu-6-staged-repeal> ;
     ns1:documentPositionCount 4 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 4 .
 
 ns1:source-audit-7c1522f9761ee7b628a1a044 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-tax-review> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-7e232630ebf6230cda312b87 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-scope> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_88D6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250613066.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709039.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-838f7e126936ebebeebc3b39 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-funding-review> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-8929eac7a75fdc22e4900797 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-2> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7B4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22105027.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-89e22bc17888bb4b4fe2c916 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-3> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7B4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22105027.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-8d16fe2a70e57c613a3dfd7b a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-27-oversight> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8466.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309024.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-8d78972cf971d480a67bb4fb a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-management> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-8d88258ddb7dd6a03529a993 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-beds> ;
     ns1:documentPositionCount 3 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-8dd78fbc8949cc67d9507c70 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-24-pm-report> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8466.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309024.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-8e06179a1eda885cf66fdff6 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/219-kaku-12-medical-review> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-935c4bbe6ece0b2b310e5ffc a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 1 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-9620ac6083a4e83af4ba3258 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-1> ;
     ns1:documentPositionCount 5 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 2 .
+    ns1:strictComponentCount 2 ;
+    ns1:verifiedComponentOrDispositionCount 7 .
 
 ns1:source-audit-9e790ebd58614ae2fa1c7df9 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-working-hours> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-9fda249d2044d2b2954d80d1 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-secrecy> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 4 .
 
 ns1:source-audit-a0829e9bb2ba3281a043a7d2 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-care> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-a589acd83d9b63dc36bdb436 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-2> ;
     ns1:documentPositionCount 9 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 9 .
 
 ns1:source-audit-a615ec9d23fc893bb5c91681 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-work-survey> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-a67d0f90ea549294b81dfe22 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-basic-deduction> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-ae35bffbf789a30618054edc a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-advice> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-b232b7e1aaae328252294a15 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-time> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_88D6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250613066.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709039.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-b2eb220c1df63b02e8b7d3b5 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-relief-interaction> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-b74ba7d988bcdcd7bf6e869c a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-7> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-baa8e5e20e242678be4021e3 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_a2-213-kaku-24-promulgation> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8466.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309024.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-c07abad2fe9136a45a42cce6 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-1> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57E6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-c0d5d279d19ee16aa516731e a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1> ;
     ns1:documentPositionCount 0 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 2 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-c13010d2de4726af7e475195 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-9b104d2e428968bc5e31> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-c42d5fdca635d7ca0359195e a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-deterrence> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_5812.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709050.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-cc61cd0328d7693de347de52 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-48-start-date> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/5_7A16.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523041.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709048.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-ceb54551a2aa45a3518120c3 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/213-kaku-24-designation> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8466.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309024.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-d283c8ecfaefbf491d9d82c6 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-pension-withholding> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm> ;
-    ns1:strictComponentCount 2 .
+    ns1:strictComponentCount 2 ;
+    ns1:verifiedComponentOrDispositionCount 4 .
 
 ns1:source-audit-d2a985f5846a5b49e0b936d3 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-860b0fb2093a1ff358b8> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-d365a6782d521641eedf5223 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-59-pension-mitigation> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9EDA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250620074.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-d5261014788c191b46140d9c a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-32-review-time> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8562.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250611062.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709032.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-d6c903f863b0b2357d53f433 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-4> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-d817940ade8104cfe018b3bf a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-9> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-d94d74cc07a7b03e9419ae7e a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-4> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-daca12a858645462da47728a a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-year-end> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm> ;
-    ns1:strictComponentCount 1 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-dba250a115646254327c1a2b a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-6> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57E6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-dd8db075b78beda959dace17 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-3> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-df7d2d11b16779b26324aa53 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-33-plan> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/5_7A3A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613067.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709033.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-e102801d0a6ab01425c34045 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-3> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57E6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-e2afd03e479492f526dc3edf a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-30-1> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_8626.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260617038.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109030.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-e520dc4f5ed36e96c565b169 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-4> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7B4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22105027.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-eb99534db50c430c8f72e7ac a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-5> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/7_7B4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22105027.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-ef73f135bb55c4a28e60b5b1 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-4-review> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/11_7CD2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709004.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-f34cf2e5a6bb745b2e02f9b0 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment-period> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_912.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709003.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-f35ce81802f23345997530c2 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-59-pension-adjustment> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9EDA.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250620074.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709059.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-f7556806aadbbb15792b05a2 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-328d06b3ef7d61862195> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_83B2.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21105013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-f8a1b5530610d5915e9bf859 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-personal-information> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-f8c04db056b1334930901394 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-5> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_88A6.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21305013.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:source-audit-fc4eb31e91d46e2536e649c6 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-importer-eligibility> ;
     ns1:documentPositionCount 2 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/4_893A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21805001.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-fd2d882e97e6d15e327b47dd a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
+    ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-61-1> ;
     ns1:documentPositionCount 1 ;
     ns1:referenceCount 0 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_888E.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724067.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109061.htm> ;
-    ns1:strictComponentCount 0 .
+    ns1:strictComponentCount 0 ;
+    ns1:verifiedComponentOrDispositionCount 1 .
 
 ns1:subitem-8eb03b6e6a87aba775feb2c8 a ns1:ArticleBridge ;
     dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068>,
@@ -10056,15 +10349,6 @@ ns1:subitem-a7cf056676d618313490083b a ns1:ArticleBridge ;
     ns1:selectionCriterion "I4" ;
     ns1:title "映像通話の取組と個人情報取得の留意規定に異なる施行区分を指定" .
 
-<https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1> a ns1:SelectedChange ;
-    ns1:amendmentDocumentLocator "改正後第28条第4・5号" ;
-    ns1:billId "213-閣法-34" ;
-    ns1:changeId "added-213-閣法-34-1" ;
-    ns1:reasonLimit "当該発言者が公に説明した趣旨。全関係者の動機を網羅するものではない。" ;
-    ns1:recordScope "individual" ;
-    ns1:selectionCriterion "I3" ;
-    ns1:title "大規模プラットフォームの透明性報告を拡充" .
-
 <https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-41-1> a ns1:SelectedChange ;
     ns1:amendmentDocumentLocator "改正後第97条第1項・見出し" ;
     ns1:billId "221-閣法-41" ;
@@ -10137,15 +10421,6 @@ ns1:subitem-a7cf056676d618313490083b a ns1:ArticleBridge ;
     ns1:selectionCriterion "I4" ;
     ns1:title "新設された検討規定を公布日施行とする" .
 
-<https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules> a ns1:SelectedChange ;
-    ns1:amendmentDocumentLocator "改正後第97条第1・2項" ;
-    ns1:billId "221-閣法-41" ;
-    ns1:changeId "A-221-kaku-41-property-rules" ;
-    ns1:reasonLimit "有償化と法適用の一体的理由。第22条の適用除外削除、第23条の準用追加それぞれの技術的選択理由、貸付料額は未確認。" ;
-    ns1:recordScope "package-explicit" ;
-    ns1:selectionCriterion "I2" ;
-    ns1:title "行政財産貸付けに国有財産法の無償貸付制限・貸付料規定を適用" .
-
 <https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-relief-interaction> a ns1:SelectedChange ;
     ns1:amendmentDocumentLocator "成立法附則第2条第11項／揮発油税法第17条・災害被害者に対する租税の減免、徴収猶予等に関する法律第7条" ;
     ns1:billId "218-衆法-1" ;
@@ -10172,6 +10447,15 @@ ns1:subitem-a7cf056676d618313490083b a ns1:ArticleBridge ;
     ns1:recordScope "individual" ;
     ns1:selectionCriterion "I3" ;
     ns1:title "国から自治体への指示を国会に報告" .
+
+<https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1> a ns1:SelectedChange ;
+    ns1:amendmentDocumentLocator "改正後第28条第4・5号" ;
+    ns1:billId "213-閣法-34" ;
+    ns1:changeId "added-213-閣法-34-1" ;
+    ns1:reasonLimit "当該発言者が公に説明した趣旨。全関係者の動機を網羅するものではない。" ;
+    ns1:recordScope "individual" ;
+    ns1:selectionCriterion "I3" ;
+    ns1:title "大規模プラットフォームの透明性報告を拡充" .
 
 <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1> a ns1:SelectedChange ;
     ns1:amendmentDocumentLocator "附則第17条" ;
@@ -10450,6 +10734,15 @@ ns1:subitem-a7cf056676d618313490083b a ns1:ArticleBridge ;
     ns1:recordScope "not-recorded" ;
     ns1:selectionCriterion "I5" ;
     ns1:title "指定区域で診療所の開設が廃止を上回る場合の検討" .
+
+<https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules> a ns1:SelectedChange ;
+    ns1:amendmentDocumentLocator "改正後第97条第1・2項" ;
+    ns1:billId "221-閣法-41" ;
+    ns1:changeId "A-221-kaku-41-property-rules" ;
+    ns1:reasonLimit "有償化と法適用の一体的理由。第22条の適用除外削除、第23条の準用追加それぞれの技術的選択理由、貸付料額は未確認。" ;
+    ns1:recordScope "package-explicit" ;
+    ns1:selectionCriterion "I2" ;
+    ns1:title "行政財産貸付けに国有財産法の無償貸付制限・貸付料規定を適用" .
 
 <https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-importer-eligibility> a ns1:SelectedChange ;
     ns1:amendmentDocumentLocator "成立法附則第2条第9・10項（原案附則第2条）" ;

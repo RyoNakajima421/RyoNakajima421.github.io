@@ -1,18 +1,20 @@
 {
+  "allComponentsFullyCertified": false,
   "authorConfirmed": 0,
   "authorReviewPrepared": 95,
   "awardJudgmentDatasetJoinVerified": true,
-  "baseManifest": "69f03c3d10a76c0cab8fe8eaa527670ad870b79139ffe640de20edd946e69f1c",
+  "baseManifest": "940f93408f8fe9331f7fdfe52dda19104e476e6e994f36c9487cc44077db18ed",
+  "billDeletionConfirmedRows": 2,
   "billOperationConfirmedRows": 4,
-  "bridgeRows": 233,
-  "currentGraphTriples": 10249,
+  "bridgeRows": 235,
+  "currentGraphTriples": 10540,
   "documentPositionBills": 24,
   "documentPositionChanges": 88,
   "documentPositionRows": 128,
   "documentPositionScope": "official promulgated document position; not target-law version identity",
   "documentSourcesRetrieved": 84,
   "documentSourcesTargeted": 84,
-  "edition": "R6.11-public-projection-8-source-audit",
+  "edition": "R6.11-public-projection-9-final-coverage",
   "explicitReferenceRows": 4,
   "externalRealJoinRows": 1,
   "historicalRecordMixed": [
@@ -35,21 +37,22 @@
     "external": 1,
     "mixed-source": 5,
     "multiple-reasons": 34,
-    "reverse": 341,
+    "reverse": 354,
     "source-audit": 95,
     "source-scope": 11,
     "unknown": 88
   },
   "reasonLinks": 213,
-  "recordsWithAnyVerifiedComponent": 90,
+  "recordsWithAnyVerifiedComponent": 95,
+  "recordsWithVerifiedComponentOrDisposition": 95,
   "selectedChanges": 95,
   "shaclConforms": true,
   "speechSpecificMixed": [
     5,
     24
   ],
-  "strictDirectBills": 5,
-  "strictDirectChanges": 10,
-  "strictDirectRows": 12,
-  "versionComponentContinuityUnresolvedRows": 4
+  "strictDirectBills": 8,
+  "strictDirectChanges": 14,
+  "strictDirectRows": 18,
+  "versionComponentContinuityUnresolvedRows": 3
 }

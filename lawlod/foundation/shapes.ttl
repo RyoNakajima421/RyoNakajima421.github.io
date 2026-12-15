@@ -16,6 +16,10 @@
         <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-relation> ;
     sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridge> .
 
+<https://ryonakajima421.github.io/lawlod/foundation/#BillDeletionShape> a sh:NodeShape ;
+    sh:sparql <https://ryonakajima421.github.io/lawlod/foundation/#BillDeletionConstraint> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridge> .
+
 <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape> a sh:NodeShape ;
     sh:property <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-assessment>,
         <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-causalCertification>,
@@ -107,6 +111,9 @@
     sh:minCount 1 ;
     sh:nodeKind sh:Literal ;
     sh:path <https://ryonakajima421.github.io/lawlod/foundation/#relation> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#BillDeletionConstraint> sh:message "Deleted proposal must not have an enacted successor." ;
+    sh:select "SELECT $this WHERE { $this <https://ryonakajima421.github.io/lawlod/foundation/#mappingStatus> \"bill-deletion-confirmed\" . { $this <https://ryonakajima421.github.io/lawlod/foundation/#targetLawId> ?v } UNION { $this <https://ryonakajima421.github.io/lawlod/foundation/#revisionAfter> ?v } UNION { $this <https://ryonakajima421.github.io/lawlod/foundation/#after_article> ?v } }" .
 
 <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-assessment> sh:maxCount 1 ;
     sh:minCount 1 ;

@@ -389,7 +389,7 @@
       "subitem": ""
     }
   ],
-  "edition": "R6.11-public-projection-8-source-audit",
+  "edition": "R6.11-public-projection-9-final-coverage",
   "explicitReferenceAttempts": [
     {
       "after": {
@@ -458,6 +458,252 @@
       "status": "confirmed"
     }
   ],
+  "finalResidualCoverage": {
+    "allComponentsFullyCertified": false,
+    "continuityStillUnresolved": [
+      {
+        "article": "219",
+        "changeId": "217-kaku-30-secrecy",
+        "paragraph": "3",
+        "reason": "insertion command not localized"
+      },
+      {
+        "article": "33",
+        "changeId": "217-kaku-50-deterrence",
+        "paragraph": "1",
+        "reason": ""
+      },
+      {
+        "article": "34",
+        "changeId": "217-kaku-50-deterrence",
+        "paragraph": "1",
+        "reason": ""
+      }
+    ],
+    "officialDocumentsRechecked": 18,
+    "previousEdition": "R6.11-public-projection-8-source-audit",
+    "proofs": [
+      {
+        "adoptedInstructionHashes": [
+          "1a62c4194058e53fa2659e74a9ebb497ff5666f0ee67bff118da1d5375b2e3d4",
+          "9411d8782cccb7d2ca320d1dbcf409496dbbccf6530c68202078325be3c68bf1",
+          "31787e2e7c70baaa24f0e0e79f2fc59fee864657aa3162b35fe918b39325bfab"
+        ],
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-ece06fcb24c4ca064bf20283",
+        "changeId": "216-shu-6-disclosure",
+        "enactedCounterpartAsserted": false,
+        "originalMarkerHashes": [
+          "c9481f7b92980c3fa97eeadb680373dc4e8c5cad3fd506c864451cd9fd26b132",
+          "308b053e79f094dae967f2ab85c1d317e92c0be31a7cf3de16041ee3f80adacc"
+        ],
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm",
+        "status": "bill-deletion-confirmed"
+      },
+      {
+        "adoptedInstructionHashes": [
+          "1a62c4194058e53fa2659e74a9ebb497ff5666f0ee67bff118da1d5375b2e3d4"
+        ],
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-f1002d660522ff6e54a08567",
+        "changeId": "216-shu-6-payment",
+        "enactedCounterpartAsserted": false,
+        "originalMarkerHashes": [
+          "dbe11452633789b7b3ea314fe584dcd179590e62ad98f08d7b8d06a7a89a403a",
+          "05587bc4147fb22ec81ae606d03b595bcdf94bf62268f606d14524f060fa0e6d"
+        ],
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21605006.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/13_8916.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm",
+        "status": "bill-deletion-confirmed"
+      },
+      {
+        "after": {
+          "bytes": 132882,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20250401_506AC0000000025",
+          "revisionId": "413AC0000000137_20250401_506AC0000000025",
+          "sha256": "50e15286cf6a2c8cf6156b80c4dd2a5126d556442cb4349b9bb19d25aa3bae4f",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20250401_506AC0000000025"
+        },
+        "before": {
+          "bytes": 84351,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20230614_505AC0000000053",
+          "revisionId": "413AC0000000137_20230614_505AC0000000053",
+          "sha256": "83f5a003a02709fc0bddb902a2fa7d7a22a500166108b3bb8f227a282a6f5c1e",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20230614_505AC0000000053"
+        },
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-36da9a631d0236d7952fc33b",
+        "changeId": "added-213-閣法-34-1",
+        "dateLabel": "2025-04-01",
+        "history": {
+          "bytes": 11851,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000137",
+          "sha256": "f3d95dcf3a1db9762671e2c5dd03779ac4b208030b60a0b9c149cd8b768f7e0b",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000137"
+        },
+        "oldArticleAbsent": true,
+        "revisionStatus": "PreviousEnforced",
+        "sourceScope": "original-adopted-promulgated exact component",
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm",
+        "status": "adopted-operation-and-version-confirmed"
+      },
+      {
+        "after": {
+          "bytes": 132882,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20250401_506AC0000000025",
+          "revisionId": "413AC0000000137_20250401_506AC0000000025",
+          "sha256": "50e15286cf6a2c8cf6156b80c4dd2a5126d556442cb4349b9bb19d25aa3bae4f",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20250401_506AC0000000025"
+        },
+        "before": {
+          "bytes": 84351,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20230614_505AC0000000053",
+          "revisionId": "413AC0000000137_20230614_505AC0000000053",
+          "sha256": "83f5a003a02709fc0bddb902a2fa7d7a22a500166108b3bb8f227a282a6f5c1e",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000137_20230614_505AC0000000053"
+        },
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#final-item-b100dcea43126ef2ae11303d",
+        "changeId": "added-213-閣法-34-1",
+        "dateLabel": "2025-04-01",
+        "history": {
+          "bytes": 11851,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000137",
+          "sha256": "f3d95dcf3a1db9762671e2c5dd03779ac4b208030b60a0b9c149cd8b768f7e0b",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000137"
+        },
+        "oldArticleAbsent": true,
+        "revisionStatus": "PreviousEnforced",
+        "sourceScope": "original-adopted-promulgated exact component",
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309034.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/2_822A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517025.htm",
+        "status": "adopted-operation-and-version-confirmed"
+      },
+      {
+        "after": {
+          "bytes": 309221,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059",
+          "revisionId": "420AC0100000063_20270416_508AC0000000059",
+          "sha256": "280711b961ffcb2bf6c3957d18ff3c12ca6d0638d796d9a2cf9023099dc20bd0",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059"
+        },
+        "before": {
+          "bytes": 212259,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047",
+          "revisionId": "420AC0100000063_20250401_505AC0000000047",
+          "sha256": "60b6082411b938a7d249284f130f55654b41a36b7afda2eb18d4793a232cd64d",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047"
+        },
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-f60e27a57857f1ee6e9c05b9",
+        "changeId": "A-221-kaku-41-property-rules",
+        "dateLabel": "2027-04-16",
+        "history": {
+          "bytes": 14240,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063",
+          "sha256": "f40c1a62ed2bdbc2d6b16fb200f4d36def5e54cf2411e08099560164a8d97e8a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063"
+        },
+        "oldArticleAbsent": true,
+        "revisionStatus": "UnEnforced",
+        "sourceScope": "original-adopted-promulgated exact component",
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm",
+        "status": "adopted-operation-and-version-confirmed"
+      },
+      {
+        "after": {
+          "bytes": 309221,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059",
+          "revisionId": "420AC0100000063_20270416_508AC0000000059",
+          "sha256": "280711b961ffcb2bf6c3957d18ff3c12ca6d0638d796d9a2cf9023099dc20bd0",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059"
+        },
+        "before": {
+          "bytes": 212259,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047",
+          "revisionId": "420AC0100000063_20250401_505AC0000000047",
+          "sha256": "60b6082411b938a7d249284f130f55654b41a36b7afda2eb18d4793a232cd64d",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047"
+        },
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#final-paragraph-f180299ee2ed969861a2c666",
+        "changeId": "A-221-kaku-41-property-rules",
+        "dateLabel": "2027-04-16",
+        "history": {
+          "bytes": 14240,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063",
+          "sha256": "f40c1a62ed2bdbc2d6b16fb200f4d36def5e54cf2411e08099560164a8d97e8a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063"
+        },
+        "oldArticleAbsent": true,
+        "revisionStatus": "UnEnforced",
+        "sourceScope": "original-adopted-promulgated exact component",
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm",
+        "status": "adopted-operation-and-version-confirmed"
+      },
+      {
+        "after": {
+          "bytes": 309221,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059",
+          "revisionId": "420AC0100000063_20270416_508AC0000000059",
+          "sha256": "280711b961ffcb2bf6c3957d18ff3c12ca6d0638d796d9a2cf9023099dc20bd0",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20270416_508AC0000000059"
+        },
+        "before": {
+          "bytes": 212259,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047",
+          "revisionId": "420AC0100000063_20250401_505AC0000000047",
+          "sha256": "60b6082411b938a7d249284f130f55654b41a36b7afda2eb18d4793a232cd64d",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/420AC0100000063_20250401_505AC0000000047"
+        },
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-070f99c76ecd507710cb4ffd",
+        "changeId": "added-221-閣法-41-1",
+        "dateLabel": "2027-04-16",
+        "history": {
+          "bytes": 14240,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063",
+          "sha256": "f40c1a62ed2bdbc2d6b16fb200f4d36def5e54cf2411e08099560164a8d97e8a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/420AC0100000063"
+        },
+        "oldArticleAbsent": true,
+        "revisionStatus": "UnEnforced",
+        "sourceScope": "original-adopted-promulgated exact component",
+        "sourceURLs": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22109041.htm|https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/1_866A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717059.htm",
+        "status": "adopted-operation-and-version-confirmed"
+      },
+      {
+        "after": {
+          "bytes": 1282932,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039",
+          "revisionId": "323AC0000000131_20260521_507AC0000000039",
+          "sha256": "dfd8e7e7152e38f7c01ef4aefd42fd22f0691332cec8a5193084c8889c092735",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039"
+        },
+        "before": {
+          "bytes": 1227996,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028",
+          "revisionId": "323AC0000000131_20250515_505AC0000000028",
+          "sha256": "d49c5513402d63ffb4c1fc7daa2450a9ac77cce7e816f484559df701170ad102",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028"
+        },
+        "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-123abd3ada25e187d41ec974",
+        "changeId": "217-kaku-30-secrecy",
+        "newInsertionCommandVerified": true,
+        "oldNumberOccupantSha256": "f9c3a9ee7d5de9d9f45ea979e10d61fd5c3c35b2e5a602e1a08ed0317cb210b1",
+        "status": "adopted-operation-and-version-confirmed"
+      }
+    ],
+    "recordsWithVerifiedComponentOrDisposition": 95
+  },
   "officialDocumentHashesRechecked": 84,
   "ownDocumentVersionAttempts": [
     {
