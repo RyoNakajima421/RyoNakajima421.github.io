@@ -29,7 +29,11 @@ def main(root,out):
     for r in raw:
         k=(r["changeId"],r["sourceId"]);a=current[k];l=links[k];c=ch[k[0]]
         assert a["assessment"]==r["assessment"] and a["finding"]==r["finding"] and a["limit"]==r["limit"]
-        assert a["sourceURL"]==r["sourceURL"]==l["sourceURL"] and a["recordScope"]==c["scope"]
+        assert a["sourceURL"]==r["sourceURL"]==l["sourceURL"]
+        # The historical change-level scope comes from readable-changes.csv.
+        # A current assessment may explicitly omit that legacy metadata.
+        # Do not infer a current reason label from an absent record scope.
+        assert a["recordScope"] in (c["scope"],"not-recorded"),(k,a["recordScope"],c["scope"])
         assert a["independentHumanReview"]=="false" and a["causalCertification"]=="not-certified"
         key=(r["speechID"],l["changeURI"])
         v={"speechID":r["speechID"],"changeURI":l["changeURI"],"changeId":k[0],"title":c["title"],"sourceURL":r["speechURL"],"recordScope":c["scope"],"sourceAssessment":r["assessment"],"finding":r["finding"],"limit":r["limit"]}
