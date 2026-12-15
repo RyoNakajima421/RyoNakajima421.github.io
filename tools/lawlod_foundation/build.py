@@ -66,7 +66,7 @@ for r in full:
     if r["sourceId"]=="C6-meti-20251107":
         receipt=BASE+"review/source-audit-2026-12-15/meti-final-receipt.json"
         basis+="; two preserved original copies verified; origin blocked"
-    a={"assessmentURI":str(N["assessment-"+sha(r["linkURI"].encode())[:24]]),"priorLinkURI":r["linkURI"],"changeId":k[0],"changeURI":l["changeURI"],"sourceId":k[1],"sourceURI":l["sourceURI"],"sourceURL":q["registeredSourceURL"] if q else r["sourceURL"],"assessment":assessment,"finding":tidy(finding),"limit":tidy(limit),"reviewBasis":basis,"locator":locator,"receipt":receipt,"recordScope":C[k[0]]["evidenceScope"],"independentHumanReview":"false","causalCertification":"not-certified"}
+    a={"assessmentURI":str(N["assessment-"+sha(r["linkURI"].encode())[:24]]),"priorLinkURI":r["linkURI"],"changeId":k[0],"changeURI":l["changeURI"],"sourceId":k[1],"sourceURI":l["sourceURI"],"sourceURL":q["registeredSourceURL"] if q else r["sourceURL"],"assessment":assessment,"finding":tidy(finding),"limit":tidy(limit),"reviewBasis":basis,"locator":locator,"receipt":receipt,"recordScope":(C[k[0]]["evidenceScope"] or "not-recorded"),"independentHumanReview":"false","causalCertification":"not-certified"}
     A.append(a);u=uri(a["assessmentURI"])
     G.add((u,RDF.type,N.CurrentReasonAssessment))
     for key,value in a.items():
@@ -112,7 +112,7 @@ dump(p/"article-index.json",{"edition":ED,"keyFormat":"targetLawId/article; e-Go
 for cid,r in R.items():
     u=uri(C[cid]["changeURI"])
     G.add((u,RDF.type,N.SelectedChange))
-    for k,v in {"changeId":cid,"title":r["title"],"recordScope":C[cid]["evidenceScope"],"amendmentDocumentLocator":r["article"],"reasonLimit":tidy(r["reasonLimit"]),"billId":C[cid]["billId"],"selectionCriterion":sel[cid]["primaryCriterion"]}.items():add(u,k,v)
+    for k,v in {"changeId":cid,"title":r["title"],"recordScope":(C[cid]["evidenceScope"] or "not-recorded"),"amendmentDocumentLocator":r["article"],"reasonLimit":tidy(r["reasonLimit"]),"billId":C[cid]["billId"],"selectionCriterion":sel[cid]["primaryCriterion"]}.items():add(u,k,v)
 # Explicit source-derived reference and version linkage, not equivalence to an
 # amended paragraph or an assertion that old examination answers remain valid.
 ext=S["external"];u=N["exam-civil-819"]
@@ -249,10 +249,20 @@ for f in out.rglob("*.html"):
 comparison='<section><h2>17/32と5/24は別の分析</h2>'+table(["分析","対象・分類","結果"],[["旧分析", "複数変更に共通する発言・文書32グループ。変更レコード全体の分類を比較。","17/32（53.1%）"],["資料単位再評価","国会の全文発言178リンクのうち重複を除いた167発言×変更組。複数変更に対応する24発言の資料単位評価。","5/24（20.8%）"]])+'<p>母集団・分類単位が異なるため改善率や時系列比較ではない。どちらも選定データの記述統計であり全法案への一般化不可。</p>'+link("../reuse-study/analysis.json","旧集計の再現記録")+' ／ '+link("../review/study/results.json","資料単位再評価の再現記録")+'</section>'
 # A concrete enquiry with same-source, distinct assessment and original
 # receipts. Select verified study examples from actual source data.
-teacher=[r for r in R.values() if r["changeId"] in ("217-kaku-9-class-size","217-kaku-9-management","217-kaku-9-working-hours","217-kaku-9-work-survey")]
-lesson='<section><h2>調査・授業の実例：同じ発言を四つの変更から読む</h2><p>教員の勤務環境をめぐる法案。2025年5月14日の'+link("https://kokkai.ndl.go.jp/txt/121705124X01320250514/2","高橋議員の発言")+'を起点に、何を説明して何を説明していないか区別します。</p>'
-for r in teacher:
-    cid=r["changeId"];lesson+='<article><h3>'+link(C[cid]["changeURI"],r["title"])+'</h3><p>'+h(tidy(r["reasonSummary"]))+'</p><p class="muted">'+h(tidy(r["reasonLimit"]))+'</p></article>'
+teacher=[a for a in A if a["changeId"].startswith("217-kaku-9-") and "121705124X01320250514/2" in a["sourceURL"]]
+if len({a["assessment"] for a in teacher})<2:
+    # Use an observed speech with mixed classifications, never a guessed match.
+    for row in qr["mixed-source"]["rows"]:
+        sid=row[0]
+        hit=[a for a in A if (uri(a["assessmentURI"]),N.speechID,Literal(sid)) in G]
+        if len({a["assessment"] for a in hit})>=2:
+            teacher=hit;break
+assert len({a["assessment"] for a in teacher})>=2
+lesson='<section><h2>同じ発言から、変更ごとに違う説明範囲を読む</h2><figure class="branch"><div class="source-box">'+link(teacher[0]["sourceURL"],"共通する一次資料（国会発言）")+'</div><div class="branches">'
+for a in teacher:
+    cid=a["changeId"];lesson+='<article><div class="arrow" aria-hidden="true">↓</div><h3>'+link(C[cid]["changeURI"],R[cid]["title"])+'</h3><strong>'+h(a["assessment"])+'</strong><p>'+h(a["finding"])+'</p><p class="muted">'+h(a["limit"])+'</p></article>'
+lesson+='</div><figcaption>同一発言への資料単位の判定を図示。変更全体の理由分類とは区別する。</figcaption></figure></section>'
+lesson+='<section><h2>調査・授業の実例：教員の勤務時間30時間の目標を調べる</h2><p>原案・採択修正案・公布法と提出者の説明を比較し、修正全体の趣旨と数値自体の理由を区別する。'+link("../cases.html","一次資料の調査例")+' ／ '+link("../reuse-study/lesson.html","30分の探究教材")+'</p>'
 lesson+='<h3>確認課題</h3><ol><li>同じ発言の対象となる変更を二つ以上選ぶ。</li><li>各変更について原文のどの箇所が理由を説明するか示す。</li><li>数値・時期の選択や政策効果の未確認点を一つ書く。</li></ol><p>解答の照合先：'+link("../review/study/index.html","実際の資料単位判定・分析")+'。人間による授業実施・学習効果測定は未実施。</p></section>'
 verified=[x for x in bridge if x["mappingStatus"]=="version-clause-difference-confirmed"]
 nverified=len({x["billId"] for x in verified})
@@ -265,10 +275,12 @@ summary='<p>法律の変更を、公式法令の条項と立法過程の理由�
 summary+='<section><h2>法令条項から逆引き</h2><p>代表'+str(nverified)+'法案・'+str(len(verified))+'条項対応行でe-Gov改正前後版の該当箇所の差を確認。法案修正に対応する成分のみで、法改正全体の理由認定ではありません。</p><label for="key">法令ID / 条番号（e-Gov Article Num）</label><input id="key" value="129AC0000000089/819"><button id="find">調べる</button><div id="lookup" role="status"></div>'+table(["法案","変更","条項キー","前版","後版","版施行日"],samples)+'</section>'
 summary+='<section><h2>受賞作品「司法試験問題LOD」と法令条項で接続</h2><p>2015年民法第29問・第3ステートメントに含まれる離婚時の親権者の論点を、改正前後の民法819条に結び付け、公布された令和6年法律第33号附則18条が同条各項の周知を明示することを原文で確認しました。周知規定と民法819条自体の変更を同一視しません。旧司法試験答案の再採点はしません。</p><p>'+link(ext["item"],"外部設問識別子")+' ／ '+link(ext["officialReference"]["url"],"公布法・附則18条")+' ／ '+link(ext["sourceURL"],"元の受賞作品")+'</p><p>実外部グラフ94,840トリプルとの識別子結合を再実行し、実データの横断SPARQLで1行の対応を確認しました。'+link("source-observations.json","実行記録・ハッシュ")+' ／ '+link("external-real-input.rq","外部入力用クエリ")+'</p></section>'
 summary+=comparison+lesson
-summary+='<section><h2>再利用の入口</h2><p>'+link("query.html","ブラウザ内SPARQLで実行")+' ／ '+link("article-bridge.csv","条項橋渡しCSV")+' ／ '+link("all-95-mapping-status.csv","95件の対応状況")+' ／ '+link("article-index.json","静的逆引きAPI (JSON)")+'</p><p>'+link("current-reason-assessments.csv","213理由リンクの現行判定CSV")+' ／ '+link("foundation.ttl","現行RDF")+' ／ '+link("foundation.jsonld","JSON-LD")+' ／ '+link("shapes.ttl","SHACL")+' ／ '+link("query-results.json","クエリの実行結果")+'</p><p>旧版の入力は再現性維持のため固定し、現行利用には上記の追加層を使用してください。</p></section><section><h2>確認主体・出典・ライセンス</h2><p>収集・整理・照合・実装にAI支援を利用。独立した第三者査読、作者本人による全95件の最終確認、実利用の効果は未確認。'+link("author-confirmation-template.csv","本人確認用95件一覧")+'。</p><p>LawLOD独自編集データ CC BY 4.0、独自コード MIT。司法試験問題LOD（'+h(ext["authors"])+'、'+h(ext["version"])+'）'+link(ext["license"],"CC BY 4.0")+'。原問題・正答・外部RDF全体は配布せず、独自の関係と出典のみ。'+link("../LICENSE-DATA.md","詳しい利用条件")+'。</p></section>'
+summary+='<section><h2>再利用の入口</h2><p>'+link("query.html","ブラウザ内SPARQLで実行")+' ／ '+link("article-bridge.csv","条項橋渡しCSV")+' ／ '+link("all-95-mapping-status.csv","95件の対応状況")+' ／ '+link("article-index.json","静的逆引きAPI (JSON)")+'</p><p>'+link("current-reason-assessments.csv","213理由リンクの現行判定CSV")+' ／ '+link("foundation.ttl","現行RDF")+' ／ '+link("foundation.jsonld","JSON-LD")+' ／ '+link("shapes.ttl","SHACL")+' ／ '+link("query-results.json","クエリの実行結果")+'</p><p>旧版の入力は再現性維持のため固定し、現行利用には上記の追加層を使用してください。</p></section><section><h2>確認主体・出典・ライセンス</h2><p>作者は作品の企画・改善方針の指示・公開と提出の判断を担当。資料収集・整理・照合・実装・テストにAI支援を利用。個々の本人確認は実施記録に基づき別に扱う。独立した第三者査読、作者本人による全95件の最終確認、実利用の効果は未確認。'+link("author-confirmation-template.csv","本人確認用95件一覧")+'。</p><p>LawLOD独自編集データ CC BY 4.0、独自コード MIT。司法試験問題LOD（'+h(ext["authors"])+'、'+h(ext["version"])+'）'+link(ext["license"],"CC BY 4.0")+'。原問題・正答・外部RDF全体は配布せず、独自の関係と出典のみ。'+link("../LICENSE-DATA.md","詳しい利用条件")+'。</p></section>'
 put("index.html",page("法令条項から立法過程をたどる",summary,"lookup.js"))
 # Front page foregrounds achievement; quality page labels historical layer.
-insert(out/"index.html",'<section><h2>法令の条項から変更理由を調べる</h2><p>法令ID・条項・改正前後の版から、選定した変更と国会発言を横断検索。司法試験問題LODとの法令条項による接続も実証しました。</p><p><a href="foundation/index.html">法令条項から調べる・研究結果を見る</a> ／ <a href="foundation/query.html">SPARQLで調べる</a></p></section>')
+front=out/"index.html";front_text=front.read_text(encoding="utf-8")
+front_feature='<section><h2>法令の条項から変更理由を調べる</h2><p>法令ID・条項・改正前後の版から、選定した変更と国会発言を横断検索。司法試験問題LODとの法令条項による接続も実証しました。</p><p><a href="foundation/index.html">法令条項から調べる・研究結果を見る</a> ／ <a href="foundation/query.html">SPARQLで調べる</a></p></section>'
+front.write_text(front_text.replace("</h1>","</h1>"+front_feature,1),encoding="utf-8")
 insert(out/"quality.html",'<section><h2>現行の資料単位判定・条項対応</h2><p>歴史的な集計・旧分類は再現用に固定。現行利用には213理由リンクの資料単位判定と95変更の条項対応表を使ってください。<a href="foundation/index.html">現行データと集計条件</a>。本人による最終確認は未記録。</p></section>')
 insert(out/"data.html",'<section><h2>現行版：法令条項・理由の横断利用</h2><p><a href="foundation/article-index.json">静的逆引きJSON</a> ／ <a href="foundation/article-bridge.csv">条項CSV</a> ／ <a href="foundation/current-reason-assessments.csv">現行判定CSV</a> ／ <a href="foundation/foundation.ttl">RDF</a> ／ <a href="foundation/query.html">クエリ実行</a></p></section>')
 # Re-label conflicting display in cases page with exact interpretation.
@@ -276,7 +288,7 @@ f=out/"cases.html";s=f.read_text(encoding="utf-8")
 s=s.replace("同じ発言・資料が複数の変更に対応する32グループを抽出し、17グループで理由分類が混在することを確認しました。","旧分析では、同じ発言・資料に複数変更が対応する32グループ中17で変更レコード全体の分類が混在しました。全文発言の資料単位判定（24発言中5）とは対象と分類が異なります。")
 f.write_text(s,encoding="utf-8")
 # CSS uses the existing public information design. All scripts local.
-put("foundation.css","article{border:1px solid #ccd5db;padding:12px 16px;margin:10px 0;border-radius:6px}input,textarea,select{max-width:100%;font:inherit;padding:8px}textarea{width:100%;box-sizing:border-box}button{font:inherit;padding:8px 12px;margin:5px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{padding:8px;border:1px solid #ccd5db;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3f6}.result{padding:10px 0;overflow-wrap:anywhere}.muted{color:#4c5660}\n")
+put("foundation.css",".source-box{border:2px solid #415b73;padding:14px;text-align:center;border-radius:6px;background:#edf3f6}.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.branch{margin:1em 0}.arrow{text-align:center;font-size:1.4em;color:#415b73}article{border:1px solid #ccd5db;padding:12px 16px;margin:10px 0;border-radius:6px}input,textarea,select{max-width:100%;font:inherit;padding:8px}textarea{width:100%;box-sizing:border-box}button{font:inherit;padding:8px 12px;margin:5px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{padding:8px;border:1px solid #ccd5db;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3f6}.result{padding:10px 0;overflow-wrap:anywhere}.muted{color:#4c5660}\n")
 put("lookup.js",'''const q=document.getElementById("key"),box=document.getElementById("lookup");let data;
 async function search(){try{if(!data){const r=await fetch("article-index.json",{credentials:"omit"});if(!r.ok)throw Error("HTTP "+r.status);data=await r.json()}box.replaceChildren();const v=q.value.trim(),rows=data.entries[v]||[];if(!rows.length){box.textContent="対応行なし。全95件の対応状況表を参照してください。";return}for(const x of rows){const d=document.createElement("article"),a=document.createElement("a");a.href=x.changeURI;a.textContent=x.title;d.append(a);const p=document.createElement("p");p.textContent=x.relation+" / "+x.mappingStatus+" / "+(x.revisionBefore||"前版未確認")+" → "+(x.revisionAfter||"後版未確認");d.append(p);for(const r of x.reasons){const p=document.createElement("p"),l=document.createElement("a");l.href=r.sourceURL;l.rel="noreferrer";l.textContent=r.assessment+" — "+r.sourceId;p.append(l,document.createTextNode(" "+r.finding+"（限界："+r.limit+"）"));d.append(p)}box.append(d)}}catch(e){box.textContent=String(e)}}document.getElementById("find").addEventListener("click",search);q.addEventListener("keydown",e=>{if(e.key==="Enter")search()});search();''')
 labels={"reverse":"法令条項から理由を逆引き","mixed-source":"同じ発言の説明範囲の混在","source-scope":"変更全体と資料単位判定の比較","multiple-reasons":"複数資料で説明された変更","external":"司法試験LODとの条項接続","unknown":"未確認・背景・一括説明"}
