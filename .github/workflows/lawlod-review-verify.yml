@@ -20,10 +20,13 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin 3a41e2bc8dd449ab654f3178139c9f16178b36e7
           git fetch --no-tags --depth=1 origin 518c7cda4bf64e0947ece0cc83613e2a82187bb0
+          git fetch --no-tags --depth=1 origin f70872cce727d49475c0aab12e25d03dfd816bbb
       - name: Verify pinned public edition and supplementary audit
         run: python3 lawlod-review/verify_review.py
       - name: Verify V9 submission claims against the immutable release
         run: python3 lawlod-review/verify_submission_v9.py
+      - name: Verify the current submission pin and V10 evidence when present
+        run: python3 lawlod-review/verify_current_submission.py
       - name: Test evaluation scorer without any participant records
         run: |
           python3 lawlod-review/score_evaluation.py --self-test

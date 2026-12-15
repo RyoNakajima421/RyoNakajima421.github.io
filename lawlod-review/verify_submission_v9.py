@@ -31,7 +31,7 @@ for key,val in {"selectedChanges":95,"bridgeRows":235,"reasonLinks":213,"records
 assert a["officialDocumentHashesRechecked"]==84 and a["sourceTriplets"]==95
 assert len(a["finalResidualCoverage"]["continuityStillUnresolved"])==3
 assert a["finalResidualCoverage"]["allComponentsFullyCertified"] is False
-draft=(ROOT/"lawlod-review/submission-final-draft-2026-12-15.md").read_text(encoding="utf-8")
+draft=subprocess.check_output(["git","show","f70872cce727d49475c0aab12e25d03dfd816bbb:lawlod-review/submission-final-draft-2026-12-15.md"],cwd=ROOT).decode("utf-8")
 for required in (V9,MANIFEST,ZIP,r["edition"],"235行","128行・88変更・24法案","18行・14変更・8法案","25行","24,857ファイル","49453965720","本人確認0件"):
     assert required in draft,required
 print("PASS fixed V9 evidence, 95 dispositions, 235 bridge rows, 213 reasons; human review 0; complete component certification false")

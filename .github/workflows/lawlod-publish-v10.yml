@@ -1,0 +1,148 @@
+name: Install and publish verified LawLOD V10
+on:
+  workflow_run:
+    workflows: ["Verify LawLOD V10 exact continuity replay candidate"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      candidate_run:
+        description: Successful main-branch V10 candidate run ID
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-user-pages
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: write
+    outputs:
+      commit: ${{ steps.install.outputs.commit }}
+      manifest: ${{ steps.install.outputs.manifest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: refs/heads/main
+      - name: Verify successful exact candidate and extract verified archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE_RUN: ${{ github.event.workflow_run.id || inputs.candidate_run }}
+        run: |
+          set -euo pipefail
+          [[ "$CANDIDATE_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CANDIDATE_RUN" > "$RUNNER_TEMP/candidate.json"
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          x=json.loads((Path(os.environ["RUNNER_TEMP"])/"candidate.json").read_bytes())
+          assert x["conclusion"]=="success" and x["head_branch"]=="main"
+          assert x["head_repository"]["full_name"]==os.environ["GITHUB_REPOSITORY"]
+          assert x["path"].split("@")[0]==".github/workflows/lawlod-continuity-replay-v10.yml"
+          PY
+          source_sha=$(python3 -c 'import json,os;print(json.load(open(os.environ["RUNNER_TEMP"]+"/candidate.json"))["head_sha"])')
+          git fetch --no-tags --depth=1 origin "$source_sha"
+          test "$(git rev-parse "$source_sha:tools/lawlod_continuity/continuity_replay_v10.py")" = "$(git rev-parse HEAD:tools/lawlod_continuity/continuity_replay_v10.py)"
+          test "$(sha256sum lawlod/publication-manifest.json | cut -d' ' -f1)" = "95618ff01eda0262636497c32cefc76396e8e7944263a994f87556efad001548"
+          gh run download "$CANDIDATE_RUN" --name lawlod-v10-verified-candidate --dir "$RUNNER_TEMP/candidate"
+          mkdir -p "$RUNNER_TEMP/site/lawlod"
+          cp .nojekyll index.html "$RUNNER_TEMP/site/"
+          python3 - <<'PY'
+          import json,os,shutil,zipfile,hashlib
+          from pathlib import Path
+          temp=Path(os.environ["RUNNER_TEMP"]); c=temp/"candidate"; p=temp/"site/lawlod"
+          m=json.loads((c/"publication-manifest.json").read_bytes()); old=json.loads(Path("lawlod/publication-manifest.json").read_bytes())
+          assert m["previousManifestSha256"]=="95618ff01eda0262636497c32cefc76396e8e7944263a994f87556efad001548"
+          assert set(old["files"])<=set(m["files"])
+          for n in ("changes.csv","links.csv","bills.csv","bill_links.csv","law-amendment-linked.ttl","law-amendment-linked.jsonld","reference-graph.nt","review/study/results.json","reuse-study/analysis.json","foundation/current-reason-assessments.csv"):
+              assert m["files"][n]==old["files"][n],n
+          with zipfile.ZipFile(c/"LawLOD_PUBLIC.zip") as z:
+              names=z.namelist();assert len(names)==len(set(names)) and set(names)==set(m["files"])|{"publication-manifest.json"}
+              assert z.read("publication-manifest.json")== (c/"publication-manifest.json").read_bytes()
+              for n in names:
+                  t=p/n;assert t.resolve().is_relative_to(p.resolve()) and not n.startswith("/")
+                  if n in m["files"]:
+                      assert z.getinfo(n).file_size==m["files"][n]["bytes"]
+                  t.parent.mkdir(parents=True,exist_ok=True);t.write_bytes(z.read(n))
+          shutil.copy2(c/"LawLOD_PUBLIC.zip",p/"LawLOD_PUBLIC.zip")
+          for n in ("foundation/results.json","foundation/expanded-source-audit.json","foundation/row-audit-v10.csv"):
+              assert (p/n).read_bytes()==(c/n).read_bytes()
+          PY
+      - name: Revalidate full archive and strict release gate
+        run: |
+          python3 -m pip install rdflib==7.5.0 beautifulsoup4==4.14.3 pyshacl==0.31.0
+          python3 -B "$RUNNER_TEMP/site/lawlod/verify_release.py"
+          python3 -B lawlod-review/verify_current_submission.py "$RUNNER_TEMP/site/lawlod"
+          PYTHONPATH=tools/lawlod_ui python3 - <<'PY'
+          import os
+          from pathlib import Path
+          from finalize import verify
+          from rdflib import Graph
+          from pyshacl import validate
+          p=Path(os.environ["RUNNER_TEMP"])/"site/lawlod";verify(p)
+          f=p/"foundation";g=Graph().parse(f/"foundation.ttl")
+          assert set(g)==set(Graph().parse(f/"foundation.jsonld",format="json-ld"))
+          assert validate(g,shacl_graph=Graph().parse(f/"shapes.ttl"),advanced=True)[0]
+          PY
+      - name: Install V10 and sync submission pin in one fast-forward push
+        id: install
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          cp -a "$RUNNER_TEMP/site/lawlod/." lawlod/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- lawlod
+          git commit -m 'Install verified LawLOD V10 exact continuity replay'
+          release_commit=$(git rev-parse HEAD)
+          python3 -B lawlod-review/update_submission_v10.py "$release_commit" "$GITHUB_RUN_ID"
+          git add -- lawlod-review/submission-final-draft-2026-12-15.md
+          git commit -m 'Pin submission to verified V10 release'
+          git push origin HEAD:main
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "manifest=$(sha256sum lawlod/publication-manifest.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    needs: stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ needs.stage.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment
+      - name: Verify actual anonymous publication and all archived files
+        run: |
+          python3 -m pip install rdflib==7.5.0 beautifulsoup4==4.14.3
+          test "$(sha256sum lawlod/publication-manifest.json | cut -d' ' -f1)" = "${{ needs.stage.outputs.manifest }}"
+          python3 -B tools/lawlod_ui/finalize.py live lawlod
+          python3 -B lawlod-review/verify_current_submission.py
+          python3 - <<'PY'
+          import json,hashlib,urllib.request
+          from pathlib import Path
+          p=Path("lawlod");m=json.loads((p/"publication-manifest.json").read_bytes())
+          for n in ("foundation/index.html","foundation/article-bridge.csv","foundation/article-index.json","foundation/foundation.ttl","foundation/foundation.jsonld","foundation/results.json","foundation/expanded-source-audit.json","foundation/row-audit-v10.csv"):
+              with urllib.request.urlopen(urllib.request.Request(m["baseUrl"]+n,headers={"Cache-Control":"no-cache","User-Agent":"LawLOD public verification/1.0"}),timeout=45) as f:
+                  assert f.status==200 and hashlib.sha256(f.read()).hexdigest()==m["files"][n]["sha256"],n
+          print("V10_CONTINUITY_LIVE_OK",m["edition"],hashlib.sha256((p/"publication-manifest.json").read_bytes()).hexdigest(),hashlib.sha256((p/"LawLOD_PUBLIC.zip").read_bytes()).hexdigest(),len(m["files"]))
+          PY
