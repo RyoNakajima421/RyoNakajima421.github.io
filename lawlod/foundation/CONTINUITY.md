@@ -9,3 +9,5 @@ document-position-cross-source-confirmed は公布文書位置のe-Gov本文断�
 source-observations.json と continuity-source-receipts.json が現行の来歴。
 build.py/probe.py は旧 Foundation 版の再現用。現行の構築コードは continuity-build.py。
 作者本人の確認は未記録。独立査読は認定しない。受賞判例LODの利用可否と限定再利用の有無は external-continuity-results.json を参照。
+
+最終版の official-document-position-confirmed は衆議院公布法の文書内位置、又は採択修正・公布法の明示指示の確認。e-Gov版IDと被改正法の連続性の確認ではない。final-refinement.py が最終版構築コード。受賞判例RDFの819条2項への実参照を選択。

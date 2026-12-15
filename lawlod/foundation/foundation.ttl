@@ -3734,9 +3734,13 @@ ns1:bridge-0b0e5c83823971b73a74392c a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-0c25cbd6c33b4d5d0ea9d7e4 a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/law/507AC0000000013>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20250401_506AC0000000046>,
+        <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013>,
+        <https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026>,
+        <https://laws.e-gov.go.jp/law/507AC0000000013>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE0CA.htm> ;
+    ns1:afterClauseSha256 "98e8954b6c046f3ec8ca14a73b6b725be221ef878e2227e4c740a1f209246e89" ;
     ns1:after_article "41_16_2" ;
     ns1:after_paragraph "2" ;
     ns1:amendingLawId "507AC0000000013" ;
@@ -3745,17 +3749,20 @@ ns1:bridge-0c25cbd6c33b4d5d0ea9d7e4 a ns1:ArticleBridge ;
     ns1:article "41_16_2" ;
     ns1:articleKey "332AC0000000026/41_16_2" ;
     ns1:billId "217-閣法-1" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm" ;
+    ns1:bill_version_after "採択修正により租税特別措置法第41条の16の2第2項" ;
+    ns1:bill_version_before "原案に当該新設成分なし" ;
     ns1:changeId "217-kaku-1-year-end" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-year-end> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "candidate" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
+    ns1:effectiveDate "2025-12-01" ;
+    ns1:limit "新設の当該成分の確認。選定変更全体の因果や適用実務は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "2" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "原案の既存追加指示、採択修正の新設指示、公布法の新設指示、改正前の不存在、導入法令版の対象項を確認。" ;
+    ns1:relation "direct-amendment-component" ;
+    ns1:revisionAfter "332AC0000000026_20251201_507AC0000000013" ;
+    ns1:revisionBefore "332AC0000000026_20250401_506AC0000000046" ;
     ns1:targetLawId "332AC0000000026" .
 
 ns1:bridge-0cbb3edc7b86f633a4e7e6a3 a ns1:ArticleBridge ;
@@ -4730,13 +4737,14 @@ ns1:bridge-717beb0079997e88a756413d a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-71d9f47efb00e6401312597f a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20250401_506AC0000000046>,
+        <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013>,
         <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026>,
         <https://laws.e-gov.go.jp/law/507AC0000000013>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE0CA.htm> ;
-    ns1:afterClauseSha256 "68e87af152d665b98e27ec33e005d43767c1fea2ce05ad771ee0a72732b2f983" ;
+    ns1:afterClauseSha256 "dbde393554f426b00d64489288902ff92febc04bcf377c829069763303ec440e" ;
     ns1:after_article "41_16_2" ;
     ns1:after_paragraph "1" ;
     ns1:amendingLawId "507AC0000000013" ;
@@ -4744,23 +4752,21 @@ ns1:bridge-71d9f47efb00e6401312597f a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-1-G001|217-閣法-1-G002" ;
     ns1:article "41_16_2" ;
     ns1:articleKey "332AC0000000026/41_16_2" ;
-    ns1:before_article "41_16_2" ;
-    ns1:before_paragraph "1" ;
     ns1:billId "217-閣法-1" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm" ;
+    ns1:bill_version_after "採択修正により租税特別措置法第41条の16の2第1項" ;
+    ns1:bill_version_before "原案に当該新設成分なし" ;
     ns1:changeId "217-kaku-1-basic-deduction" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-basic-deduction> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2025-12-01" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
+    ns1:limit "新設の当該成分の確認。選定変更全体の因果や適用実務は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "1" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "原案の既存追加指示、採択修正の新設指示、公布法の新設指示、改正前の不存在、導入法令版の対象項を確認。" ;
+    ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "332AC0000000026_20251201_507AC0000000013" ;
-    ns1:revisionBefore "332AC0000000026_20251121_507AC0000000013" ;
+    ns1:revisionBefore "332AC0000000026_20250401_506AC0000000046" ;
     ns1:targetLawId "332AC0000000026" .
 
 ns1:bridge-7abee0ece0846f886d7f62e1 a ns1:ArticleBridge ;
@@ -4783,13 +4789,14 @@ ns1:bridge-7abee0ece0846f886d7f62e1 a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-7cb1109b99144eb84dad006e a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20250401_506AC0000000046>,
+        <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013>,
         <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026>,
         <https://laws.e-gov.go.jp/law/507AC0000000013>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE0CA.htm> ;
-    ns1:afterClauseSha256 "66423bd5227f79beb7ac9d33627df971506b020566b149ff90735138de7aad03" ;
+    ns1:afterClauseSha256 "6b73128c1e4256caf42397b57187bc358b3e570276ae18323332a35c60753a48" ;
     ns1:after_article "41_16_2" ;
     ns1:after_paragraph "3" ;
     ns1:amendingLawId "507AC0000000013" ;
@@ -4797,23 +4804,21 @@ ns1:bridge-7cb1109b99144eb84dad006e a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-1-G001|217-閣法-1-G003|217-閣法-1-G007|217-閣法-1-G009" ;
     ns1:article "41_16_2" ;
     ns1:articleKey "332AC0000000026/41_16_2" ;
-    ns1:before_article "41_16_2" ;
-    ns1:before_paragraph "3" ;
     ns1:billId "217-閣法-1" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm" ;
+    ns1:bill_version_after "採択修正により租税特別措置法第41条の16の2第3項" ;
+    ns1:bill_version_before "原案に当該新設成分なし" ;
     ns1:changeId "217-kaku-1-pension-withholding" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-pension-withholding> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2025-12-01" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
+    ns1:limit "新設の当該成分の確認。選定変更全体の因果や適用実務は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "3" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "原案の既存追加指示、採択修正の新設指示、公布法の新設指示、改正前の不存在、導入法令版の対象項を確認。" ;
+    ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "332AC0000000026_20251201_507AC0000000013" ;
-    ns1:revisionBefore "332AC0000000026_20251121_507AC0000000013" ;
+    ns1:revisionBefore "332AC0000000026_20250401_506AC0000000046" ;
     ns1:targetLawId "332AC0000000026" .
 
 ns1:bridge-7e37a64f3340b057ab6906e1 a ns1:ArticleBridge ;
@@ -5837,13 +5842,14 @@ ns1:bridge-fa719fcfba707dad86f1f1ac a ns1:ArticleBridge ;
     ns1:relation "amendment-document-locator" .
 
 ns1:bridge-fb11079064d5723916dc4355 a ns1:ArticleBridge ;
-    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013>,
+    dcterms:source <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20250401_506AC0000000046>,
+        <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251121_507AC0000000013>,
         <https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20251201_507AC0000000013>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/332AC0000000026>,
         <https://laws.e-gov.go.jp/law/507AC0000000013>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE0CA.htm> ;
-    ns1:afterClauseSha256 "8d38c5fd799f655c14e76d6afdbe781e144e324e89d8df9c5128bf3a2c58e268" ;
+    ns1:afterClauseSha256 "baa85f4078f7f39874f4fc7f6fd352047d8ef11081ddf3ae9228d40b084daaeb" ;
     ns1:after_article "41_16_2" ;
     ns1:after_paragraph "4" ;
     ns1:amendingLawId "507AC0000000013" ;
@@ -5851,23 +5857,21 @@ ns1:bridge-fb11079064d5723916dc4355 a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-1-G001|217-閣法-1-G003|217-閣法-1-G007|217-閣法-1-G009" ;
     ns1:article "41_16_2" ;
     ns1:articleKey "332AC0000000026/41_16_2" ;
-    ns1:before_article "41_16_2" ;
-    ns1:before_paragraph "4" ;
     ns1:billId "217-閣法-1" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/15_902.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709001.htm" ;
+    ns1:bill_version_after "採択修正により租税特別措置法第41条の16の2第4項" ;
+    ns1:bill_version_before "原案に当該新設成分なし" ;
     ns1:changeId "217-kaku-1-pension-withholding" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-pension-withholding> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2025-12-01" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
+    ns1:limit "新設の当該成分の確認。選定変更全体の因果や適用実務は認定しない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "4" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "原案の既存追加指示、採択修正の新設指示、公布法の新設指示、改正前の不存在、導入法令版の対象項を確認。" ;
+    ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "332AC0000000026_20251201_507AC0000000013" ;
-    ns1:revisionBefore "332AC0000000026_20251121_507AC0000000013" ;
+    ns1:revisionBefore "332AC0000000026_20250401_506AC0000000046" ;
     ns1:targetLawId "332AC0000000026" .
 
 ns1:court-90204 a ns1:OfficialJudgmentReference ;
@@ -5875,7 +5879,7 @@ ns1:court-90204 a ns1:OfficialJudgmentReference ;
     dcterms:source <https://idea.linkdata.org/idea/idea1s4030i> ;
     ns1:articleKey "129AC0000000089/819" ;
     ns1:awardCaseResource <http://ds.rois.ac.jp/caselaw/resource/D090204> ;
-    ns1:awardEvidenceObject <http://lod4all.net/law/resource/129AC0000000089_819_6> ;
+    ns1:awardEvidenceObject <http://lod4all.net/law/resource/129AC0000000089_819_2> ;
     ns1:awardEvidencePredicate ns2:reflaw ;
     ns1:decisionDate "2021-02-17" ;
     ns1:historicalParagraph "2" ;
@@ -6897,18 +6901,18 @@ ns1:doc-5b6f1d0ae428dd2e540588e3 a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-9-G016" ;
     ns1:articleKey "507AC0000000068/supp/4" ;
     ns1:billId "217-閣法-9" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm" ;
+    ns1:bill_version_after "採択修正後・公布法附則第4条" ;
+    ns1:bill_version_before "原案に当該新設規定なし" ;
     ns1:changeId "217-kaku-9-class-size" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-class-size> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "bill-operation-confirmed" ;
     ns1:document_article "4" ;
     ns1:document_law_id "507AC0000000068" ;
     ns1:document_section "supp" ;
-    ns1:limit "変更レコードの全構成要素や法案修正との完全一致を証明するものではない。" ;
-    ns1:mappingStatus "document-position-candidate" ;
-    ns1:proof_scope "公布法の文書内の位置とe-Gov本文断片の一致。被改正法の同一条項の履歴とは別。" ;
+    ns1:limit "改正法自身の附則の国会修正。被改正法の条項の改正を意味しない。" ;
+    ns1:mappingStatus "official-document-position-confirmed" ;
+    ns1:proof_scope "原案の位置・採択修正の新設又は移動指示・公布法の条項と特徴的文言を照合。施行法の同一性とは別。" ;
     ns1:relation "amendment-law-document-position" .
 
 ns1:doc-5ce35091e4d45a8d226fb101 a ns1:ArticleBridge ;
@@ -7253,18 +7257,18 @@ ns1:doc-7984d121aa5b128294b78c86 a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-9-G015" ;
     ns1:articleKey "507AC0000000068/supp/3" ;
     ns1:billId "217-閣法-9" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm" ;
+    ns1:bill_version_after "採択修正後・公布法附則第3条" ;
+    ns1:bill_version_before "原案に当該新設規定なし" ;
     ns1:changeId "217-kaku-9-working-hours" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-working-hours> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "bill-operation-confirmed" ;
     ns1:document_article "3" ;
     ns1:document_law_id "507AC0000000068" ;
     ns1:document_section "supp" ;
-    ns1:limit "変更レコードの全構成要素や法案修正との完全一致を証明するものではない。" ;
-    ns1:mappingStatus "document-position-candidate" ;
-    ns1:proof_scope "公布法の文書内の位置とe-Gov本文断片の一致。被改正法の同一条項の履歴とは別。" ;
+    ns1:limit "改正法自身の附則の国会修正。被改正法の条項の改正を意味しない。" ;
+    ns1:mappingStatus "official-document-position-confirmed" ;
+    ns1:proof_scope "原案の位置・採択修正の新設又は移動指示・公布法の条項と特徴的文言を照合。施行法の同一性とは別。" ;
     ns1:relation "amendment-law-document-position" .
 
 ns1:doc-7ab29600a96fc010153592cb a ns1:ArticleBridge ;
@@ -7431,18 +7435,18 @@ ns1:doc-8891e56cb3d98956461c9fd8 a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-9-G018" ;
     ns1:articleKey "507AC0000000068/supp/5" ;
     ns1:billId "217-閣法-9" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm" ;
+    ns1:bill_version_after "採択修正後・公布法附則第5条" ;
+    ns1:bill_version_before "原案に当該新設規定なし" ;
     ns1:changeId "217-kaku-9-management" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-management> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "bill-operation-confirmed" ;
     ns1:document_article "5" ;
     ns1:document_law_id "507AC0000000068" ;
     ns1:document_section "supp" ;
-    ns1:limit "変更レコードの全構成要素や法案修正との完全一致を証明するものではない。" ;
-    ns1:mappingStatus "document-position-candidate" ;
-    ns1:proof_scope "公布法の文書内の位置とe-Gov本文断片の一致。被改正法の同一条項の履歴とは別。" ;
+    ns1:limit "改正法自身の附則の国会修正。被改正法の条項の改正を意味しない。" ;
+    ns1:mappingStatus "official-document-position-confirmed" ;
+    ns1:proof_scope "原案の位置・採択修正の新設又は移動指示・公布法の条項と特徴的文言を照合。施行法の同一性とは別。" ;
     ns1:relation "amendment-law-document-position" .
 
 ns1:doc-88d76c3f0ceeeb55b7e0d669 a ns1:ArticleBridge ;
@@ -7588,18 +7592,18 @@ ns1:doc-9aed1bdd09981403f51820bd a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-9-G012" ;
     ns1:articleKey "507AC0000000068/supp/6" ;
     ns1:billId "217-閣法-9" ;
-    ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/6_79EA.htm|https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm" ;
-    ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709009.htm" ;
+    ns1:bill_version_after "採択修正後・公布法附則第6条" ;
+    ns1:bill_version_before "原案附則第3条" ;
     ns1:changeId "217-kaku-9-work-survey" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-work-survey> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "move-and-rewrite" ;
+    ns1:continuity_status "bill-operation-confirmed" ;
     ns1:document_article "6" ;
     ns1:document_law_id "507AC0000000068" ;
     ns1:document_section "supp" ;
-    ns1:limit "変更レコードの全構成要素や法案修正との完全一致を証明するものではない。" ;
-    ns1:mappingStatus "document-position-candidate" ;
-    ns1:proof_scope "公布法の文書内の位置とe-Gov本文断片の一致。被改正法の同一条項の履歴とは別。" ;
+    ns1:limit "改正法自身の附則の国会修正。被改正法の条項の改正を意味しない。" ;
+    ns1:mappingStatus "official-document-position-confirmed" ;
+    ns1:proof_scope "原案の位置・採択修正の新設又は移動指示・公布法の条項と特徴的文言を照合。施行法の同一性とは別。" ;
     ns1:relation "amendment-law-document-position" .
 
 ns1:doc-9e2b3dab5d9ffea21fdec87a a ns1:ArticleBridge ;

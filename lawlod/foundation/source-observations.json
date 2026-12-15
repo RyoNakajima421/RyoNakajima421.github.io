@@ -1,6 +1,6 @@
 {
   "currentContinuityReceipts": "continuity-source-receipts.json",
-  "edition": "R6.11-public-projection-6-continuity",
+  "edition": "R6.11-public-projection-7-final-continuity",
   "external": {
     "access": {
       "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing": {
@@ -41,9 +41,9 @@
     "awardIdentityEdge": [
       "http://ds.rois.ac.jp/caselaw/resource/D090204",
       "http://ds.rois.ac.jp/caselaw/property/reflaw",
-      "http://lod4all.net/law/resource/129AC0000000089_819_6"
+      "http://lod4all.net/law/resource/129AC0000000089_819_2"
     ],
-    "awardIdentityScope": "case identifier and official document URI or cited article IRI; independent PDF verifies exact paragraph",
+    "awardIdentityScope": "actual award RDF reference to Civil Code Article 819 paragraph 2; the official court PDF independently confirms that exact paragraph",
     "awardOriginalEdition": {
       "archiveBytes": 191776687,
       "authors": "西野文人・佐藤健",

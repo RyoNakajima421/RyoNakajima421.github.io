@@ -1,15 +1,16 @@
 {
   "awardJudgmentDatasetJoinVerified": true,
-  "baseManifest": "95eb0d282e032397e8679b8efa8e7a80837df55ab3da21b65d28def87331f69a",
-  "billOperationConfirmedRows": 0,
+  "baseManifest": "a3a6b6569a4c15999c374f03041433dd455d619c719b6f2a3137c8d73978f747",
+  "billOperationConfirmedRows": 4,
   "bridgeRows": 229,
-  "currentGraphTriples": 9078,
-  "documentPositionBills": 0,
-  "documentPositionChanges": 0,
-  "documentPositionRows": 0,
+  "currentGraphTriples": 9082,
+  "documentPositionBills": 1,
+  "documentPositionChanges": 4,
+  "documentPositionRows": 4,
+  "documentPositionScope": "official promulgated document position; not target-law version identity",
   "documentSourcesRetrieved": 84,
   "documentSourcesTargeted": 84,
-  "edition": "R6.11-public-projection-6-continuity",
+  "edition": "R6.11-public-projection-7-final-continuity",
   "explicitReferenceRows": 1,
   "externalRealJoinRows": 1,
   "historicalRecordMixed": [
@@ -25,6 +26,7 @@
   ],
   "negativeSHACLTest": true,
   "officialJudgmentJoinVerified": true,
+  "officialSourceTripletsRetrieved": 95,
   "queryRows": {
     "continuity": 1,
     "external": 1,
@@ -41,7 +43,7 @@
     5,
     24
   ],
-  "strictDirectBills": 2,
-  "strictDirectChanges": 2,
-  "strictDirectRows": 2
+  "strictDirectBills": 3,
+  "strictDirectChanges": 5,
+  "strictDirectRows": 6
 }
