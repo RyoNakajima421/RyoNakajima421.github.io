@@ -1,54 +1,54 @@
-# LODチャレンジ2026 応募用最終原稿・本人確認票
+# LODチャレンジ2026 応募用最終原稿（Foundation版）
 
-## 応募作品名
+## 応募作品名・部門
 法律のこの一文は、なぜ変わった？ ― 立法過程LOD（LawLOD）
+データ作成部門
 
-## 部門・公開先
-データ作成部門（作品の中心は構造化データ）。作品URL: https://ryonakajima421.github.io/lawlod/
-配布ZIP: https://ryonakajima421.github.io/lawlod/LawLOD_PUBLIC.zip
-独自編集データ: CC BY 4.0、独自コード: MIT。第三者資料はリンク先の権利条件に従い、原文・原RDFの再許諾をしない。
-再利用元として申告する作品: 司法試験問題LOD https://idea.linkdata.org/idea/idea1s4574i （識別子の実データ照合・参照関係。元の設問・正答・原RDFは配布しない）。他の外部LODや公式資料は参照先・来歴を配布物に記載。応募作品該当性は本人がフォームにて最終確認。
+作品URL: https://ryonakajima421.github.io/lawlod/
+公開ZIP: https://ryonakajima421.github.io/lawlod/LawLOD_PUBLIC.zip
 
 ## 作品説明（フォーム転記用）
-法令本文や国会会議録は公開されている一方、法案の個々の変更がどの資料でどのように説明されたかを横断的に調べるには、多数の資料を照合する必要があります。本作品は選定した95変更と原案・採択修正案・公布法・理由資料を、識別子とRDFで関連付けます。変更全体の分類と資料ごとの説明範囲を区別し、理由が確認できない場合もその限界を明記します。
+法令や国会会議録は公開されていますが、法律案の個々の変更がどのような理由で説明されたかを調べるには、多数の資料を照合する必要があります。LawLODは257成立法案から選定した95変更と、原案・採択修正案・公布法・理由資料を識別子でつなぐ立法過程のLinked Open Dataです。
 
-213理由リンクの追加判定のうち178リンクは国会発言全文をAI支援で確認しました。重複を除く167発言×変更組では、複数変更を説明する24発言のうち5発言で説明範囲が混在しました。したがって、一つの修正趣旨説明を関連する全変更の個別理由として扱うと誤解を招き得ます。この知見を再現するCSV、RDF、SPARQL、分析コードを公開しています。さらに、司法試験問題LODの実データを用いた設問識別子の照合と、e-Gov法令の改正版との接続例を提供します。旧設問の正答を再認定するものではありません。
+独自性は、変更と理由資料を結ぶだけでなく、同じ資料が各変更をどこまで説明できるかを構造化した点です。213理由リンクのうち178リンクは国会発言全文をAI支援で確認し、重複を除いた167発言×変更組を分析した結果、複数変更に対応する24発言のうち5発言で資料単位の説明範囲が混在しました。一つの発言を関連するすべての変更の個別理由として扱うと誤解を招き得ることを示しています。
 
-公開データだけで主・構造グラフを再生成でき、実際の第222回国会資料から成立法案台帳1件を追加し、257法案・8,213識別子の公開版を作成しました。既存8,212識別子・参照グラフ・固定版の研究結果を保持し、匿名取得した配布物の全24,815ファイルを検証しました。独立した第三者による利用・人間査読・教育効果は未確認であり、選定変更の結果を全法案へ一般化しません。
+さらに、法令ID・条項・法令版を介して変更と理由資料を逆引きできるデータ基盤へ拡張しました。全95変更の対応状況を明示し、代表7法案の14直接改正候補行でe-Gov改正版の条項差を実測確認しました。6参照条項行で改正版の差を確認し、直接改正、明示参照、候補、未確認を区別しています。
 
-## 補足説明：審査員が最短で確認する順番
-1. https://ryonakajima421.github.io/lawlod/cases.html — 具体的な変更と出典。
-2. https://ryonakajima421.github.io/lawlod/review/study/index.html — 同一発言の説明範囲の違いと再現コード。
-3. https://ryonakajima421.github.io/lawlod/research-v3/exam-study.html — 外部LODとの実データ照合。
-4. https://ryonakajima421.github.io/lawlod/data.html — 取得形式・ハッシュ・ライセンス。
-5. https://ryonakajima421.github.io/lawlod/quality.html — 収録範囲と法的・技術的限界。
-6. https://ryonakajima421.github.io/lawlod/review/closure/index.html — 追加検証・利用別の実行例。
-7. https://ryonakajima421.github.io/lawlod/review/source-audit-2026-12-15/index.html — 35残存理由リンクの確認。
-8. https://ryonakajima421.github.io/lawlod/review/source-audit-2026-12-15/meti-final-receipt.json — 最後の元資料保存版の取得・本文照合記録。
-9. https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49325766785 — 最終公開版の匿名取得・再現検証。
+過去のLODチャレンジ受賞作品「司法試験問題LOD」の実データ94,840トリプルを取得し、離婚時の親権者に関する2015年民法第29問の第3ステートメント、改正前後の民法819条、同条を明示的に参照する令和6年法律第33号附則18条を接続する事例を構築しました。外部RDFとの横断SPARQLを実行して1件の接続を確認しました。旧試験の正答を再認定するものではありません。
 
-## 追加資料の検証
-残存35理由リンクを追加評価。元URL25種類のうち24種類を取得し、関連国会発言12件を全文取得、過去版法令API2件のハッシュ一致を確認。2025年11月5日付六党合意書を直接取得し全3頁を確認。経産省11月7日会見は現行サーバーへの直接取得が403だが、国立国会図書館WARPとInternet Archiveの元ページ保存版を直接取得し、冒頭発言から最終回答までの正規化本文4,960文字のSHA-256完全一致を確認。元資料25種類は直接24・保存原本1により全件取得確認。全213リンクの判定記録は整備済みだが、元資料全文の意味査読や独立した人間査読とは異なる。追加資料の記録: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49323042575
+現行の理由判定・条項接続はRDF・JSON-LD・CSV・静的JSONで公開し、ブラウザ内SPARQLと探究教材を提供します。選定データの記述統計であって国会全体の推定や政治的因果関係・個々の議員の動機の確定ではありません。条項差の照合は成分単位で、すべての変更の確定条項対応を意味しません。
 
-## 規定の照合
-公式: https://2026.lodc.jp/entry.html （2026-12-15に公開検索結果で再確認）
-- 応募期間は2026-09-01〜2027-01-05。応募締切日時点の作品が審査対象（規定8）。
-- 少なくとも2027-03-31までオンライン取得可能とする（規定5）。現時点の公開検査は将来の維持を証明しない。
-- 個人・団体いずれも応募可。16歳以下なら保護者許可が必要（規定2）。日本語または英語。
-- 同一作品の複数部門応募は不可（規定4）。
-- 再利用した応募作品のURLを申告（規定6）。
-- 公開を望まない知財・秘密情報を含めない（規定15、16）。公開専用投影と開発原本は分離。
-- フォーム提出は規定への同意を伴うため、本人による記入・資格／同意確認と受付確認が必要。氏名・連絡先・年齢・保護者許可を推測しない。正式応募済みとは記載しない。
+## 審査時の確認先
+- 法令条項の逆引き、外部LOD連携、同一発言の説明範囲の図解、教材: https://ryonakajima421.github.io/lawlod/foundation/index.html
+- 代表SPARQL: https://ryonakajima421.github.io/lawlod/foundation/query.html
+- 全95件の対応状況: https://ryonakajima421.github.io/lawlod/foundation/all-95-mapping-status.csv
+- 101行の条項橋渡し: https://ryonakajima421.github.io/lawlod/foundation/article-bridge.csv
+- 機械取得用JSON: https://ryonakajima421.github.io/lawlod/foundation/article-index.json
+- 現行213理由リンク: https://ryonakajima421.github.io/lawlod/foundation/current-reason-assessments.csv
+- RDF: https://ryonakajima421.github.io/lawlod/foundation/foundation.ttl
+- 外部実データ結合・e-Gov照合の記録: https://ryonakajima421.github.io/lawlod/foundation/source-observations.json
+- 実測検証結果: https://ryonakajima421.github.io/lawlod/foundation/results.json
+- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49440877396
 
-## 現在の固定公開版
-2026-12-15の固定コミット dc660e362032e8378d2ec0df4ad0c661a4fe8761。
-版: R6.11-public-projection-4-research-ui-4
-manifest SHA-256: 2428a49f1f3f00921e71bf3dadb2be66bd69d6e448db612b9bb8f39ecd14b894
-ZIP SHA-256: b184a71c3fdcf8d05e8cf55d55293ed1762f643e6bebd7bf1ff60e22a2eb067d
-匿名取得・全24,815ファイルの照合・分析再現・追加URIと監査資料の取得を実測で確認。公開パッケージ内の原稿は構築前の歴史的スナップショットで、このリポジトリの原稿を最終転記用とする。締切日までの追加は再点検してから行う。UI-4のPages配置・匿名取得最終確認・全24,815ファイルの照合は合格。
+## 再利用・ライセンス
+再利用作品: 司法試験問題LOD（西野文人・佐藤健）https://idea.linkdata.org/idea/idea1s4574i
+ライセンス CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+元作品の原問題・正答・原RDF全体を配布せず、独自作成の接続関係と出典を配布。元作品のZIPとVoIDのハッシュ照合を実施。
+LawLOD独自編集データ CC BY 4.0、独自コード MIT。第三者資料はリンク先の権利条件に従う。
+e-Gov法令API・国会会議録等の来歴と検証記録は公開データに記載。
 
-## 第三者紹介（公開投稿済み）
-最新版の紹介・再利用募集を既存Issueに投稿済み。投稿: https://github.com/RyoNakajima421/RyoNakajima421.github.io/issues/1#issuecomment-7704269109 。特定の相手への個別送信や第三者の利用は未確認。
-国会の法案修正と理由資料を関連付けたオープンデータLawLODを公開しています。関心のある変更について、公式資料と対応関係を確認したり、CSV・RDFを用いてご自身の問いを検証したりしていただければ幸いです。誤りや、判定を支持できない例も歓迎します。利用の有無や感想を成果として無断で計上することはありません。
-公開URL: https://ryonakajima421.github.io/lawlod/
-報告窓口: https://github.com/RyoNakajima421/RyoNakajima421.github.io/issues/1
+## 本人の貢献・AI利用
+作者は研究の企画、改善方針の指示、公開・応募の判断を担当。資料収集・整理・照合・実装・検証にAI支援を利用した。本人が行った資料読解・判断については実際の確認記録に基づいて記載する。全95件の本人最終確認は未記録。独立した人間査読・第三者の利用・教育効果の実証は未確認。
+本人確認用: https://ryonakajima421.github.io/lawlod/foundation/author-confirmation-template.csv
+
+## 応募対象の固定
+版: R6.11-public-projection-5-foundation
+固定コミット: 4a03192517374402fc50205dd0339f2087d8b3c4
+manifest SHA-256: 95eb0d282e032397e8679b8efa8e7a80837df55ab3da21b65d28def87331f69a
+ZIP SHA-256: 4ad5cb1cda2a08b0f29683c352b2b7d9956af6b20ffdadacf2ef51be972c685f
+24,843ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・6クエリの実ブラウザ検査が合格。公開先での最終照合結果は上記Actions実行のdeployジョブで確認する。
+旧版は再現用の歴史層であり、現行版はfoundation配下の資料単位判定を参照。
+
+## 応募前の本人による手続き
+公式募集要項: https://2026.lodc.jp/entry.html
+氏名・連絡先・所属・年齢・応募資格・必要な保護者許可・規定同意は本人が確認し記入する。応募作品の再利用元URLを申告し、本人確認記録を事実に即して記載。正式応募と受付確認は未実施。応募後はこの版を維持し、応募規定の公開期間を守る。
