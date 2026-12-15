@@ -1,0 +1,4 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?speech (COUNT(DISTINCT ?c) AS ?changes) (COUNT(DISTINCT ?assessment) AS ?scopes)
+WHERE { ?a a f:CurrentReasonAssessment ; f:speechID ?speech ; f:changeURI ?c ; f:assessment ?assessment }
+GROUP BY ?speech HAVING (COUNT(DISTINCT ?c) > 1 && COUNT(DISTINCT ?assessment) > 1) ORDER BY ?speech

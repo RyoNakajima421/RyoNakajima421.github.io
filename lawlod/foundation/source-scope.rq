@@ -1,0 +1,4 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?scope ?assessment (COUNT(?a) AS ?links) WHERE {
+?a a f:CurrentReasonAssessment ; f:recordScope ?scope ; f:assessment ?assessment .
+} GROUP BY ?scope ?assessment ORDER BY ?scope ?assessment

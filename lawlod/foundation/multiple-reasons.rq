@@ -1,0 +1,5 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?title (COUNT(DISTINCT ?source) AS ?sources) WHERE {
+ ?a a f:CurrentReasonAssessment ; f:changeURI ?c ; f:assessment "individual-explanation" ; f:sourceURI ?source .
+ ?c f:title ?title .
+} GROUP BY ?title HAVING(COUNT(DISTINCT ?source)>1) ORDER BY DESC(?sources) ?title

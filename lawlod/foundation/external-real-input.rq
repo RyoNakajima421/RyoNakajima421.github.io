@@ -1,0 +1,1 @@
+SELECT ?item ?tf ?key WHERE { ?j <https://ryonakajima421.github.io/lawlod/foundation/#examItem> ?item; <https://ryonakajima421.github.io/lawlod/foundation/#examTF> ?tf; <https://ryonakajima421.github.io/lawlod/foundation/#articleKey> ?key . ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf . }

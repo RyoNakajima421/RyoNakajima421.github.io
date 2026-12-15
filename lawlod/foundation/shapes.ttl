@@ -1,0 +1,153 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape> a sh:NodeShape ;
+    sh:property <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-amendingLawId>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-amendmentDocumentLocator>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-billId>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-changeURI>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-mappingStatus>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-relation> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridge> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape> a sh:NodeShape ;
+    sh:property <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-assessment>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-causalCertification>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-changeURI>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-finding>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-limit>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-reviewBasis>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-sourceURI>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-sourceURL> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessment> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape> a sh:NodeShape ;
+    sh:property <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-articleKey>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-changeURI>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-examItem>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-examStatement>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-license>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-sourceWork> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReference> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape> a sh:NodeShape ;
+    sh:property <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-changeId>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-recordScope>,
+        <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-title> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChange> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-amendingLawId> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#amendingLawId> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-amendmentDocumentLocator> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#amendmentDocumentLocator> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-billId> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#billId> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-changeURI> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#changeURI> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-mappingStatus> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#mappingStatus> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-relation> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#relation> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-assessment> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#assessment> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-causalCertification> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#causalCertification> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-changeURI> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#changeURI> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-finding> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#finding> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-limit> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#limit> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-reviewBasis> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#reviewBasis> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-sourceURI> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#sourceURI> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-sourceURL> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#sourceURL> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-articleKey> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#articleKey> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-changeURI> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#changeURI> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-examItem> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#examItem> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-examStatement> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#examStatement> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-license> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#license> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-sourceWork> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:IRI ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#sourceWork> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-changeId> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#changeId> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-recordScope> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#recordScope> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-title> sh:maxCount 1 ;
+    sh:minCount 1 ;
+    sh:nodeKind sh:Literal ;
+    sh:path <https://ryonakajima421.github.io/lawlod/foundation/#title> .
+

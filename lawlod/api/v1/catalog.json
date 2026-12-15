@@ -7,7 +7,7 @@
     "scope": "fixed-base audit plus public partial-session append",
     "taxResidualAttribution": "review/closure/tax-residual-attribution.json"
   },
-  "edition": "R6.11-public-projection-4-research-ui-4",
+  "edition": "R6.11-public-projection-5-foundation",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -33,6 +33,52 @@
     "receipt": "review/source-audit-2026-12-15/meti-final-receipt.json",
     "registeredSourceIdentities": 25,
     "sourceIdentitiesRetrievedViaOriginOrArchive": 25
+  },
+  "foundation": {
+    "articleBridge": "https://ryonakajima421.github.io/lawlod/foundation/article-bridge.csv",
+    "articleIndex": "https://ryonakajima421.github.io/lawlod/foundation/article-index.json",
+    "currentReasonAssessments": "https://ryonakajima421.github.io/lawlod/foundation/current-reason-assessments.csv",
+    "entry": "https://ryonakajima421.github.io/lawlod/foundation/index.html",
+    "graph": "https://ryonakajima421.github.io/lawlod/foundation/foundation.ttl",
+    "legacyDataRole": "historical immutable inputs",
+    "results": "https://ryonakajima421.github.io/lawlod/foundation/results.json",
+    "resultsSummary": {
+      "baseManifest": "2428a49f1f3f00921e71bf3dadb2be66bd69d6e448db612b9bb8f39ecd14b894",
+      "bridgeRows": 101,
+      "correctedVisibleHTML": 13,
+      "currentGraphTriples": 5630,
+      "edition": "R6.11-public-projection-5-foundation",
+      "externalRealJoinRows": 1,
+      "historicalRecordMixed": [
+        17,
+        32
+      ],
+      "humanAuthorConfirmed": 0,
+      "humanIndependentReviewed": 0,
+      "limitations": [
+        "条項照合は成分単位。全95変更の確定条項対応ではない。",
+        "著者本人確認は記録なし。",
+        "元の公開版を再現用の歴史層として保持。"
+      ],
+      "negativeSHACLTest": true,
+      "queryRows": {
+        "external": 1,
+        "mixed-source": 5,
+        "multiple-reasons": 34,
+        "reverse": 48,
+        "source-scope": 11,
+        "unknown": 88
+      },
+      "reasonLinks": 213,
+      "selectedChanges": 95,
+      "shaclConforms": true,
+      "speechSpecificMixed": [
+        5,
+        24
+      ],
+      "verifiedDirectBills": 7,
+      "verifiedDirectClauseRows": 14
+    }
   },
   "fullSpeechReview": {
     "catalog": "review/study/graph-catalog.jsonld",

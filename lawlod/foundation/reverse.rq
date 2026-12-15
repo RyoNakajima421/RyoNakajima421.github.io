@@ -1,0 +1,6 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?law ?article ?paragraph ?title ?status ?relation ?before ?after ?assessment ?source WHERE {
+ ?b a f:ArticleBridge ; f:targetLawId ?law ; f:article ?article ; f:changeURI ?c ; f:mappingStatus ?status ; f:relation ?relation .
+ ?c f:title ?title . OPTIONAL { ?b f:paragraph ?paragraph } OPTIONAL { ?b f:revisionBefore ?before } OPTIONAL { ?b f:revisionAfter ?after }
+ ?a a f:CurrentReasonAssessment ; f:changeURI ?c ; f:assessment ?assessment ; f:sourceURL ?source .
+} ORDER BY ?law ?article ?title ?source

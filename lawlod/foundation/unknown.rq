@@ -1,0 +1,6 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?title ?source ?assessment ?limit WHERE {
+ ?a a f:CurrentReasonAssessment ; f:changeURI ?c ; f:assessment ?assessment ; f:sourceURL ?source ; f:limit ?limit .
+ ?c f:title ?title .
+ FILTER(?assessment IN ("context-only","description-only","package-explanation"))
+} ORDER BY ?title ?source
