@@ -2,7 +2,7 @@ import json,sys,threading
 from pathlib import Path
 from functools import partial
 from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 p=Path(sys.argv[1]).resolve()
 srv=ThreadingHTTPServer(("127.0.0.1",0),partial(SimpleHTTPRequestHandler,directory=p.parent))
 threading.Thread(target=srv.serve_forever,daemon=True).start()
@@ -16,14 +16,14 @@ with sync_playwright() as pw:
     assert page.locator("#lookup article").count()>0
     page.locator("#key").fill("nonexistent")
     page.locator("#find").click()
-    page.wait_for_function("document.getElementById('lookup').textContent.includes('対応行なし')")
+    expect(page.locator("#lookup")).to_contain_text("対応行なし")
     page.goto(url+"query.html")
-    page.wait_for_function("!document.getElementById('run').disabled",timeout=30000)
+    expect(page.locator("#run")).to_be_enabled(timeout=30000)
     for k,v in expected.items():
         page.locator("#preset").select_option(k);page.locator("#load").click()
-        page.wait_for_function("(x)=>document.getElementById('query').value.trim()===x.trim()",arg=(p/"foundation"/(k+".rq")).read_text())
+        expect(page.locator("#query")).to_have_value((p/"foundation"/(k+".rq")).read_text())
         page.locator("#run").click()
-        page.wait_for_function("(n)=>document.getElementById('status').textContent.includes('実行完了：'+n+'件')",arg=len(v["rows"]),timeout=10000)
+        expect(page.locator("#status")).to_contain_text("実行完了："+str(len(v["rows"]))+"件",timeout=10000)
         assert page.locator("#results tbody tr").count()==min(len(v["rows"]),200)
     browser.close()
 srv.shutdown()
