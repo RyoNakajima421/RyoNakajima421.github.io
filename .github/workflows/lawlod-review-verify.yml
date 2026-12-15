@@ -16,8 +16,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - name: Fetch immutable historical V4 and final V9 evidence commits
+        run: |
+          git fetch --no-tags --depth=1 origin 3a41e2bc8dd449ab654f3178139c9f16178b36e7
+          git fetch --no-tags --depth=1 origin 518c7cda4bf64e0947ece0cc83613e2a82187bb0
       - name: Verify pinned public edition and supplementary audit
         run: python3 lawlod-review/verify_review.py
+      - name: Verify V9 submission claims against the immutable release
+        run: python3 lawlod-review/verify_submission_v9.py
       - name: Test evaluation scorer without any participant records
         run: |
           python3 lawlod-review/score_evaluation.py --self-test
