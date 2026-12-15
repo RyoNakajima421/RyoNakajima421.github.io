@@ -38,6 +38,7 @@ jobs:
           python3 -m playwright install --with-deps chromium
           python3 -B tools/lawlod_v4/browser.py "$RUNNER_TEMP/site/lawlod"
           python3 -B tools/lawlod_ui/browser.py "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/ui-review"
+          python3 -B tools/lawlod_foundation/browser.py "$RUNNER_TEMP/site/lawlod"
           python3 -B "$RUNNER_TEMP/site/lawlod/review/research.py" "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/reproduced"
           python3 - <<'PY'
           import os
