@@ -10,7 +10,7 @@ def rows(p):
 def check(root,require_v10=False):
     m=json.loads((root/"publication-manifest.json").read_bytes())
     r=json.loads((root/"foundation/results.json").read_bytes())
-    assert m["foundation"]==r and m["edition"]==r["edition"]
+    assert m["foundation"]==r and (m["edition"]==r["edition"] or m.get("dataEdition")==r["edition"] and m["edition"]==r["edition"]+"-judge-1")
     assert r["selectedChanges"]==95 and r["bridgeRows"]==235 and r["reasonLinks"]==213
     assert r["humanAuthorConfirmed"]==0 and r["allComponentsFullyCertified"] is False
     assert r["recordsWithVerifiedComponentOrDisposition"]==95
@@ -18,7 +18,13 @@ def check(root,require_v10=False):
     if m["edition"]=="R6.11-public-projection-9-final-coverage":
         assert not require_v10
         return m,r
-    assert m["edition"]=="R6.11-public-projection-10-continuity-replay"
+    assert r["edition"]=="R6.11-public-projection-10-continuity-replay"
+    if m["edition"].endswith("-judge-1"):
+        j=json.loads((root/"judge/comparison.json").read_bytes())
+        assert j["comparisonCounts"]=={"both-individual":70,"neither-individual":37,"record-only-individual":22,"source-only-individual":38}
+        assert j["independentHumanReview"] is False and j["humanTimeOrErrorMeasured"] is False
+        assert m["judgePresentation"]["sourceDataUnchanged"] is True and len(rows(root/"judge/pairs.csv"))==167
+        for n,h in j["inputs"].items():assert sha(root/n)==h,n
     assert r["originalThreeContinuityUnresolved"]==0 and r["versionComponentContinuityUnresolvedRows"]==0
     assert r["additionalComponentAttemptsUnresolved"]==0
     assert r["strictDirectRows"]>=21
@@ -50,7 +56,7 @@ def draft_check(root):
     draft=(ROOT/"lawlod-review/submission-final-draft-2026-12-15.md").read_text(encoding="utf-8")
     for val in (m["edition"],"manifest SHA-256: "+sha(root/"publication-manifest.json"),"ZIP SHA-256: "+sha(root/"LawLOD_PUBLIC.zip"),f'{r["strictDirectRows"]}行・{r["strictDirectChanges"]}変更・{r["strictDirectBills"]}法案',f'{len(m["files"]):,}ファイル',"本人確認0件"):
         assert val in draft,val
-    if m["edition"].endswith("continuity-replay"):
+    if r["edition"].endswith("continuity-replay"):
         assert "235行すべての判定範囲" in draft and "全構成要素の完全確認ではない" in draft
     print("CURRENT_SUBMISSION_OK",m["edition"],sha(root/"publication-manifest.json"),sha(root/"LawLOD_PUBLIC.zip"))
 if __name__=="__main__":
