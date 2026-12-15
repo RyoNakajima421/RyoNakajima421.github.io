@@ -50,7 +50,7 @@
 - RDF: https://ryonakajima421.github.io/lawlod/foundation/foundation.ttl
 - 外部実データ結合・e-Gov照合の記録: https://ryonakajima421.github.io/lawlod/foundation/source-observations.json
 - 実測検証結果: https://ryonakajima421.github.io/lawlod/foundation/results.json
-- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49466481665
+- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49468723366
 
 - 条項履歴・一次資料の照合記録: https://ryonakajima421.github.io/lawlod/foundation/continuity-source-receipts.json
 - 判例・司法試験・立法過程の横断実行: https://ryonakajima421.github.io/lawlod/foundation/external-continuity-results.json
@@ -71,11 +71,11 @@ e-Gov法令API・国会会議録等の来歴と検証記録は公開データに
 全95件の原本照合と検証限界: https://ryonakajima421.github.io/lawlod/foundation/expanded-source-audit.json
 
 ## 応募対象の固定
-版: R6.11-public-projection-10-continuity-replay-judge-1
+版: R6.11-public-projection-10-continuity-replay-judge-2
 データ版: R6.11-public-projection-10-continuity-replay
-固定コミット: 758906cdabbb1d7efc2a19f63a45647dd6821e95
-manifest SHA-256: 9958b2b96b34e0246c09d7bef3c7b7bf9924882c624b8b37491b1c64ebbea325
-ZIP SHA-256: 595dc708848ecf72effedb29b97ce81c782abc4c4328592ad4f2c13830893ef6
+固定コミット: f5b6cfc0f1c62d91453b79f4f1d9c57563f9fd64
+manifest SHA-256: 6eb02e841c32cb93ef52b3f26f3eb187cf38eac8dde2d349d81a5431e0a81754
+ZIP SHA-256: dc1a6f5997371633a2c7cfa47fab7fc8167b8a851b55ecb183c10081e8326669
 24,865ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・8クエリの実ブラウザ検査が合格。公開先の匿名取得検証は上記Actionsのdeployジョブの実行記録を参照。
 旧版は再現用の歴史層であり、現行版はfoundation配下の資料単位判定を参照。
 
