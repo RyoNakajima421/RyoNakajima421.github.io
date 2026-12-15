@@ -12,7 +12,7 @@
 
 独自性は、変更と理由資料を結ぶだけでなく、同じ資料が各変更をどこまで説明できるかを構造化した点です。213理由リンクのうち178リンクは国会発言全文をAI支援で確認し、重複を除いた167発言×変更組を分析した結果、複数変更に対応する24発言のうち5発言で資料単位の説明範囲が混在しました。一つの発言を関連するすべての変更の個別理由として扱うと誤解を招き得ることを示しています。
 
-さらに、法令ID・条項・法令版から変更と理由資料を逆引きできます。同番号を同一規定と扱わず、施行法の新設・移動、国会の原案から採択修正への変更、公布法の文書位置、明示参照を区別しました。例えば食料・農業・農村基本法の旧第30条から第39条への移動と、新第30条の多収化・導入促進に関する国会修正を分離しています。全95変更の原案・採択修正案・公布法84種類を取得し、対応表235行に確認水準を明記。全95変更に少なくとも一つの確認済み成分又は処分があります。公布法内の文書位置は128行・88変更・24法案、厳格な直接改正の照合は18行・14変更・8法案、公布法自身の法令版照合は25行です。原案から削除された2変更には成立法の条項を付与せず、削除指示を記録しました。条項同一性が未確定の3行やその他の候補は確定扱いしません。初期版14行の同番号差分と同じ確認指標ではありません。
+さらに、法令ID・条項・法令版から変更と理由資料を逆引きできます。同番号を同一規定と扱わず、施行法の新設・移動、国会の原案から採択修正への変更、公布法の文書位置、明示参照を区別しました。例えば食料・農業・農村基本法の旧第30条から第39条への移動と、新第30条の多収化・導入促進に関する国会修正を分離しています。全95変更の原案・採択修正案・公布法84種類を取得し、対応表235行に確認水準を明記。全95変更に少なくとも一つの確認済み成分又は処分があります。公布法内の文書位置は128行・88変更・24法案、厳格な直接改正の照合は24行・17変更・9法案、公布法自身の法令版照合は25行です。原案から削除された2変更には成立法の条項を付与せず、削除指示を記録しました。前版の条項同一性未確定3行を、採択修正の全文再現と法令履歴で解消。235行すべての判定範囲を記録し、位置情報や狭い確認済み成分を全構成要素の確認と混同しません。全構成要素の完全確認ではないことを明示します。初期版14行の同番号差分と同じ確認指標ではありません。
 
 過去の受賞作品「司法試験問題LOD」の94,840トリプルと、2024年度最優秀賞「日本の判例データ」の公開原版（V1.1、CC BY 4.0）を実取得しました。2015年司法試験民法第29問第3ステートメント、2021年2月17日東京地裁判決の判例LOD文書D090204から民法819条2項への実RDF参照、2026年施行の民法819条と同条各項を明示参照する令和6年法律第33号附則18条を接続し、横断SPARQLを実行して1行を確認しました。2015年当時の正確な法令版IDは取得範囲外のため未確認で、取得可能な最古版を旧法比較に用います。判例が国会修正の原因だったとの認定や旧設問の再採点はしません。判例LODの全件厳密パースでは構文エラーが生じたため、対象IDの520ブロックの解析に成功した範囲から3つの条項参照辺のみを限定再利用しました。
 
@@ -22,13 +22,14 @@
 - 法令条項の逆引き、外部LOD連携、同一発言の説明範囲の図解、教材: https://ryonakajima421.github.io/lawlod/foundation/index.html
 - 代表SPARQL: https://ryonakajima421.github.io/lawlod/foundation/query.html
 - 全95件の対応状況: https://ryonakajima421.github.io/lawlod/foundation/all-95-mapping-status.csv
+- 235行の判定範囲・関連根拠: https://ryonakajima421.github.io/lawlod/foundation/row-audit-v10.csv
 - 235行の条項橋渡し: https://ryonakajima421.github.io/lawlod/foundation/article-bridge.csv
 - 機械取得用JSON: https://ryonakajima421.github.io/lawlod/foundation/article-index.json
 - 現行213理由リンク: https://ryonakajima421.github.io/lawlod/foundation/current-reason-assessments.csv
 - RDF: https://ryonakajima421.github.io/lawlod/foundation/foundation.ttl
 - 外部実データ結合・e-Gov照合の記録: https://ryonakajima421.github.io/lawlod/foundation/source-observations.json
 - 実測検証結果: https://ryonakajima421.github.io/lawlod/foundation/results.json
-- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49453965720
+- 公開・再現検証実行: https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49456247014
 
 - 条項履歴・一次資料の照合記録: https://ryonakajima421.github.io/lawlod/foundation/continuity-source-receipts.json
 - 判例・司法試験・立法過程の横断実行: https://ryonakajima421.github.io/lawlod/foundation/external-continuity-results.json
@@ -49,11 +50,11 @@ e-Gov法令API・国会会議録等の来歴と検証記録は公開データに
 全95件の原本照合と検証限界: https://ryonakajima421.github.io/lawlod/foundation/expanded-source-audit.json
 
 ## 応募対象の固定
-版: R6.11-public-projection-9-final-coverage
-固定コミット: 518c7cda4bf64e0947ece0cc83613e2a82187bb0
-manifest SHA-256: 95618ff01eda0262636497c32cefc76396e8e7944263a994f87556efad001548
-ZIP SHA-256: 4c1c72c6c6defa3471eea8380e6ed9519371bcc0041007a5cfdf38fe947ca092
-24,857ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・8クエリの実ブラウザ検査が合格。公開先の匿名取得検証も上記Actionsのdeployジョブで成功（FINAL_COVERAGE_LIVE_OK）。
+版: R6.11-public-projection-10-continuity-replay
+固定コミット: e539de8c9dd43856f1bc083050481204a4d77c51
+manifest SHA-256: b5b241c935c570ae3a6a3bc00fa014cb8d84ab4bc3dc26650cb83169e866bc9d
+ZIP SHA-256: 06877a59ba23f79cd92980d6dbbf7d8b44eea89fb5d018df0862354a08806870
+24,859ファイル、RDF/JSON-LD同値、SHACL適合・負例検知、旧研究再現、新規逆引き・8クエリの実ブラウザ検査が合格。公開先の匿名取得検証は上記Actionsのdeployジョブの実行記録を参照。
 旧版は再現用の歴史層であり、現行版はfoundation配下の資料単位判定を参照。
 
 ## 応募前の本人による手続き
