@@ -3891,28 +3891,29 @@ ns1:bridge-186eeb50293b58441c2c5424 a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064>,
         <https://laws.e-gov.go.jp/law/507AC0000000087>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE0296.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
-    ns1:afterClauseSha256 "8d8d8f8ef142c14adc19db7be7267273b36d42eab9641c2765f8e43e1b48879e" ;
+    ns1:afterClauseSha256 "26ae58dee2bdfb71f9896e7df03175552326bb7c918e916007d5464ebd8e3154" ;
     ns1:after_article "7_3" ;
     ns1:amendingLawId "507AC0000000087" ;
     ns1:amendmentDocumentLocator "改正法第4・6条（地域医療介護総合確保法第7条の2・3）／附則第1条本文・第1・9号" ;
     ns1:amendment_operation "217-閣法-21-op002|217-閣法-21-op003|217-閣法-21-op004|217-閣法-21-op008|217-閣法-21-op009|217-閣法-21-op012|217-閣法-21-op017" ;
     ns1:article "7_3" ;
     ns1:articleKey "401AC0000000064/7_3" ;
-    ns1:before_article "7_3" ;
     ns1:billId "217-閣法-21" ;
     ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm" ;
     ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm" ;
     ns1:changeId "217-kaku-21-beds" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-beds> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2025-12-12" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:limit "新設時点の条項。公布法第6条に後続削除指示があり、永続的な現行規定とは扱わない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:proof_scope "採択修正・公布法の新設規定の全文と、当該施行段階のe-Gov本文・旧版不在を確認。病床削減規定には別の施行段階に削除指示がある。" ;
+    ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "401AC0000000064_20251212_507AC0000000087" ;
     ns1:revisionBefore "401AC0000000064_20250601_504AC0000000068" ;
     ns1:targetLawId "401AC0000000064" .
@@ -4038,6 +4039,8 @@ ns1:bridge-2517e4130bce7b9e35c18138 a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132>,
         <https://laws.e-gov.go.jp/law/507AC0000000063>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709050.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_5812.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDEB8A.htm> ;
     ns1:afterClauseSha256 "1ec0cfa2d4f2ac9da401c8b2319de0a47e25b5b16eb82a1db71454dfe6fc2d97" ;
     ns1:after_article "33" ;
@@ -4052,13 +4055,13 @@ ns1:bridge-2517e4130bce7b9e35c18138 a ns1:ArticleBridge ;
     ns1:bill_version_before "原案の当該改正成分を確認。施行法の旧条項とは別。" ;
     ns1:changeId "217-kaku-50-deterrence" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-deterrence> ;
-    ns1:change_type "introduced-component" ;
-    ns1:continuity_status "old-number-occupied-identity-unresolved" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2026-10-01" ;
-    ns1:limit "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。" ;
-    ns1:mappingStatus "adopted-component-version-confirmed-continuity-unresolved" ;
+    ns1:limit "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "1" ;
-    ns1:proof_scope "採択修正・公布法の特定文言と被改正法の施行版の該当成分を照合。旧番号の先行規定との同一性は未認定。" ;
+    ns1:proof_scope "改正法第2条の第33・34条新設と旧第33・34条の第42・43条への移動を区別。採択修正を原案第1項に適用し、公布法及びe-Govの第1項全文一致を確認。" ;
     ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "341AC0000000132_20261001_507AC0000000063" ;
     ns1:revisionBefore "341AC0000000132_20250601_504AC0000000068" ;
@@ -4552,6 +4555,8 @@ ns1:bridge-5965e25fe522d21dc4ea3733 a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131>,
         <https://laws.e-gov.go.jp/law/507AC0000000039>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDE7BA.htm> ;
     ns1:afterClauseSha256 "daf5566d61a097677d2fa6a92eb74bc3c185312e3869a59a222f3195a2813ca1" ;
     ns1:after_article "219" ;
@@ -4566,13 +4571,13 @@ ns1:bridge-5965e25fe522d21dc4ea3733 a ns1:ArticleBridge ;
     ns1:bill_version_before "原案の当該改正成分を確認。施行法の旧条項とは別。" ;
     ns1:changeId "217-kaku-30-secrecy" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-secrecy> ;
-    ns1:change_type "introduced-component" ;
-    ns1:continuity_status "old-number-occupied-identity-unresolved" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2026-05-21" ;
-    ns1:limit "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。" ;
-    ns1:mappingStatus "adopted-component-version-confirmed-continuity-unresolved" ;
+    ns1:limit "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "3" ;
-    ns1:proof_scope "採択修正・公布法の特定文言と被改正法の施行版の該当成分を照合。旧番号の先行規定との同一性は未認定。" ;
+    ns1:proof_scope "改正法第1条の同条第二項後の挿入指示を局所化。採択修正を原案第219条第3項に適用し、公布法とe-Gov第3項全文を照合。旧第3項は新第4項へ移動し、削除指示も照合。" ;
     ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "323AC0000000131_20260521_507AC0000000039" ;
     ns1:revisionBefore "323AC0000000131_20250515_505AC0000000028" ;
@@ -4932,28 +4937,29 @@ ns1:bridge-8864d96c8901513a31c3acce a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20251212_507AC0000000087>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064>,
         <https://laws.e-gov.go.jp/law/507AC0000000087>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE0296.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
-    ns1:afterClauseSha256 "1b985c3dfee101ce792b11f635c03f0a3c85d96da1e962adf3f0736fe4add8a6" ;
+    ns1:afterClauseSha256 "9eb352c308cb12d4e8f52da09ee52e5745190cdf9ee3ee9cbcb0b9bcb4b3c0f0" ;
     ns1:after_article "7_2" ;
     ns1:amendingLawId "507AC0000000087" ;
     ns1:amendmentDocumentLocator "改正法第4・6条（地域医療介護総合確保法第7条の2・3）／附則第1条本文・第1・9号" ;
     ns1:amendment_operation "217-閣法-21-op002|217-閣法-21-op003|217-閣法-21-op004|217-閣法-21-op008|217-閣法-21-op009|217-閣法-21-op012|217-閣法-21-op017" ;
     ns1:article "7_2" ;
     ns1:articleKey "401AC0000000064/7_2" ;
-    ns1:before_article "7_2" ;
     ns1:billId "217-閣法-21" ;
     ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm" ;
     ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm" ;
     ns1:changeId "217-kaku-21-beds" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-beds> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2025-12-12" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:limit "新設時点の条項。公布法第6条に後続削除指示があり、永続的な現行規定とは扱わない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
+    ns1:proof_scope "採択修正・公布法の新設規定の全文と、当該施行段階のe-Gov本文・旧版不在を確認。病床削減規定には別の施行段階に削除指示がある。" ;
+    ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "401AC0000000064_20251212_507AC0000000087" ;
     ns1:revisionBefore "401AC0000000064_20250601_504AC0000000068" ;
     ns1:targetLawId "401AC0000000064" .
@@ -5020,6 +5026,8 @@ ns1:bridge-8b9112cfd6183ef8fe40ce4f a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089>,
         <https://laws.e-gov.go.jp/law/506AC0000000033>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDBD0A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:afterClauseSha256 "1ae64a928d98fe47e1111c3f0c29a8976081a523103fc8e9069101718c7e5570" ;
@@ -5038,14 +5046,14 @@ ns1:bridge-8b9112cfd6183ef8fe40ce4f a ns1:ArticleBridge ;
     ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm" ;
     ns1:changeId "added-213-閣法-47-3" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-3> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "reference" ;
+    ns1:continuity_status "referenced-provision-not-identity-claim" ;
     ns1:effectiveDate "2026-04-01" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
+    ns1:limit "附則からの参照であり、採択修正が被参照条項を直接改正したことを意味しない。" ;
+    ns1:mappingStatus "explicit-reference-and-versions-confirmed" ;
     ns1:paragraph "1" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "採択修正に追加された附則の全文と公布法の一致、参照先のe-Gov本文を確認。" ;
+    ns1:relation "explicit-reference-not-direct-amendment" ;
     ns1:revisionAfter "129AC0000000089_20260401_506AC0000000033" ;
     ns1:revisionBefore "129AC0000000089_20251001_505AC0000000053" ;
     ns1:targetLawId "129AC0000000089" .
@@ -5156,6 +5164,8 @@ ns1:bridge-a8cd14a6ecf5984daa48d210 a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132>,
         <https://laws.e-gov.go.jp/law/507AC0000000063>,
         <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709050.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_5812.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DDEB8A.htm> ;
     ns1:afterClauseSha256 "2ead7f9335386eb4c79ab38726fc04a27e716ae1d25d76f32aefd8b261e91530" ;
     ns1:after_article "34" ;
@@ -5170,13 +5180,13 @@ ns1:bridge-a8cd14a6ecf5984daa48d210 a ns1:ArticleBridge ;
     ns1:bill_version_before "原案の当該改正成分を確認。施行法の旧条項とは別。" ;
     ns1:changeId "217-kaku-50-deterrence" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-deterrence> ;
-    ns1:change_type "introduced-component" ;
-    ns1:continuity_status "old-number-occupied-identity-unresolved" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2026-10-01" ;
-    ns1:limit "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。" ;
-    ns1:mappingStatus "adopted-component-version-confirmed-continuity-unresolved" ;
+    ns1:limit "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "1" ;
-    ns1:proof_scope "採択修正・公布法の特定文言と被改正法の施行版の該当成分を照合。旧番号の先行規定との同一性は未認定。" ;
+    ns1:proof_scope "改正法第2条の第33・34条新設と旧第33・34条の第42・43条への移動を区別。採択修正を原案第1項に適用し、公布法及びe-Govの第1項全文一致を確認。" ;
     ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "341AC0000000132_20261001_507AC0000000063" ;
     ns1:revisionBefore "341AC0000000132_20250601_504AC0000000068" ;
@@ -5353,8 +5363,10 @@ ns1:bridge-c581d40e7d35f3b53cdaf810 a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_revisions/337AC0000000069>,
         <https://laws.e-gov.go.jp/law/507AC0000000047>,
         <https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DDE856.htm>,
-        <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm> ;
-    ns1:afterClauseSha256 "27850393ba18251bacfdbeaea3fa4b127faa05810ad5f00c5c1a7bf7b8e5049a" ;
+        <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709034.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/8_818A.htm> ;
+    ns1:afterClauseSha256 "7c1933dd4100bc02d0feae2ebbf7cd1b1feeff55ba5e3a735b46d1d61e58ebd5" ;
     ns1:after_article "26" ;
     ns1:after_paragraph "2" ;
     ns1:amendingLawId "507AC0000000047" ;
@@ -5362,7 +5374,7 @@ ns1:bridge-c581d40e7d35f3b53cdaf810 a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-34-G002" ;
     ns1:article "26" ;
     ns1:articleKey "337AC0000000069/26" ;
-    ns1:beforeClauseSha256 "64dcbd43a7ad65343cdee24621d5be61a1473f7c92e80ab65415be02a8aebd87" ;
+    ns1:beforeClauseSha256 "2815befa011a6d75435be1080428a16e18b8168b1acebf5f24615a32653d4a9c" ;
     ns1:before_article "26" ;
     ns1:before_paragraph "2" ;
     ns1:billId "217-閣法-34" ;
@@ -5370,14 +5382,14 @@ ns1:bridge-c581d40e7d35f3b53cdaf810 a ns1:ArticleBridge ;
     ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709034.htm" ;
     ns1:changeId "217-kaku-34-condo-review" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-34-condo-review> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "reference" ;
+    ns1:continuity_status "referenced-provision-not-identity-claim" ;
     ns1:effectiveDate "2026-04-01" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
+    ns1:limit "附則からの参照であり、採択修正が被参照条項を直接改正したことを意味しない。" ;
+    ns1:mappingStatus "explicit-reference-and-versions-confirmed" ;
     ns1:paragraph "2" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "採択修正に追加された附則の全文と公布法の一致、参照先のe-Gov本文を確認。" ;
+    ns1:relation "explicit-reference-not-direct-amendment" ;
     ns1:revisionAfter "337AC0000000069_20260401_507AC0000000047" ;
     ns1:revisionBefore "337AC0000000069_20250530_507AC0000000047" ;
     ns1:targetLawId "337AC0000000069" .
@@ -5804,9 +5816,11 @@ ns1:bridge-f89ee8a2457ec1cb83cd8cfc a ns1:ArticleBridge ;
         <https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087>,
         <https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064>,
         <https://laws.e-gov.go.jp/law/507AC0000000087>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm>,
+        <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm>,
         <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE0296.htm>,
         <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
-    ns1:afterClauseSha256 "9fedf962275be12bba10dc6fa5ca603f10b1a7c79d060e415c3b4f0c57db555e" ;
+    ns1:afterClauseSha256 "1c81506c776122df54d66909ab865063ee89176d11aac25585f2f2d1b5617680" ;
     ns1:after_article "12_3" ;
     ns1:after_paragraph "3" ;
     ns1:amendingLawId "507AC0000000087" ;
@@ -5814,21 +5828,19 @@ ns1:bridge-f89ee8a2457ec1cb83cd8cfc a ns1:ArticleBridge ;
     ns1:amendment_operation "217-閣法-21-op006" ;
     ns1:article "12_3" ;
     ns1:articleKey "401AC0000000064/12_3" ;
-    ns1:before_article "12_3" ;
-    ns1:before_paragraph "3" ;
     ns1:billId "217-閣法-21" ;
     ns1:bill_version_after "採択修正・公布: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm|https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm" ;
     ns1:bill_version_before "原案: https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm" ;
     ns1:changeId "217-kaku-21-records" ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-records> ;
-    ns1:change_type "unresolved" ;
-    ns1:continuity_status "not-established" ;
+    ns1:change_type "new" ;
+    ns1:continuity_status "new-no-predecessor" ;
     ns1:effectiveDate "2026-04-01" ;
-    ns1:limit "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。" ;
-    ns1:mappingStatus "number-difference-observation-not-continuity" ;
+    ns1:limit "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。" ;
+    ns1:mappingStatus "adopted-operation-and-version-confirmed" ;
     ns1:paragraph "3" ;
-    ns1:proof_scope "歴史的な同番号比較または候補。現在の確認済み対応には数えない。" ;
-    ns1:relation "consolidated-clause-candidate" ;
+    ns1:proof_scope "採択修正・公布法の新設規定の全文と、当該施行段階のe-Gov本文・旧版不在を確認。病床削減規定には別の施行段階に削除指示がある。" ;
+    ns1:relation "direct-amendment-component" ;
     ns1:revisionAfter "401AC0000000064_20260401_507AC0000000087" ;
     ns1:revisionBefore "401AC0000000064_20251212_507AC0000000087" ;
     ns1:targetLawId "401AC0000000064" .
@@ -9566,20 +9578,20 @@ ns1:source-audit-6e105acc5990370a36b73dfc a ns1:SourceTripletAudit ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 ;
-    ns1:verifiedComponentOrDispositionCount 2 .
+    ns1:strictComponentCount 1 ;
+    ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-70343a1b44722baca63f0145 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
     ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/217-kaku-34-condo-review> ;
     ns1:documentPositionCount 1 ;
-    ns1:referenceCount 0 ;
+    ns1:referenceCount 1 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/8_818A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709034.htm> ;
     ns1:strictComponentCount 0 ;
-    ns1:verifiedComponentOrDispositionCount 1 .
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-72e506dd4234c78acc9a883f a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
@@ -9722,8 +9734,8 @@ ns1:source-audit-8d88258ddb7dd6a03529a993 a ns1:SourceTripletAudit ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/10_9F4A.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709021.htm> ;
-    ns1:strictComponentCount 0 ;
-    ns1:verifiedComponentOrDispositionCount 3 .
+    ns1:strictComponentCount 2 ;
+    ns1:verifiedComponentOrDispositionCount 5 .
 
 ns1:source-audit-8dd78fbc8949cc67d9507c70 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;
@@ -9794,7 +9806,7 @@ ns1:source-audit-9fda249d2044d2b2954d80d1 a ns1:SourceTripletAudit ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_5822.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709030.htm> ;
-    ns1:strictComponentCount 1 ;
+    ns1:strictComponentCount 2 ;
     ns1:verifiedComponentOrDispositionCount 4 .
 
 ns1:source-audit-a0829e9bb2ba3281a043a7d2 a ns1:SourceTripletAudit ;
@@ -9950,7 +9962,7 @@ ns1:source-audit-c42d5fdca635d7ca0359195e a ns1:SourceTripletAudit ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/9_5812.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21709050.htm> ;
-    ns1:strictComponentCount 0 ;
+    ns1:strictComponentCount 2 ;
     ns1:verifiedComponentOrDispositionCount 3 .
 
 ns1:source-audit-cc61cd0328d7693de347de52 a ns1:SourceTripletAudit ;
@@ -10090,12 +10102,12 @@ ns1:source-audit-dd8db075b78beda959dace17 a ns1:SourceTripletAudit ;
     ns1:billDeletionCount 0 ;
     ns1:changeURI <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-3> ;
     ns1:documentPositionCount 1 ;
-    ns1:referenceCount 0 ;
+    ns1:referenceCount 1 ;
     ns1:sourceAdopted <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/syuuseian/3_57CE.htm> ;
     ns1:sourceFinal <https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm> ;
     ns1:sourceOriginal <https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g21309047.htm> ;
     ns1:strictComponentCount 0 ;
-    ns1:verifiedComponentOrDispositionCount 1 .
+    ns1:verifiedComponentOrDispositionCount 2 .
 
 ns1:source-audit-df7d2d11b16779b26324aa53 a ns1:SourceTripletAudit ;
     ns1:auditStatus "all-three-official-documents-retrieved-not-author-confirmed" ;

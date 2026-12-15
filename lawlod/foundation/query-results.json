@@ -246,10 +246,10 @@
       [
         "129AC0000000089/819",
         "協議離婚における父母の真意確認措置を検討",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
+        "explicit-reference-and-versions-confirmed",
+        "explicit-reference-not-direct-amendment",
+        "reference",
+        "referenced-provision-not-identity-claim",
         "819",
         "819",
         "https://kokkai.ndl.go.jp/simple/txt/121305206X01120240412/30"
@@ -323,10 +323,10 @@
       [
         "323AC0000000131/219",
         "電磁的記録提供命令に伴う秘密保持命令に1年の上限",
-        "adopted-component-version-confirmed-continuity-unresolved",
+        "adopted-operation-and-version-confirmed",
         "direct-amendment-component",
-        "introduced-component",
-        "old-number-occupied-identity-unresolved",
+        "new",
+        "new-no-predecessor",
         "",
         "219",
         "https://kokkai.ndl.go.jp/simple/txt/121705206X01120250418/18"
@@ -730,10 +730,10 @@
       [
         "337AC0000000069/26",
         "マンション共用部分の補修などの紛争対策を5年目途で検討",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
+        "explicit-reference-and-versions-confirmed",
+        "explicit-reference-not-direct-amendment",
+        "reference",
+        "referenced-provision-not-identity-claim",
         "26",
         "26",
         "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009921720250514014.htm"
@@ -741,10 +741,10 @@
       [
         "341AC0000000132/33",
         "雇用主に求める措置にカスハラの抑止を明示",
-        "adopted-component-version-confirmed-continuity-unresolved",
+        "adopted-operation-and-version-confirmed",
         "direct-amendment-component",
-        "introduced-component",
-        "old-number-occupied-identity-unresolved",
+        "new",
+        "new-no-predecessor",
         "",
         "33",
         "https://kokkai.ndl.go.jp/simple/txt/121704260X01720250516/191"
@@ -752,10 +752,10 @@
       [
         "341AC0000000132/34",
         "雇用主に求める措置にカスハラの抑止を明示",
-        "adopted-component-version-confirmed-continuity-unresolved",
+        "adopted-operation-and-version-confirmed",
         "direct-amendment-component",
-        "introduced-component",
-        "old-number-occupied-identity-unresolved",
+        "new",
+        "new-no-predecessor",
         "",
         "34",
         "https://kokkai.ndl.go.jp/simple/txt/121704260X01720250516/191"
@@ -818,33 +818,33 @@
       [
         "401AC0000000064/12_3",
         "電子診療録等情報の電子的な提供",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "12_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "12_3",
         "https://kokkai.ndl.go.jp/simple/txt/121904260X00520251126/315"
       ],
       [
         "401AC0000000064/7_2",
         "緊急の病床削減支援と国の費用負担",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "7_2",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "7_2",
         "https://kokkai.ndl.go.jp/simple/txt/121904260X00520251126/315"
       ],
       [
         "401AC0000000064/7_3",
         "緊急の病床削減支援と国の費用負担",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "7_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "7_3",
         "https://kokkai.ndl.go.jp/simple/txt/121904260X00520251126/315"
       ],
@@ -4308,11 +4308,11 @@
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-beds",
-        "0",
+        "2",
         "3",
         "0",
         "0",
-        "3"
+        "5"
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-care",
@@ -4340,11 +4340,11 @@
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-records",
-        "0",
+        "1",
         "2",
         "0",
         "0",
-        "2"
+        "3"
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment",
@@ -4380,7 +4380,7 @@
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-secrecy",
-        "1",
+        "2",
         "2",
         "0",
         "0",
@@ -4414,9 +4414,9 @@
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-34-condo-review",
         "0",
         "1",
+        "1",
         "0",
-        "0",
-        "1"
+        "2"
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-scope",
@@ -4468,7 +4468,7 @@
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-deterrence",
-        "0",
+        "2",
         "1",
         "0",
         "0",
@@ -4726,9 +4726,9 @@
         "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-3",
         "0",
         "1",
+        "1",
         "0",
-        "0",
-        "1"
+        "2"
       ],
       [
         "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-4",

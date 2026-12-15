@@ -7,7 +7,7 @@
     "scope": "fixed-base audit plus public partial-session append",
     "taxResidualAttribution": "review/closure/tax-residual-attribution.json"
   },
-  "edition": "R6.11-public-projection-9-final-coverage",
+  "edition": "R6.11-public-projection-10-continuity-replay",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -47,23 +47,24 @@
     "legacyDataRole": "historical immutable inputs",
     "results": "https://ryonakajima421.github.io/lawlod/foundation/results.json",
     "resultsSummary": {
+      "additionalComponentAttemptsUnresolved": 0,
       "allComponentsFullyCertified": false,
       "authorConfirmed": 0,
       "authorReviewPrepared": 95,
       "awardJudgmentDatasetJoinVerified": true,
-      "baseManifest": "940f93408f8fe9331f7fdfe52dda19104e476e6e994f36c9487cc44077db18ed",
+      "baseManifest": "95618ff01eda0262636497c32cefc76396e8e7944263a994f87556efad001548",
       "billDeletionConfirmedRows": 2,
       "billOperationConfirmedRows": 4,
       "bridgeRows": 235,
-      "currentGraphTriples": 10540,
+      "currentGraphTriples": 10552,
       "documentPositionBills": 24,
       "documentPositionChanges": 88,
       "documentPositionRows": 128,
       "documentPositionScope": "official promulgated document position; not target-law version identity",
       "documentSourcesRetrieved": 84,
       "documentSourcesTargeted": 84,
-      "edition": "R6.11-public-projection-9-final-coverage",
-      "explicitReferenceRows": 4,
+      "edition": "R6.11-public-projection-10-continuity-replay",
+      "explicitReferenceRows": 6,
       "externalRealJoinRows": 1,
       "historicalRecordMixed": [
         17,
@@ -79,6 +80,7 @@
       "negativeSHACLTest": true,
       "officialJudgmentJoinVerified": true,
       "officialSourceTripletsRetrieved": 95,
+      "originalThreeContinuityUnresolved": 0,
       "ownDocumentVersionRows": 25,
       "queryRows": {
         "continuity": 1,
@@ -93,16 +95,21 @@
       "reasonLinks": 213,
       "recordsWithAnyVerifiedComponent": 95,
       "recordsWithVerifiedComponentOrDisposition": 95,
+      "rowAuditDispositions": {
+        "locator-metadata-not-legal-identity": 72,
+        "narrower-component-proved-broad-row-not-certified": 3,
+        "verified-at-recorded-scope": 160
+      },
       "selectedChanges": 95,
       "shaclConforms": true,
       "speechSpecificMixed": [
         5,
         24
       ],
-      "strictDirectBills": 8,
-      "strictDirectChanges": 14,
-      "strictDirectRows": 18,
-      "versionComponentContinuityUnresolvedRows": 3
+      "strictDirectBills": 9,
+      "strictDirectChanges": 17,
+      "strictDirectRows": 24,
+      "versionComponentContinuityUnresolvedRows": 0
     }
   },
   "fullSpeechReview": {

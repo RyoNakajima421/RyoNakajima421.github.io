@@ -1,5 +1,5 @@
 {
-  "edition": "R6.11-public-projection-9-final-coverage",
+  "edition": "R6.11-public-projection-10-continuity-replay",
   "notice": "自己確認記録用。公開データは未確認を維持し、個人情報・送信は不要。",
   "records": [
     {
@@ -1566,15 +1566,15 @@
       "mappingStatus": [
         {
           "key": "401AC0000000064/7_2",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "consolidated-clause-candidate",
-          "status": "number-difference-observation-not-continuity"
+          "limit": "新設時点の条項。公布法第6条に後続削除指示があり、永続的な現行規定とは扱わない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "401AC0000000064/7_3",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "consolidated-clause-candidate",
-          "status": "number-difference-observation-not-continuity"
+          "limit": "新設時点の条項。公布法第6条に後続削除指示があり、永続的な現行規定とは扱わない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "507AC0000000087/main/4",
@@ -1880,9 +1880,9 @@
       "mappingStatus": [
         {
           "key": "401AC0000000064/12_3",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "consolidated-clause-candidate",
-          "status": "number-difference-observation-not-continuity"
+          "limit": "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。",
+          "relation": "direct-amendment-component",
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "507AC0000000087/main/4",
@@ -2241,9 +2241,9 @@
         },
         {
           "key": "323AC0000000131/219",
-          "limit": "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。",
+          "limit": "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。",
           "relation": "direct-amendment-component",
-          "status": "adopted-component-version-confirmed-continuity-unresolved"
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "507AC0000000039/main/1",
@@ -2497,9 +2497,9 @@
       "mappingStatus": [
         {
           "key": "337AC0000000069/26",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "consolidated-clause-candidate",
-          "status": "number-difference-observation-not-continuity"
+          "limit": "附則からの参照であり、採択修正が被参照条項を直接改正したことを意味しない。",
+          "relation": "explicit-reference-not-direct-amendment",
+          "status": "explicit-reference-and-versions-confirmed"
         },
         {
           "key": "507AC0000000047/supp/8",
@@ -2932,15 +2932,15 @@
       "mappingStatus": [
         {
           "key": "341AC0000000132/33",
-          "limit": "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。",
+          "limit": "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。",
           "relation": "direct-amendment-component",
-          "status": "adopted-component-version-confirmed-continuity-unresolved"
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "341AC0000000132/34",
-          "limit": "対象成分のみ。変更レコード全体・理由・法的効果は完全認定しない。",
+          "limit": "対象成分の新設のみ。旧同番号は別規定であり、法的効果・理由全体の認定ではない。",
           "relation": "direct-amendment-component",
-          "status": "adopted-component-version-confirmed-continuity-unresolved"
+          "status": "adopted-operation-and-version-confirmed"
         },
         {
           "key": "507AC0000000063/main/2",
@@ -5179,9 +5179,9 @@
       "mappingStatus": [
         {
           "key": "129AC0000000089/819",
-          "limit": "旧版の同番号差分は履歴観測。採択修正との対応・同一規定の連続性を証明しない。",
-          "relation": "consolidated-clause-candidate",
-          "status": "number-difference-observation-not-continuity"
+          "limit": "附則からの参照であり、採択修正が被参照条項を直接改正したことを意味しない。",
+          "relation": "explicit-reference-not-direct-amendment",
+          "status": "explicit-reference-and-versions-confirmed"
         },
         {
           "key": "506AC0000000033/supp/19",

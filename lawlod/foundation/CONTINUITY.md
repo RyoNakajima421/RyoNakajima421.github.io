@@ -15,3 +15,5 @@ build.py/probe.py は旧 Foundation 版の再現用。現行の構築コード�
 第8版: expanded-source-audit.json に原本ハッシュの再照合・文書位置・被改正法成分の追加検査を保存。author-review.html は作者の実際の判断を端末内で記録する支援ページであり、公開版の本人確認済み件数は0のまま。source-audit.rq は95変更の確認範囲の一覧。
 
 第9版: 前版の未確認5変更について原案・採択修正・公布法の実照合。原案からの削除は成立条項と区別。全95変更に少なくとも一つの確認済み成分又は処分。全構成要素の完全確認ではない。final-coverage.py と expanded-source-audit.json を参照。
+
+第10版: 旧番号の占有を理由とした未確定3成分を、改正指示の局所化と採択修正の全文再現で照合。全235行の判定範囲を row-audit-v10.csv に明示。追加成分の未確定は expanded-source-audit.json の v10ContinuityReplay を参照。本人確認0件・全成分完全認定なし。

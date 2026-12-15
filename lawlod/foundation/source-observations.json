@@ -1,6 +1,6 @@
 {
   "currentContinuityReceipts": "continuity-source-receipts.json",
-  "edition": "R6.11-public-projection-9-final-coverage",
+  "edition": "R6.11-public-projection-10-continuity-replay",
   "expandedAudit": "expanded-source-audit.json",
   "external": {
     "access": {
