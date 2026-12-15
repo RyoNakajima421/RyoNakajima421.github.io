@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 25
     permissions:
       contents: write
+      actions: read
     outputs:
       commit: ${{ steps.install.outputs.commit }}
       manifest: ${{ steps.install.outputs.manifest }}
@@ -26,6 +27,8 @@ jobs:
           ref: ${{ github.sha }}
       - run: python3 -m pip install rdflib==7.5.0 playwright==1.56.0 beautifulsoup4==4.14.3 PyMuPDF==1.26.6 pyshacl==0.31.0
       - name: Build provision continuity from official documents
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir "$RUNNER_TEMP/site"
           cp .nojekyll index.html "$RUNNER_TEMP/site/"
@@ -110,3 +113,5 @@ jobs:
                   assert r.status==200 and hashlib.sha256(r.read()).hexdigest()==m["files"][name]["sha256"],name
           print("CONTINUITY_LIVE_OK",m["edition"],hashlib.sha256((p/"publication-manifest.json").read_bytes()).hexdigest(),hashlib.sha256((p/"LawLOD_PUBLIC.zip").read_bytes()).hexdigest(),len(m["files"]))
           PY
+
+# Rebuild with historical coverage limits and original award evidence.
