@@ -315,10 +315,11 @@ with fitz.open(stream=jb,filetype="pdf") as pdf:
 rr,hr=history("129AC0000000089")
 def atdate(day,paragraph):
     eligible=[r for r in rr if (r.get("amendment_enforcement_date") or r["law_revision_id"].split("_")[1]).replace("-","")<=day.replace("-","")]
-    assert eligible
-    r=eligible[-1];rid=r["law_revision_id"];j,rec=law(rid,"129AC0000000089");t=clause(j,"819",paragraph)
+    # e-Gov historical coverage starts in 2017; do not pretend the 2015 revision is available.
+    assert rr
+    r=eligible[-1] if eligible else rr[0];rid=r["law_revision_id"];j,rec=law(rid,"129AC0000000089");t=clause(j,"819",paragraph)
     assert t and "一方" in t and "双方又は一方" not in t
-    return {"date":day,"revisionId":rid,"paragraph":paragraph,"article":"819","clauseSha256":sha(t.encode()),"response":rec}
+    return {"date":day,"versionScope":"applicable-revision-observed" if eligible else "earliest-available-post-exam-comparison","revisionId":rid,"paragraph":paragraph,"article":"819","clauseSha256":sha(t.encode()),"response":rec}
 exam_at=atdate("2015-05-17","1");case_at=atdate("2021-02-17","2")
 # Verify exact external graph relationship, including actual TF->statement.
 meta=prior_obs["external"]
@@ -362,11 +363,11 @@ assert not list(G.objects(mu,N.changeURI))
 # Provenance graph for actual court PDF and historical exam context.
 jnode=N["court-90204"];G.add((jnode,RDF.type,N.OfficialJudgmentReference))
 for k,v in {"judgmentURL":judgment_url,"articleKey":"129AC0000000089/819","historicalRevision":case_at["revisionId"],"historicalParagraph":"2","decisionDate":"2021-02-17","referenceRole":"cited-law-not-cause-of-amendment","sourceSha256":jr["sha256"]}.items():add(jnode,k,v,k=="judgmentURL")
-e=N["exam-civil-819"];add(e,"examHistoricalRevision",exam_at["revisionId"]);add(e,"examHistoricalParagraph","1")
+e=N["exam-civil-819"];add(e,"examComparisonRevision",exam_at["revisionId"]);add(e,"examComparisonParagraph","1");add(e,"examVersionScope",exam_at["versionScope"])
 # Actual external SPARQL uses both graphs + verified temporal association.
 external_q="""PREFIX f: <"""+str(N)+""">
 SELECT DISTINCT ?item ?tf ?statement ?examVersion ?judgment ?caseVersion ?revision ?change ?source WHERE {
- ?x a f:ExamLegalReference; f:examItem ?item; f:examTF ?tf; f:examStatement ?statement; f:examHistoricalRevision ?examVersion; f:articleKey ?key; f:changeURI ?change .
+ ?x a f:ExamLegalReference; f:examItem ?item; f:examTF ?tf; f:examStatement ?statement; f:examComparisonRevision ?examVersion; f:articleKey ?key; f:changeURI ?change .
  ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf .
  ?statement ?p ?literal . FILTER(isLiteral(?literal))
  ?j a f:OfficialJudgmentReference; f:articleKey ?key; f:judgmentURL ?judgment; f:historicalRevision ?caseVersion .
@@ -404,7 +405,7 @@ queries["reverse"]=pre+"""SELECT ?key ?title ?status ?relation ?type ?continuity
  ?a a f:CurrentReasonAssessment; f:changeURI ?c; f:sourceURL ?source .
 } ORDER BY ?key ?title ?source"""
 queries["external"]=pre+"""SELECT ?exam ?examVersion ?judgment ?caseVersion ?title ?after ?source WHERE {
- ?x a f:ExamLegalReference; f:examItem ?exam; f:articleKey ?key; f:changeURI ?c; f:examHistoricalRevision ?examVersion .
+ ?x a f:ExamLegalReference; f:examItem ?exam; f:articleKey ?key; f:changeURI ?c; f:examComparisonRevision ?examVersion .
  ?j a f:OfficialJudgmentReference; f:articleKey ?key; f:judgmentURL ?judgment; f:historicalRevision ?caseVersion .
  ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?c; f:mappingStatus "explicit-reference-and-versions-confirmed"; f:revisionAfter ?after .
  ?c f:title ?title . ?r a f:CurrentReasonAssessment; f:changeURI ?c; f:sourceURL ?source .
@@ -462,7 +463,7 @@ s=s[:start]+new+s[end:]
 s=s.replace("検証済みの直接改正成分と参照条項、未確認の位置を混同しません。","施行法の条項履歴、公布法内の文書位置、国会の原案・採択修正、参照条項を区別します。")
 # Replace old external description with exact new case/exam chronology.
 a=s.index('<section><h2>受賞作品「司法試験問題LOD」');b=s.index("</section>",a)+len("</section>")
-s=s[:a]+'<section><h2>司法試験・判決・立法過程を法令版で接続</h2><p>2015年司法試験民法第29問第3ステートメントは当時の民法819条1項に関する論点。2021年2月17日判決は旧819条2項を参照。2026年施行の819条と、それを明示参照する令和6年法律第33号附則18条を区別して結合します。旧設問の再採点や判決が法改正の原因だったとの認定はしません。</p><p>'+link(judgment_url,"裁判所公開判決（実PDF）")+' ／ '+link(meta["sourceURL"],"司法試験問題LOD")+' ／ '+link("external-continuity-results.json","外部RDF実結合・歴史版・判決出典")+'。外部グラフ94,840トリプルを実取得し横断SPARQLを実行しました。</p><p>2024年度受賞「日本の判例データ」は公開フォルダとIDR利用条件を調査しました。利用可能な受賞RDFの実物・再利用許諾は未確認。IDRの研究限定データは使用・再配布しません。今回の判決は裁判所の一次資料から独自に接続したもので、受賞作品RDFとの実結合とは別です。'+link(award,"受賞作品")+' ／ '+link(policy,"IDR利用規約")+'</p></section>'+s[b:]
+s=s[:a]+'<section><h2>司法試験・判決・立法過程を法令版で接続</h2><p>2015年司法試験民法第29問第3ステートメントは民法819条1項に関する論点。e-Govの履歴提供範囲外のため2015年時点の版IDは未確認であり、取得可能な最古版を旧法比較用に使用します。2021年2月17日判決は旧819条2項を参照。2026年施行の819条と、それを明示参照する令和6年法律第33号附則18条を区別して結合します。旧設問の再採点や判決が法改正の原因だったとの認定はしません。</p><p>'+link(judgment_url,"裁判所公開判決（実PDF）")+' ／ '+link(meta["sourceURL"],"司法試験問題LOD")+' ／ '+link("external-continuity-results.json","外部RDF実結合・歴史版・判決出典")+'。外部グラフ94,840トリプルを実取得し横断SPARQLを実行しました。</p><p>2024年度受賞「日本の判例データ」は公開フォルダとIDR利用条件を調査しました。利用可能な受賞RDFの実物・再利用許諾は未確認。IDRの研究限定データは使用・再配布しません。今回の判決は裁判所の一次資料から独自に接続したもので、受賞作品RDFとの実結合とは別です。'+link(award,"受賞作品")+' ／ '+link(policy,"IDR利用規約")+'</p></section>'+s[b:]
 f.write_text(s)
 f=p/"query.html";s=f.read_text().replace('</select>','<option value="continuity">明示された条番号の移動</option></select>',1);f.write_text(s)
 # Local lookup exposes distinct axes and status; search term never transmitted.
