@@ -22,7 +22,7 @@
     "sources": 401
   },
   "dataEdition": "R6.11-public-projection-10-continuity-replay",
-  "edition": "R6.11-public-projection-10-continuity-replay-judge-4",
+  "edition": "R6.11-public-projection-10-continuity-replay-judge-5",
   "editorialRevision": {
     "authorMotivationConfirmedInConversation": true,
     "changedPublicFiles": [
@@ -98870,8 +98870,8 @@
       "sha256": "e30fd088ea15fac413c08026808392e24f9194c30188ac48b46cf4221d23066d"
     },
     "judge/index.html": {
-      "bytes": 11044,
-      "sha256": "d25653543a26f9054a78ee38b885cb4ef30ac0da7d1f34a526560fed4123250d"
+      "bytes": 11378,
+      "sha256": "3ecc528eba2e5bbcfb1d8054ed33918176c9b8ea8720f352560c2c1822eb25ab"
     },
     "judge/overview.css": {
       "bytes": 692,
@@ -98902,8 +98902,8 @@
       "sha256": "20955e048cf16721d8fd24dd5771c187e3843980a1e76c2378f7c5bf1d45169d"
     },
     "quality.html": {
-      "bytes": 8616,
-      "sha256": "00b42b5e1706e2e07e2e98893c272d96e22bf3c45c7d033cb3a26411264ed92b"
+      "bytes": 9132,
+      "sha256": "e04399a2f505ac95bc5c6b2bf0e0e33f221eba7a94816d164db7c97b37df1861"
     },
     "readable-changes.csv": {
       "bytes": 82956,
@@ -99710,7 +99710,16 @@
     "sharedHomeLinkLabel": "トップ",
     "sourceDataUnchanged": true
   },
-  "previousManifestSha256": "e40ec8638f19b1e1995cb2f5e2534093a37112101d3a29713011e2fbcf166584",
+  "previousManifestSha256": "cca0d40fa84dc9fd18adfdc4d982c528824c86383f4cf328956113cba090c2b7",
+  "purposeRevision": {
+    "changedPublicFiles": [
+      "judge/index.html",
+      "quality.html"
+    ],
+    "doesNotClaimAbsenceOfBias": true,
+    "purposeText": "本作品は、立法過程に関する一次資料へのアクセスと、その理解を支援することを目的としています。特定の政党・政治家・政策への支持や反対を表明するものではなく、政策の是非を評価するものでもありません。",
+    "sourceDataUnchanged": true
+  },
   "researchSupplement": {
     "additionalSourceAwareReplayExact": 1,
     "changeSpeechPairs": 167,
