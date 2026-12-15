@@ -64,9 +64,11 @@ jobs:
         with:
           path: ${{ runner.temp }}/site
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
         with:
           name: foundation-release-receipts
           path: |
+            ${{ runner.temp }}/foundation-observations/source-observations.json
             ${{ runner.temp }}/ui-review
             ${{ runner.temp }}/site/lawlod/foundation/results.json
             ${{ runner.temp }}/site/lawlod/foundation/source-observations.json
