@@ -338,6 +338,55 @@ edges=[str(pr) for pr in eg.predicates(tf,stmt)]
 statement_literals=[str(o) for s,pr,o in eg.triples((stmt,None,None)) if isinstance(o,Literal)]
 s=norm(" ".join(statement_literals));assert "親権" in s and ("離婚" in s or "婚姻" in s)
 ext={"awardDataset":award,"awardFolder":folder,"access":external_access,"awardDatasetReuse":"not-verified; public folder contents/license not established; no controlled IDR data used","officialJudgment":jr,"judgmentLawVersion":case_at,"examLawVersion":exam_at,"revisedCivilLaw":cr1,"examSource":er,"examGraphTriples":len(eg),"examItem":str(item),"examTF":str(tf),"examStatement":str(stmt),"tfToStatementPredicates":edges,"examStatementSha256":sha(s.encode()),"sourceWork":meta["sourceURL"],"license":meta["license"],"limit":"判決の参照条項と旧司法試験の論点、公布法の周知参照を法令ID・条番号で結合。判決が後の国会修正の原因であるとは認定しない。判例受賞作品のRDF自体は利用していない。"}
+# The original award edition is CC BY 4.0, independent of the NII controlled
+# dataset. The downloaded archive was real, but full parsing encountered
+# malformed Turtle. A target-only receipt must contain an actual source edge
+# linking the court record to its official identifier before a join is claimed.
+ext["awardDatasetReuse"]="2024 original archive obtained; VoID CC BY 4.0 verified; strict full parse failed; no NII restricted data used"
+ext["awardOriginalEdition"]={"version":"V1.1 (2024-12-12)","license":"https://creativecommons.org/licenses/by/4.0/","authors":"西野文人・佐藤健","archiveBytes":191776687,"voidURL":"https://drive.google.com/file/d/1y8jSDMCX0_lkc5lQ8Z4kADJ9EtoS7yth/view","voidSha256":"73548e2676d589f7480585c3c80e5587daa84d982c63775dadc7e6b726aa8aa9","readmeSha256":"63b8f6660898a73880551620d396a70586f0d15c8b92f0f1166a8effb10fa8c4","fullParseRun":"https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49444037937","targetProbeRun":"https://github.com/RyoNakajima421/RyoNakajima421.github.io/actions/runs/49444543974"}
+award_graph=Graph();award_identity=None
+receipt_path=Path("lawlod-review/award-case-receipt-2026-12-15.json")
+if not receipt_path.exists():
+    # Optional, exact CI artifact from the target-only source probe.
+    import os,subprocess,tempfile
+    if os.environ.get("GH_TOKEN"):
+        try:
+            temp=Path(tempfile.mkdtemp())
+            subprocess.run(["gh","run","download","49444543974","-n","award-case-receipt","-D",str(temp)],check=True,timeout=35,stdout=subprocess.DEVNULL)
+            receipt_path=temp/"receipt.json"
+        except Exception:pass
+if receipt_path.exists():
+    ap=json.loads(receipt_path.read_bytes())
+    assert ap["sourceWork"]==award and ap["license"]=="https://creativecommons.org/licenses/by/4.0/" and ap["void"]["sha256"]==ext["awardOriginalEdition"]["voidSha256"] and ap["archive"]["size"]==191776687
+    ext["awardTargetProbe"]={"archive":ap["archive"],"members":ap["members"],"scope":ap["scope"],"candidateEdges":len(ap["candidateIRIEdges"])}
+    # Only actual official-document URL edges or exact case-law clause IRIs.
+    # Never publish other case metadata or unrelated parties' personal data.
+    def is_case(u):
+        return bool(re.search(r"[/#][TJD]0?90204$",u))
+    def is_official(u):
+        return bool(re.search(r"^https?://(?:www\.)?courts\.go\.jp/.*(?:hanrei-pdf-90204\.pdf|[?&]id=90204(?:$|&)|[/]90204(?:$|/))",u))
+    def is_clause(u):
+        v=urllib.parse.unquote(u)
+        return ("129AC0000000089" in v or "民法" in v) and bool(re.search(r"(?:[/_#]|第)819(?:$|[/_#条])",v))
+    for x in ap["candidateIRIEdges"]:
+        if "o" not in x:continue
+        a,b,c=x["s"],x["p"],x["o"]
+        if is_case(a) and (is_official(c) or is_clause(c)):
+            award_graph.add(tuple(map(URIRef,(a,b,c))))
+            if is_official(c) and award_identity is None:award_identity=(a,b,c)
+    # Explicit same-case law edge can establish the narrower clause-reference
+    # join if the original resource ID convention and cited clause both match.
+    if award_identity is None:
+        for a,b,c in award_graph:
+            if is_case(str(a)) and is_clause(str(c)):
+                award_identity=tuple(map(str,(a,b,c)));break
+    if award_identity:
+        ext["awardDatasetReuse"]="exact target-only RDF edge retrieved from original CC BY 4.0 release; full archive not conformant"
+        ext["awardIdentityEdge"]=list(award_identity)
+        ext["awardIdentityScope"]="case identifier and official document URI or cited article IRI; independent PDF verifies exact paragraph"
+        ext["limit"]=ext["limit"].replace("判例受賞作品のRDF自体は利用していない。","受賞版の対象判決の実RDF辺を限定再利用。")
+        award_graph.serialize(p/"award-case-extract.ttl",format="turtle")
+
 # Reconstruct current graph in place, preserving stable bridge resource IDs and
 # all original reason judgments. Historical layer only in prior fixed commit.
 G=Graph().parse(BASE/"foundation/foundation.ttl")
@@ -363,6 +412,11 @@ assert not list(G.objects(mu,N.changeURI))
 # Provenance graph for actual court PDF and historical exam context.
 jnode=N["court-90204"];G.add((jnode,RDF.type,N.OfficialJudgmentReference))
 for k,v in {"judgmentURL":judgment_url,"articleKey":"129AC0000000089/819","historicalRevision":case_at["revisionId"],"historicalParagraph":"2","decisionDate":"2021-02-17","referenceRole":"cited-law-not-cause-of-amendment","sourceSha256":jr["sha256"]}.items():add(jnode,k,v,k=="judgmentURL")
+if award_identity:
+    for t in award_graph:G.add(t)
+    add(jnode,"awardCaseResource",award_identity[0],True);add(jnode,"awardEvidencePredicate",award_identity[1],True);add(jnode,"awardEvidenceObject",award_identity[2],True)
+    G.add((jnode,DCTERMS.source,URIRef(award)))
+    G.add((jnode,DCTERMS.license,URIRef("https://creativecommons.org/licenses/by/4.0/")))
 e=N["exam-civil-819"];add(e,"examComparisonRevision",exam_at["revisionId"]);add(e,"examComparisonParagraph","1");add(e,"examVersionScope",exam_at["versionScope"])
 # Actual external SPARQL uses both graphs + verified temporal association.
 external_q="""PREFIX f: <"""+str(N)+""">
@@ -374,6 +428,8 @@ SELECT DISTINCT ?item ?tf ?statement ?examVersion ?judgment ?caseVersion ?revisi
  ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?change; f:mappingStatus "explicit-reference-and-versions-confirmed"; f:revisionAfter ?revision .
  ?r a f:CurrentReasonAssessment; f:changeURI ?change; f:sourceURL ?source .
 } ORDER BY ?source"""
+if award_identity:
+    external_q=external_q.replace("?caseVersion ?revision","?caseVersion ?awardCase ?revision").replace(" ?b a f:ArticleBridge;", " ?j f:awardCaseResource ?awardCase; f:awardEvidencePredicate ?ap; f:awardEvidenceObject ?ao .\n ?awardCase ?ap ?ao .\n ?b a f:ArticleBridge;")
 erows=list((G+eg).query(external_q));assert erows
 ext["actualExternalQuery"]=external_q;ext["actualExternalResultRows"]=len(erows)
 # No external copyrighted literal output. Query results consist of identifiers.
@@ -410,6 +466,8 @@ queries["external"]=pre+"""SELECT ?exam ?examVersion ?judgment ?caseVersion ?tit
  ?b a f:ArticleBridge; f:articleKey ?key; f:changeURI ?c; f:mappingStatus "explicit-reference-and-versions-confirmed"; f:revisionAfter ?after .
  ?c f:title ?title . ?r a f:CurrentReasonAssessment; f:changeURI ?c; f:sourceURL ?source .
 } ORDER BY ?source"""
+if award_identity:
+    queries["external"]=queries["external"].replace("?caseVersion ?title","?caseVersion ?awardCase ?title").replace(" ?b a f:ArticleBridge;", " ?j f:awardCaseResource ?awardCase; f:awardEvidencePredicate ?ap; f:awardEvidenceObject ?ao .\n ?awardCase ?ap ?ao .\n ?b a f:ArticleBridge;")
 queries["continuity"]=pre+"""SELECT ?law ?before ?after ?type ?status WHERE {
  ?m a f:ProvisionMovement; f:targetLawId ?law; f:before_article ?before; f:after_article ?after; f:change_type ?type; f:continuity_status ?status .
  UNION_DUMMY
@@ -447,7 +505,7 @@ assert not validate(bad,shacl_graph=sh,advanced=True)[0]
 strict=[r for r in bridges if r["mappingStatus"]=="adopted-operation-and-version-confirmed"]
 positions=[r for r in bridges if r["mappingStatus"]=="document-position-cross-source-confirmed"]
 refrows=[r for r in bridges if r["mappingStatus"]=="explicit-reference-and-versions-confirmed"]
-results={"edition":ED,"baseManifest":PIN,"selectedChanges":95,"reasonLinks":213,"bridgeRows":len(bridges),"strictDirectRows":len(strict),"strictDirectChanges":len({r["changeId"] for r in strict}),"strictDirectBills":len({r["billId"] for r in strict}),"documentPositionRows":len(positions),"documentPositionChanges":len({r["changeId"] for r in positions}),"documentPositionBills":len({r["billId"] for r in positions}),"explicitReferenceRows":len(refrows),"documentSourcesRetrieved":sum("sha256" in r for _,r in D.values()),"documentSourcesTargeted":len(D),"billOperationConfirmedRows":sum(r["continuity_status"]=="bill-operation-confirmed" for r in bridges),"currentGraphTriples":len(G),"shaclConforms":True,"negativeSHACLTest":True,"queryRows":{k:len(v["rows"]) for k,v in qr.items()},"externalRealJoinRows":len(erows),"historicalRecordMixed":[17,32],"speechSpecificMixed":[5,24],"humanAuthorConfirmed":0,"awardJudgmentDatasetJoinVerified":False,"officialJudgmentJoinVerified":True,"limitations":["公布法の文書位置と被改正法の履歴を区別。","旧同番号比較は連続性を示さないため候補に戻した。","原案からの削除は既存法の廃止ではない。","未確認の条項対応と本人確認を認定しない。"]}
+results={"edition":ED,"baseManifest":PIN,"selectedChanges":95,"reasonLinks":213,"bridgeRows":len(bridges),"strictDirectRows":len(strict),"strictDirectChanges":len({r["changeId"] for r in strict}),"strictDirectBills":len({r["billId"] for r in strict}),"documentPositionRows":len(positions),"documentPositionChanges":len({r["changeId"] for r in positions}),"documentPositionBills":len({r["billId"] for r in positions}),"explicitReferenceRows":len(refrows),"documentSourcesRetrieved":sum("sha256" in r for _,r in D.values()),"documentSourcesTargeted":len(D),"billOperationConfirmedRows":sum(r["continuity_status"]=="bill-operation-confirmed" for r in bridges),"currentGraphTriples":len(G),"shaclConforms":True,"negativeSHACLTest":True,"queryRows":{k:len(v["rows"]) for k,v in qr.items()},"externalRealJoinRows":len(erows),"historicalRecordMixed":[17,32],"speechSpecificMixed":[5,24],"humanAuthorConfirmed":0,"awardJudgmentDatasetJoinVerified":bool(award_identity),"officialJudgmentJoinVerified":True,"limitations":["公布法の文書位置と被改正法の履歴を区別。","旧同番号比較は連続性を示さないため候補に戻した。","原案からの削除は既存法の廃止ではない。","未確認の条項対応と本人確認を認定しない。"]}
 dump(p/"results.json",results)
 # Update front and foundation, with exact counts and accessible links.
 def link(url,label):return '<a href="'+h(url)+'" rel="noreferrer">'+h(label)+'</a>'
@@ -463,7 +521,7 @@ s=s[:start]+new+s[end:]
 s=s.replace("検証済みの直接改正成分と参照条項、未確認の位置を混同しません。","施行法の条項履歴、公布法内の文書位置、国会の原案・採択修正、参照条項を区別します。")
 # Replace old external description with exact new case/exam chronology.
 a=s.index('<section><h2>受賞作品「司法試験問題LOD」');b=s.index("</section>",a)+len("</section>")
-s=s[:a]+'<section><h2>司法試験・判決・立法過程を法令版で接続</h2><p>2015年司法試験民法第29問第3ステートメントは民法819条1項に関する論点。e-Govの履歴提供範囲外のため2015年時点の版IDは未確認であり、取得可能な最古版を旧法比較用に使用します。2021年2月17日判決は旧819条2項を参照。2026年施行の819条と、それを明示参照する令和6年法律第33号附則18条を区別して結合します。旧設問の再採点や判決が法改正の原因だったとの認定はしません。</p><p>'+link(judgment_url,"裁判所公開判決（実PDF）")+' ／ '+link(meta["sourceURL"],"司法試験問題LOD")+' ／ '+link("external-continuity-results.json","外部RDF実結合・歴史版・判決出典")+'。外部グラフ94,840トリプルを実取得し横断SPARQLを実行しました。</p><p>2024年度受賞「日本の判例データ」は公開フォルダとIDR利用条件を調査しました。利用可能な受賞RDFの実物・再利用許諾は未確認。IDRの研究限定データは使用・再配布しません。今回の判決は裁判所の一次資料から独自に接続したもので、受賞作品RDFとの実結合とは別です。'+link(award,"受賞作品")+' ／ '+link(policy,"IDR利用規約")+'</p></section>'+s[b:]
+s=s[:a]+'<section><h2>司法試験・判決・立法過程を法令版で接続</h2><p>2015年司法試験民法第29問第3ステートメントは民法819条1項に関する論点。e-Govの履歴提供範囲外のため2015年時点の版IDは未確認であり、取得可能な最古版を旧法比較用に使用します。2021年2月17日判決は旧819条2項を参照。2026年施行の819条と、それを明示参照する令和6年法律第33号附則18条を区別して結合します。旧設問の再採点や判決が法改正の原因だったとの認定はしません。</p><p>'+link(judgment_url,"裁判所公開判決（実PDF）")+' ／ '+link(meta["sourceURL"],"司法試験問題LOD")+' ／ '+link("external-continuity-results.json","外部RDF実結合・歴史版・判決出典")+'。外部グラフ94,840トリプルを実取得し横断SPARQLを実行しました。</p><p>2024年度受賞「日本の判例データ」の原版ZIPを取得し、VoIDのCC BY 4.0を確認しました。全件の厳密パースは元データの構文エラーで失敗しました。IDRの研究限定データは使用しません。'+("対象判決の受賞版RDF辺を実際に取り出し、一次資料と併せて横断結合しました。"+link("award-case-extract.ttl","限定再利用したRDF")+"。" if award_identity else "対象判決の受賞版RDF実結合は未確定です。裁判所の一次資料からの接続とは区別します。")+''+link(award,"受賞作品")+' ／ '+link(policy,"IDR利用規約")+'</p></section>'+s[b:]
 f.write_text(s)
 f=p/"query.html";s=f.read_text().replace('</select>','<option value="continuity">明示された条番号の移動</option></select>',1);f.write_text(s)
 # Local lookup exposes distinct axes and status; search term never transmitted.
@@ -487,7 +545,7 @@ document-position-cross-source-confirmed は公布文書位置のe-Gov本文断�
 指定成分の採択修正と法令版を照合したもの。参照条項は別の関係。
 source-observations.json と continuity-source-receipts.json が現行の来歴。
 build.py/probe.py は旧 Foundation 版の再現用。現行の構築コードは continuity-build.py。
-作者本人の確認は未記録。独立査読・受賞判例LODの利用を認定しない。
+作者本人の確認は未記録。独立査読は認定しない。受賞判例LODの利用可否と限定再利用の有無は external-continuity-results.json を参照。
 """)
 shutil.copy2(Path(__file__),p/"continuity-build.py")
 m=json.loads((OUT/"publication-manifest.json").read_bytes());m["previousManifestSha256"]=PIN;m["edition"]=ED;m["foundation"]=results
