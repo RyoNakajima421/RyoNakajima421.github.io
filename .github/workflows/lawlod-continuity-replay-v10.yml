@@ -1,0 +1,58 @@
+name: Verify LawLOD V10 exact continuity replay candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lawlod-continuity-replay-v10.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-v10-candidate
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - run: python3 -m pip install rdflib==7.5.0 playwright==1.56.0 beautifulsoup4==4.14.3 PyMuPDF==1.26.6 pyshacl==0.31.0
+      - name: Build provision continuity from official documents
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          cp .nojekyll index.html "$RUNNER_TEMP/site/"
+          python3 -B tools/lawlod_continuity/continuity_replay_v10.py "$RUNNER_TEMP/site/lawlod"
+          python3 -B "$RUNNER_TEMP/site/lawlod/verify_release.py"
+          python3 -B "$RUNNER_TEMP/site/lawlod/review/score_evaluation.py" --self-test
+      - name: Re-run browser acceptance and research reproducibility checks
+        run: |
+          python3 -m playwright install --with-deps chromium
+          python3 -B tools/lawlod_v4/browser.py "$RUNNER_TEMP/site/lawlod"
+          python3 -B tools/lawlod_ui/browser.py "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/ui-review"
+          python3 -B tools/lawlod_foundation/browser.py "$RUNNER_TEMP/site/lawlod"
+          python3 -B "$RUNNER_TEMP/site/lawlod/review/research.py" "$RUNNER_TEMP/site/lawlod" "$RUNNER_TEMP/reproduced"
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          r=Path(os.environ["RUNNER_TEMP"])
+          for f in (r/"reproduced").iterdir():
+              assert f.read_bytes()==(r/"site/lawlod/review/study"/f.name).read_bytes(),f.name
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lawlod-v10-verified-candidate
+          path: |
+            ${{ runner.temp }}/site/lawlod/LawLOD_PUBLIC.zip
+            ${{ runner.temp }}/site/lawlod/publication-manifest.json
+            ${{ runner.temp }}/site/lawlod/foundation/results.json
+            ${{ runner.temp }}/site/lawlod/foundation/expanded-source-audit.json
+            ${{ runner.temp }}/site/lawlod/foundation/row-audit-v10.csv
+          retention-days: 30
