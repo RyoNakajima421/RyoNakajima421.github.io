@@ -1,0 +1,48 @@
+{
+  "anyRelatedAsIndividual": {
+    "nonIndividualBySourceLabel": 59,
+    "selected": 167
+  },
+  "causalCertification": false,
+  "comparisonCounts": {
+    "both-individual": 70,
+    "neither-individual": 37,
+    "record-only-individual": 22,
+    "source-only-individual": 38
+  },
+  "dataEdition": "R6.11-public-projection-10-continuity-replay",
+  "distinctPairs": 167,
+  "distinctSpeeches": 123,
+  "fullSpeechLinks": 178,
+  "humanTimeOrErrorMeasured": false,
+  "independentHumanReview": false,
+  "inputs": {
+    "foundation/current-reason-assessments.csv": "b38a63346aa21da03c9ce93fa4f727a5e5188cfe81c136e4df8e2c3300afbb54",
+    "links.csv": "770e00245b966ffb8c4db4604eccfb55198b6d00dc531f20b457f7f180a6e702",
+    "readable-changes.csv": "03d4bea80fd920c2411c950ff937e4d4928574ee2799b20637793e0a90822329",
+    "review/full-speech-semantic-review-2026-12-14-part1.csv": "4f3295c65962b335b8dcf825fa04694975ed52feb38f602224be4c61ab558b01",
+    "review/full-speech-semantic-review-2026-12-14-part2.csv": "22c81b070d49c3250d0fed4c87b890d4066c2b002589d45c63cc938297f1744d",
+    "review/full-speech-semantic-review-2026-12-14-part3.csv": "41d7876ad249ab9920c89073b552934fe459bb11d2f64027c9f85fcf8b8bc081",
+    "review/study/results.json": "f16a1ee4dad1aedd341dbfdaf799fbe355a51e150834a7e6fdf06fcecca683a3",
+    "review/study/speech-assessments.nt": "0c1833769154d02222129f22c5a16dcdc14a6decc0cd195d37e0a9f2ad0b1ba9"
+  },
+  "mixedSpeeches": 5,
+  "reasonLinksOutsideSpeechSubset": 35,
+  "recordLabelCopiedToEachSource": {
+    "missedIndividualBySourceLabel": 38,
+    "nonIndividualBreakdown": {
+      "context-only": 12,
+      "description-only": 4,
+      "package-explanation": 6
+    },
+    "notIndividualBySourceLabel": 22,
+    "selected": 92,
+    "sourceLabelAlsoIndividual": 70
+  },
+  "scope": "AI-assisted source labels as comparison reference, not independent ground truth or observed user errors",
+  "sharedSpeeches": 24,
+  "sourceSpecific": {
+    "other": 59,
+    "selectedIndividual": 108
+  }
+}

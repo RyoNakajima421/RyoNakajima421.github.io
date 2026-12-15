@@ -21,7 +21,8 @@
     "referenceTriples": 49002,
     "sources": 401
   },
-  "edition": "R6.11-public-projection-10-continuity-replay",
+  "dataEdition": "R6.11-public-projection-10-continuity-replay",
+  "edition": "R6.11-public-projection-10-continuity-replay-judge-1",
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
     "examIdentityJoins": 2,
@@ -98847,8 +98848,32 @@
       "sha256": "308c9d07c630478a2381945eef5fb7c08b46e608787756d98dcb23ae6608fb5c"
     },
     "index.html": {
-      "bytes": 5545,
-      "sha256": "ec0a8ccfe9252ed459652e8a3926daed1e53131cb717df809d6e7a6078671b79"
+      "bytes": 5742,
+      "sha256": "d2edd1bcbccc3bb41486b9c0aad1bd072aac0241fc3b110f08cccfae91775caa"
+    },
+    "judge/compare.py": {
+      "bytes": 5291,
+      "sha256": "4f8a1050b626d592e0eebc5e0a9b90c7ee3478ba6388c25ac9d65e72b0b95305"
+    },
+    "judge/comparison.json": {
+      "bytes": 1995,
+      "sha256": "e30fd088ea15fac413c08026808392e24f9194c30188ac48b46cf4221d23066d"
+    },
+    "judge/index.html": {
+      "bytes": 6660,
+      "sha256": "798330e931fb2e3dbb17c930ba77ae4ad6573b7d3ea06eadf3f661e24191307b"
+    },
+    "judge/overview.css": {
+      "bytes": 692,
+      "sha256": "70da3ee621b26e49dbe03ee0344dd0c2d64d0997d4954be5a2a483cad069bb52"
+    },
+    "judge/pairs.csv": {
+      "bytes": 86065,
+      "sha256": "e77f51fe9a339d4429a644caa89127e1a1b5616ee92788fa0a9bd6d0f1453a4c"
+    },
+    "judge/source-pairs.rq": {
+      "bytes": 264,
+      "sha256": "9a9e848bff2b87b21a82d0063ffb3ca86a4636c15c3ba6557f4cffcc53513d5f"
     },
     "law-amendment-linked.jsonld": {
       "bytes": 825248,
@@ -99551,7 +99576,15 @@
     "strictDirectRows": 24,
     "versionComponentContinuityUnresolvedRows": 0
   },
-  "previousManifestSha256": "95618ff01eda0262636497c32cefc76396e8e7944263a994f87556efad001548",
+  "judgePresentation": {
+    "comparison": "judge/comparison.json",
+    "data": "judge/pairs.csv",
+    "humanTimingMeasured": false,
+    "independentHumanReview": false,
+    "overview": "judge/index.html",
+    "sourceDataUnchanged": true
+  },
+  "previousManifestSha256": "b5b241c935c570ae3a6a3bc00fa014cb8d84ab4bc3dc26650cb83169e866bc9d",
   "researchSupplement": {
     "additionalSourceAwareReplayExact": 1,
     "changeSpeechPairs": 167,

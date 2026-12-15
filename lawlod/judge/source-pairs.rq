@@ -1,0 +1,5 @@
+PREFIX v: <https://ryonakajima421.github.io/lawlod/review/index.html#>
+SELECT DISTINCT ?speech ?change ?assessment
+WHERE { ?r a v:SourceSpecificAssessment ; v:speechID ?speech ;
+ v:change ?change ; v:assessment ?assessment . }
+ORDER BY ?speech ?change ?assessment
