@@ -22,13 +22,15 @@
     "sources": 401
   },
   "dataEdition": "R6.11-public-projection-10-continuity-replay",
-  "edition": "R6.11-public-projection-10-continuity-replay-judge-2",
+  "edition": "R6.11-public-projection-10-continuity-replay-judge-3",
   "editorialRevision": {
     "authorMotivationConfirmedInConversation": true,
     "changedPublicFiles": [
-      "judge/index.html"
+      "judge/index.html",
+      "quality.html"
     ],
     "independentHumanReview": false,
+    "postMarchPolicy": "best-effort fixed release and identifier preservation; no fixed update cadence",
     "sourceDataUnchanged": true
   },
   "extensionCounts": {
@@ -98868,8 +98870,8 @@
       "sha256": "e30fd088ea15fac413c08026808392e24f9194c30188ac48b46cf4221d23066d"
     },
     "judge/index.html": {
-      "bytes": 10130,
-      "sha256": "8587f24e77fba47541907a582390fdf112e637af3a2b29845408d63f5c33aaa1"
+      "bytes": 10520,
+      "sha256": "ac738c36400db14cfbfdb8ad577a478bd2b9f5ef387a4cec1c8b688edccc7531"
     },
     "judge/overview.css": {
       "bytes": 692,
@@ -98900,8 +98902,8 @@
       "sha256": "20955e048cf16721d8fd24dd5771c187e3843980a1e76c2378f7c5bf1d45169d"
     },
     "quality.html": {
-      "bytes": 8379,
-      "sha256": "6ca3a92595b24eb9ef9c0a104a34e8e7b28756a21cf3da81e5711609a50a91b2"
+      "bytes": 8613,
+      "sha256": "5ff87279db70661ad8de8bc98f6d69d24f382cab66bfcdf7293b941b49b27a4c"
     },
     "readable-changes.csv": {
       "bytes": 82956,
@@ -99592,7 +99594,7 @@
     "overview": "judge/index.html",
     "sourceDataUnchanged": true
   },
-  "previousManifestSha256": "9958b2b96b34e0246c09d7bef3c7b7bf9924882c624b8b37491b1c64ebbea325",
+  "previousManifestSha256": "6eb02e841c32cb93ef52b3f26f3eb187cf38eac8dde2d349d81a5431e0a81754",
   "researchSupplement": {
     "additionalSourceAwareReplayExact": 1,
     "changeSpeechPairs": 167,
