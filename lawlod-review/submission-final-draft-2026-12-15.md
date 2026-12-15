@@ -1,7 +1,7 @@
 # LODチャレンジ2026 応募用最終原稿（条項連続性・判例LOD連携版）
 
 ## 応募作品名・部門
-法律のこの一文は、なぜ変わった？ ― 立法過程LOD（LawLOD）
+法律のこの一文は、なぜ変わった？ ― 立法過程LOD
 データ作成部門
 
 作品URL（概要への直接リンクを推奨）: https://ryonakajima421.github.io/lawlod/judge/index.html

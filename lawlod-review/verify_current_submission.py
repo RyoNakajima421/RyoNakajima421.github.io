@@ -10,7 +10,7 @@ def rows(p):
 def check(root,require_v10=False):
     m=json.loads((root/"publication-manifest.json").read_bytes())
     r=json.loads((root/"foundation/results.json").read_bytes())
-    assert m["foundation"]==r and (m["edition"]==r["edition"] or m.get("dataEdition")==r["edition"] and m["edition"] in (r["edition"]+"-judge-1",r["edition"]+"-judge-2",r["edition"]+"-judge-3"))
+    assert m["foundation"]==r and (m["edition"]==r["edition"] or m.get("dataEdition")==r["edition"] and m["edition"] in (r["edition"]+"-judge-1",r["edition"]+"-judge-2",r["edition"]+"-judge-3",r["edition"]+"-judge-4"))
     assert r["selectedChanges"]==95 and r["bridgeRows"]==235 and r["reasonLinks"]==213
     assert r["humanAuthorConfirmed"]==0 and r["allComponentsFullyCertified"] is False
     assert r["recordsWithVerifiedComponentOrDisposition"]==95
@@ -19,7 +19,7 @@ def check(root,require_v10=False):
         assert not require_v10
         return m,r
     assert r["edition"]=="R6.11-public-projection-10-continuity-replay"
-    if m["edition"].endswith(("-judge-1","-judge-2","-judge-3")):
+    if m["edition"].endswith(("-judge-1","-judge-2","-judge-3","-judge-4")):
         j=json.loads((root/"judge/comparison.json").read_bytes())
         assert j["comparisonCounts"]=={"both-individual":70,"neither-individual":37,"record-only-individual":22,"source-only-individual":38}
         assert j["independentHumanReview"] is False and j["humanTimeOrErrorMeasured"] is False
