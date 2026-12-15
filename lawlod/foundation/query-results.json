@@ -235,10 +235,10 @@
       [
         "129AC0000000089/766",
         "子の監護について父母への啓発を行う",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
+        "explicit-reference-and-versions-confirmed",
+        "explicit-reference-not-direct-amendment",
+        "reference",
+        "referenced-provision-not-identity-claim",
         "766",
         "766",
         "https://kokkai.ndl.go.jp/simple/txt/121305254X02120240416/17"
@@ -268,22 +268,22 @@
       [
         "129AC0000000089/824_2",
         "親権者の定め方などを国民に周知",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "824_2",
+        "explicit-reference-and-versions-confirmed",
+        "explicit-reference-not-direct-amendment",
+        "reference",
+        "referenced-provision-not-identity-claim",
+        "",
         "824_2",
         "https://kokkai.ndl.go.jp/simple/txt/121305254X02120240416/17"
       ],
       [
         "129AC0000000089/824_2",
         "親権者の定め方などを国民に周知",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "824_2",
+        "explicit-reference-and-versions-confirmed",
+        "explicit-reference-not-direct-amendment",
+        "reference",
+        "referenced-provision-not-identity-claim",
+        "",
         "824_2",
         "https://kokkai.ndl.go.jp/simple/txt/121305254X02120240416/17"
       ],
@@ -312,21 +312,21 @@
       [
         "323AC0000000131/218",
         "電磁的記録提供命令に伴う秘密保持命令に1年の上限",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "218",
+        "adopted-component-version-confirmed-continuity-unresolved",
+        "direct-amendment-component",
+        "introduced-component",
+        "old-number-occupied-identity-unresolved",
+        "",
         "218",
         "https://kokkai.ndl.go.jp/simple/txt/121705206X01120250418/18"
       ],
       [
         "323AC0000000131/219",
         "電磁的記録提供命令に伴う秘密保持命令に1年の上限",
-        "candidate",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
+        "adopted-component-version-confirmed-continuity-unresolved",
+        "direct-amendment-component",
+        "introduced-component",
+        "old-number-occupied-identity-unresolved",
         "",
         "219",
         "https://kokkai.ndl.go.jp/simple/txt/121705206X01120250418/18"
@@ -334,11 +334,11 @@
       [
         "323AC0000000205/30_8",
         "医療計画に関する厚生労働大臣の助言",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "30_8",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "30_8",
         "https://kokkai.ndl.go.jp/simple/txt/121904260X00520251126/315"
       ],
@@ -349,6 +349,28 @@
         "consolidated-clause-candidate",
         "unresolved",
         "not-established",
+        "12",
+        "12",
+        "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/034321320240605008.htm"
+      ],
+      [
+        "323AC1000000194/12",
+        "政治資金パーティーの公開基準を5万円超に",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "replace",
+        "explicit-component-replacement-confirmed",
+        "12",
+        "12",
+        "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/034321320240605008.htm"
+      ],
+      [
+        "323AC1000000194/12",
+        "政治資金パーティーの公開基準を5万円超に",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "replace",
+        "explicit-component-replacement-confirmed",
         "12",
         "12",
         "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/034321320240605008.htm"
@@ -367,10 +389,32 @@
       [
         "323AC1000000194/13_2",
         "政策活動費の報告対象と記載事項を拡充",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
+        "13_2",
+        "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/39"
+      ],
+      [
+        "323AC1000000194/13_2",
+        "政策活動費の報告対象と記載事項を拡充",
         "candidate",
         "consolidated-clause-candidate",
         "unresolved",
         "not-established",
+        "",
+        "13_2",
+        "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/47"
+      ],
+      [
+        "323AC1000000194/13_2",
+        "政策活動費の報告対象と記載事項を拡充",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
         "",
         "13_2",
         "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/47"
@@ -389,6 +433,17 @@
       [
         "323AC1000000194/13_2",
         "政策活動費の報告対象と記載事項を拡充",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
+        "13_2",
+        "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/49"
+      ],
+      [
+        "323AC1000000194/13_2",
+        "政策活動費の報告対象と記載事項を拡充",
         "candidate",
         "consolidated-clause-candidate",
         "unresolved",
@@ -400,10 +455,32 @@
       [
         "323AC1000000194/13_2",
         "政策活動費の報告対象と記載事項を拡充",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
+        "13_2",
+        "https://kokkai.ndl.go.jp/simple/txt/121314575X00820240617/117"
+      ],
+      [
+        "323AC1000000194/13_2",
+        "政策活動費の報告対象と記載事項を拡充",
         "candidate",
         "consolidated-clause-candidate",
         "unresolved",
         "not-established",
+        "",
+        "13_2",
+        "https://kokkai.ndl.go.jp/simple/txt/121314575X00920240618/8"
+      ],
+      [
+        "323AC1000000194/13_2",
+        "政策活動費の報告対象と記載事項を拡充",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
         "",
         "13_2",
         "https://kokkai.ndl.go.jp/simple/txt/121314575X00920240618/8"
@@ -422,12 +499,34 @@
       [
         "323AC1000000194/21_2",
         "政党による候補者への寄附の例外規定を削除",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "delete",
+        "explicit-deletion-confirmed",
+        "21_2",
+        "",
+        "https://kokkai.ndl.go.jp/simple/detail?minId=121304575X00720240603"
+      ],
+      [
+        "323AC1000000194/21_2",
+        "政党による候補者への寄附の例外規定を削除",
         "number-difference-observation-not-continuity",
         "consolidated-clause-candidate",
         "unresolved",
         "not-established",
         "21_2",
         "21_2",
+        "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/6"
+      ],
+      [
+        "323AC1000000194/21_2",
+        "政党による候補者への寄附の例外規定を削除",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "delete",
+        "explicit-deletion-confirmed",
+        "21_2",
+        "",
         "https://kokkai.ndl.go.jp/simple/txt/121304575X00820240605/6"
       ],
       [
@@ -444,12 +543,34 @@
       [
         "323AC1000000194/21_2",
         "政党による候補者への寄附の例外規定を削除",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "delete",
+        "explicit-deletion-confirmed",
+        "21_2",
+        "",
+        "https://kokkai.ndl.go.jp/simple/txt/121314575X00920240618/135"
+      ],
+      [
+        "323AC1000000194/21_2",
+        "政党による候補者への寄附の例外規定を削除",
         "number-difference-observation-not-continuity",
         "consolidated-clause-candidate",
         "unresolved",
         "not-established",
         "21_2",
         "21_2",
+        "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf"
+      ],
+      [
+        "323AC1000000194/21_2",
+        "政党による候補者への寄附の例外規定を削除",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "delete",
+        "explicit-deletion-confirmed",
+        "21_2",
+        "",
         "https://o-ishin.jp/news/2024/images/3477bf630a9fadd8f05f9391a8ad628ec8d6c6de.pdf"
       ],
       [
@@ -620,21 +741,21 @@
       [
         "341AC0000000132/33",
         "雇用主に求める措置にカスハラの抑止を明示",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "33",
+        "adopted-component-version-confirmed-continuity-unresolved",
+        "direct-amendment-component",
+        "introduced-component",
+        "old-number-occupied-identity-unresolved",
+        "",
         "33",
         "https://kokkai.ndl.go.jp/simple/txt/121704260X01720250516/191"
       ],
       [
         "341AC0000000132/34",
         "雇用主に求める措置にカスハラの抑止を明示",
-        "candidate",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
+        "adopted-component-version-confirmed-continuity-unresolved",
+        "direct-amendment-component",
+        "introduced-component",
+        "old-number-occupied-identity-unresolved",
         "",
         "34",
         "https://kokkai.ndl.go.jp/simple/txt/121704260X01720250516/191"
@@ -642,55 +763,55 @@
       [
         "401AC0000000064/12_3",
         "2030年末までに電子カルテ普及率約100%",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "12_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "12_3",
         "https://kokkai.ndl.go.jp/simple/detail?minId=121914260X00620251204"
       ],
       [
         "401AC0000000064/12_3",
         "2030年末までに電子カルテ普及率約100%",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "12_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "12_3",
         "https://kokkai.ndl.go.jp/simple/txt/121914260X00420251202/32"
       ],
       [
         "401AC0000000064/12_3",
         "2030年末までに電子カルテ普及率約100%",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "12_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "12_3",
         "https://o-ishin.jp/policy/2025_lower_social_insurance_premiums/"
       ],
       [
         "401AC0000000064/12_3",
         "2030年末までに電子カルテ普及率約100%",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "12_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "12_3",
         "https://www.mhlw.go.jp/stf/newpage_37081.html"
       ],
       [
         "401AC0000000064/12_3",
         "2030年末までに電子カルテ普及率約100%",
-        "number-difference-observation-not-continuity",
-        "consolidated-clause-candidate",
-        "unresolved",
-        "not-established",
-        "12_3",
+        "adopted-operation-and-version-confirmed",
+        "direct-amendment-component",
+        "new",
+        "new-no-predecessor",
+        "",
         "12_3",
         "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku/009721920251126005.htm"
       ],
@@ -763,7 +884,7 @@
       [
         "505AC1000000068/main/1",
         "理解が十分でない現状認識の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -774,7 +895,7 @@
       [
         "505AC1000000068/main/1",
         "理解が十分でない現状認識の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -785,7 +906,7 @@
       [
         "505AC1000000068/main/10",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -796,7 +917,7 @@
       [
         "505AC1000000068/main/10",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -807,7 +928,7 @@
       [
         "505AC1000000068/main/10",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -818,7 +939,7 @@
       [
         "505AC1000000068/main/10",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -829,7 +950,7 @@
       [
         "505AC1000000068/main/10",
         "民間団体等の自発的活動の促進の例示削除",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -840,7 +961,7 @@
       [
         "505AC1000000068/main/10",
         "民間団体等の自発的活動の促進の例示削除",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -851,7 +972,7 @@
       [
         "505AC1000000068/main/11",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -862,7 +983,7 @@
       [
         "505AC1000000068/main/11",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -873,7 +994,7 @@
       [
         "505AC1000000068/main/11",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -884,7 +1005,7 @@
       [
         "505AC1000000068/main/12",
         "全ての国民の安心に留意する規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -895,7 +1016,7 @@
       [
         "505AC1000000068/main/12",
         "全ての国民の安心に留意する規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -906,7 +1027,7 @@
       [
         "505AC1000000068/main/12",
         "全ての国民の安心に留意する規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -917,7 +1038,7 @@
       [
         "505AC1000000068/main/12",
         "政府の運用指針策定規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -928,7 +1049,7 @@
       [
         "505AC1000000068/main/12",
         "政府の運用指針策定規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -939,7 +1060,7 @@
       [
         "505AC1000000068/main/12",
         "政府の運用指針策定規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -950,7 +1071,7 @@
       [
         "505AC1000000068/main/12",
         "政府の運用指針策定規定の追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -961,7 +1082,7 @@
       [
         "505AC1000000068/main/2",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -972,7 +1093,7 @@
       [
         "505AC1000000068/main/2",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -983,7 +1104,7 @@
       [
         "505AC1000000068/main/2",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -994,7 +1115,7 @@
       [
         "505AC1000000068/main/6",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1005,7 +1126,7 @@
       [
         "505AC1000000068/main/6",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1016,7 +1137,7 @@
       [
         "505AC1000000068/main/6",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1027,7 +1148,7 @@
       [
         "505AC1000000068/main/6",
         "学校の取組への家庭・地域等の協力の明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1038,7 +1159,7 @@
       [
         "505AC1000000068/supp/3",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1049,7 +1170,7 @@
       [
         "505AC1000000068/supp/3",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1060,7 +1181,7 @@
       [
         "505AC1000000068/supp/3",
         "定義語及び関連名称の変更",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1071,7 +1192,7 @@
       [
         "506AC0000000021/supp/2",
         "生活困窮者支援の見直しに公正性・分かりやすさの観点を追加",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1082,7 +1203,7 @@
       [
         "506AC0000000021/supp/2",
         "生活困窮者支援の見直しに公正性・分かりやすさの観点を追加",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1093,7 +1214,7 @@
       [
         "506AC0000000027/main/18",
         "内閣総理大臣から有識者への年次報告と意見聴取",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1104,7 +1225,7 @@
       [
         "506AC0000000027/main/18",
         "内閣総理大臣から有識者への年次報告と意見聴取",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1115,7 +1236,7 @@
       [
         "506AC0000000027/main/19",
         "重要経済安保情報の運用状況を毎年国会に報告・公表",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1126,7 +1247,7 @@
       [
         "506AC0000000027/main/19",
         "重要経済安保情報の運用状況を毎年国会に報告・公表",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1137,7 +1258,7 @@
       [
         "506AC0000000027/main/9",
         "国会への情報提供と国会の情報保護措置",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1148,7 +1269,7 @@
       [
         "506AC0000000027/main/9",
         "国会への情報提供と国会の情報保護措置",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1159,7 +1280,7 @@
       [
         "506AC0000000027/supp/10",
         "国会への情報提供と国会の情報保護措置",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1170,7 +1291,7 @@
       [
         "506AC0000000027/supp/10",
         "国会への情報提供と国会の情報保護措置",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1181,7 +1302,7 @@
       [
         "506AC0000000027/supp/9",
         "情報指定・解除の適正確保に向けた検討",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1192,7 +1313,7 @@
       [
         "506AC0000000027/supp/9",
         "情報指定・解除の適正確保に向けた検討",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1203,7 +1324,7 @@
       [
         "506AC0000000033/supp/1",
         "啓発・周知・真意確認措置の検討規定を公布日施行とする",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1214,7 +1335,7 @@
       [
         "506AC0000000033/supp/1",
         "啓発・周知・真意確認措置の検討規定を公布日施行とする",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1225,7 +1346,7 @@
       [
         "506AC0000000033/supp/1",
         "啓発・周知・真意確認措置の検討規定を公布日施行とする",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1236,7 +1357,7 @@
       [
         "506AC0000000033/supp/17",
         "子の監護について父母への啓発を行う",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1247,7 +1368,7 @@
       [
         "506AC0000000033/supp/18",
         "親権者の定め方などを国民に周知",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1258,7 +1379,7 @@
       [
         "506AC0000000033/supp/19",
         "協議離婚における父母の真意確認措置を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1269,7 +1390,7 @@
       [
         "506AC0000000033/supp/19",
         "離婚後の子の養育制度を5年目途で見直す",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1280,7 +1401,7 @@
       [
         "506AC0000000033/supp/19",
         "離婚後の子の養育制度を5年目途で見直す",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1291,7 +1412,7 @@
       [
         "506AC0000000060/supp/24",
         "外国人と関係者への制度周知",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1302,7 +1423,7 @@
       [
         "506AC0000000060/supp/24",
         "外国人と関係者への制度周知",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1313,7 +1434,7 @@
       [
         "506AC0000000060/supp/24",
         "外国人と関係者への制度周知",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1324,7 +1445,7 @@
       [
         "506AC0000000060/supp/24",
         "外国人と関係者への制度周知",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1335,7 +1456,7 @@
       [
         "506AC0000000060/supp/24",
         "監理支援機関の独立・中立性の確認",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1346,7 +1467,7 @@
       [
         "506AC0000000060/supp/24",
         "監理支援機関の独立・中立性の確認",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1357,7 +1478,7 @@
       [
         "506AC0000000060/supp/24",
         "育成就労外国人の地域偏在を抑える",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1368,7 +1489,7 @@
       [
         "506AC0000000060/supp/24",
         "転籍・派遣型就労に関する連携と人権への配慮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1379,7 +1500,7 @@
       [
         "506AC0000000060/supp/24",
         "転籍・派遣型就労に関する連携と人権への配慮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1390,7 +1511,7 @@
       [
         "506AC0000000060/supp/25",
         "永住資格取消しで生活状況等に配慮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1401,7 +1522,7 @@
       [
         "506AC0000000060/supp/26",
         "育成就労制度を施行後3年目途で検証",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1412,7 +1533,7 @@
       [
         "506AC0000000060/supp/26",
         "育成就労制度を施行後3年目途で検証",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1423,7 +1544,7 @@
       [
         "506AC1000000064/main/1",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1434,7 +1555,7 @@
       [
         "506AC1000000064/main/1",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1445,7 +1566,7 @@
       [
         "506AC1000000064/main/1",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1456,7 +1577,7 @@
       [
         "506AC1000000064/main/1",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1467,7 +1588,7 @@
       [
         "506AC1000000064/main/1",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1478,7 +1599,7 @@
       [
         "506AC1000000064/main/1",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1489,7 +1610,7 @@
       [
         "506AC1000000064/main/1",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1500,7 +1621,7 @@
       [
         "506AC1000000064/main/1",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1511,7 +1632,7 @@
       [
         "506AC1000000064/main/1",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1522,7 +1643,7 @@
       [
         "506AC1000000064/main/2",
         "政治資金パーティーの公開基準を5万円超に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1533,7 +1654,7 @@
       [
         "506AC1000000064/supp/1",
         "政治資金パーティーの公開基準を5万円超に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1544,7 +1665,7 @@
       [
         "506AC1000000064/supp/1",
         "新設された検討規定を公布日施行とする",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1555,7 +1676,7 @@
       [
         "506AC1000000064/supp/11",
         "政治資金パーティーの公開基準を5万円超に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1566,7 +1687,7 @@
       [
         "506AC1000000064/supp/13",
         "政党交付金の交付停止等の制度創設を規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1577,7 +1698,7 @@
       [
         "506AC1000000064/supp/13",
         "政党交付金の交付停止等の制度創設を規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1588,7 +1709,7 @@
       [
         "506AC1000000064/supp/13",
         "政党交付金の交付停止等の制度創設を規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1599,7 +1720,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1610,7 +1731,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1621,7 +1742,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1632,7 +1753,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1643,7 +1764,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1654,7 +1775,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1665,7 +1786,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1676,7 +1797,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1687,7 +1808,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1698,7 +1819,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1709,7 +1830,7 @@
       [
         "506AC1000000064/supp/14",
         "政策活動費の上限設定と10年後の資料公開",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1720,7 +1841,7 @@
       [
         "506AC1000000064/supp/15",
         "独立した政治資金機関の設置",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1731,7 +1852,7 @@
       [
         "506AC1000000064/supp/15",
         "独立した政治資金機関の設置",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1742,7 +1863,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1753,7 +1874,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1764,7 +1885,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1775,7 +1896,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1786,7 +1907,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1797,7 +1918,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1808,7 +1929,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1819,7 +1940,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1830,7 +1951,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1841,7 +1962,7 @@
       [
         "506AC1000000064/supp/16",
         "個人の政治献金促進と本人代表支部への寄附の税制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1852,7 +1973,7 @@
       [
         "506AC1000000064/supp/16",
         "外国人等によるパーティー対価支払いの規制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1863,7 +1984,7 @@
       [
         "506AC1000000064/supp/16",
         "外国人等によるパーティー対価支払いの規制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1874,7 +1995,7 @@
       [
         "506AC1000000064/supp/16",
         "外国人等によるパーティー対価支払いの規制を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1885,7 +2006,7 @@
       [
         "506AC1000000064/supp/16",
         "政治資金規正法を施行後3年目途で見直す",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1896,7 +2017,7 @@
       [
         "506AC1000000064/supp/3",
         "政治資金パーティーの公開基準を5万円超に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1907,7 +2028,7 @@
       [
         "506AC1000000064/supp/3",
         "政治資金パーティーの公開基準を5万円超に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1918,7 +2039,7 @@
       [
         "506AC1000000064/supp/3",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1929,7 +2050,7 @@
       [
         "506AC1000000064/supp/3",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1940,7 +2061,7 @@
       [
         "506AC1000000064/supp/3",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1951,7 +2072,7 @@
       [
         "506AC1000000064/supp/3",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1962,7 +2083,7 @@
       [
         "506AC1000000064/supp/3",
         "政策活動費の報告対象と記載事項を拡充",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1973,7 +2094,7 @@
       [
         "506AC1000000064/supp/6",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1984,7 +2105,7 @@
       [
         "506AC1000000064/supp/6",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -1995,7 +2116,7 @@
       [
         "506AC1000000064/supp/6",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2006,7 +2127,7 @@
       [
         "506AC1000000064/supp/6",
         "政党による候補者への寄附の例外規定を削除",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2017,7 +2138,7 @@
       [
         "507AC0000000008/main/1",
         "交付税特別会計の借入金の償還期間を延長",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2028,7 +2149,7 @@
       [
         "507AC0000000008/main/1",
         "交付税特別会計の借入金の償還期間を延長",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2039,7 +2160,7 @@
       [
         "507AC0000000008/main/1",
         "交付税特別会計の借入金の償還期間を延長",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2050,7 +2171,7 @@
       [
         "507AC0000000008/main/1",
         "地方交付税の財源を確保するため、借入金の返済を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2061,7 +2182,7 @@
       [
         "507AC0000000008/main/1",
         "地方交付税の財源を確保するため、借入金の返済を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2072,7 +2193,7 @@
       [
         "507AC0000000008/main/1",
         "地方交付税の財源を確保するため、借入金の返済を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2083,7 +2204,7 @@
       [
         "507AC0000000008/main/2",
         "交付税特別会計の借入金の償還期間を延長",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2094,7 +2215,7 @@
       [
         "507AC0000000008/main/2",
         "交付税特別会計の借入金の償還期間を延長",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2105,7 +2226,7 @@
       [
         "507AC0000000008/main/2",
         "交付税特別会計の借入金の償還期間を延長",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2116,7 +2237,7 @@
       [
         "507AC0000000008/main/2",
         "地方交付税の財源を確保するため、借入金の返済を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2127,7 +2248,7 @@
       [
         "507AC0000000008/main/2",
         "地方交付税の財源を確保するため、借入金の返済を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2138,7 +2259,7 @@
       [
         "507AC0000000008/main/2",
         "地方交付税の財源を確保するため、借入金の返済を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2149,7 +2270,7 @@
       [
         "507AC0000000013/main/8",
         "公的年金の源泉徴収額を計算する控除額を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2160,7 +2281,7 @@
       [
         "507AC0000000013/main/8",
         "公的年金の源泉徴収額を計算する控除額を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2171,7 +2292,7 @@
       [
         "507AC0000000013/main/8",
         "公的年金の源泉徴収額を計算する控除額を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2182,7 +2303,7 @@
       [
         "507AC0000000013/main/8",
         "基礎控除の特例を年末調整に反映",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2193,7 +2314,7 @@
       [
         "507AC0000000013/main/8",
         "基礎控除の特例を年末調整に反映",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2204,7 +2325,7 @@
       [
         "507AC0000000013/main/8",
         "基礎控除の特例を年末調整に反映",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2215,7 +2336,7 @@
       [
         "507AC0000000013/main/8",
         "所得税の基礎控除に上乗せ",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2226,7 +2347,7 @@
       [
         "507AC0000000013/main/8",
         "所得税の基礎控除に上乗せ",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2237,7 +2358,7 @@
       [
         "507AC0000000013/main/8",
         "所得税の基礎控除に上乗せ",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2248,7 +2369,7 @@
       [
         "507AC0000000013/main/8",
         "所得税の基礎控除に上乗せ",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2259,7 +2380,7 @@
       [
         "507AC0000000013/main/8",
         "所得税の基礎控除に上乗せ",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2270,7 +2391,7 @@
       [
         "507AC0000000013/supp/37_2",
         "公的年金の源泉徴収額を計算する控除額を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2281,7 +2402,7 @@
       [
         "507AC0000000013/supp/37_2",
         "公的年金の源泉徴収額を計算する控除額を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2292,7 +2413,7 @@
       [
         "507AC0000000013/supp/37_2",
         "公的年金の源泉徴収額を計算する控除額を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2303,7 +2424,7 @@
       [
         "507AC0000000013/supp/37_2",
         "基礎控除の特例を年末調整に反映",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2314,7 +2435,7 @@
       [
         "507AC0000000013/supp/37_2",
         "基礎控除の特例を年末調整に反映",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2325,7 +2446,7 @@
       [
         "507AC0000000013/supp/37_2",
         "基礎控除の特例を年末調整に反映",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2336,7 +2457,7 @@
       [
         "507AC0000000013/supp/37_2",
         "早期に申告した人などの更正請求を基礎控除の上乗せ特例にも適用",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2347,7 +2468,7 @@
       [
         "507AC0000000013/supp/37_2",
         "早期に申告した人などの更正請求を基礎控除の上乗せ特例にも適用",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2358,7 +2479,7 @@
       [
         "507AC0000000013/supp/81",
         "物価上昇を踏まえた所得税の見直しを規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2369,7 +2490,7 @@
       [
         "507AC0000000013/supp/81",
         "物価上昇を踏まえた所得税の見直しを規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2380,7 +2501,7 @@
       [
         "507AC0000000013/supp/81",
         "物価上昇を踏まえた所得税の見直しを規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2391,7 +2512,7 @@
       [
         "507AC0000000013/supp/81",
         "物価上昇を踏まえた所得税の見直しを規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2402,7 +2523,7 @@
       [
         "507AC0000000013/supp/81",
         "物価上昇を踏まえた所得税の見直しを規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2413,7 +2534,7 @@
       [
         "507AC0000000013/supp/81",
         "物価上昇を踏まえた所得税の見直しを規定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2424,7 +2545,7 @@
       [
         "507AC0000000013/supp/82",
         "基礎控除特例の財源検討に年度末の期限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2435,7 +2556,7 @@
       [
         "507AC0000000013/supp/82",
         "基礎控除特例の財源検討に年度末の期限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2446,7 +2567,7 @@
       [
         "507AC0000000013/supp/82",
         "基礎控除特例の財源検討に年度末の期限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2457,7 +2578,7 @@
       [
         "507AC0000000013/supp/82",
         "基礎控除特例の財源検討に年度末の期限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2468,7 +2589,7 @@
       [
         "507AC0000000013/supp/82",
         "基礎控除特例の財源検討に年度末の期限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2479,7 +2600,7 @@
       [
         "507AC0000000039/main/1",
         "電磁的記録提供命令に伴う秘密保持命令に1年の上限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2490,7 +2611,7 @@
       [
         "507AC0000000039/main/2",
         "電磁的記録提供命令に伴う秘密保持命令に1年の上限",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2501,7 +2622,7 @@
       [
         "507AC0000000039/supp/40",
         "事件に無関係な個人情報の取得を避けるよう留意",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2512,7 +2633,7 @@
       [
         "507AC0000000039/supp/40",
         "事件に無関係な個人情報の取得を避けるよう留意",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2523,7 +2644,7 @@
       [
         "507AC0000000039/supp/40",
         "事件に無関係な個人情報の取得を避けるよう留意",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2534,7 +2655,7 @@
       [
         "507AC0000000039/supp/41",
         "身体拘束中の人と弁護側の映像・音声通話の取組を推進",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2545,7 +2666,7 @@
       [
         "507AC0000000039/supp/41",
         "身体拘束中の人と弁護側の映像・音声通話の取組を推進",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2556,7 +2677,7 @@
       [
         "507AC0000000041/supp/1",
         "下請法等の改正法の施行日を固定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2567,7 +2688,7 @@
       [
         "507AC0000000041/supp/1",
         "下請法等の改正法の施行日を固定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2578,7 +2699,7 @@
       [
         "507AC0000000041/supp/1",
         "下請法等の改正法の施行日を固定",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2589,7 +2710,7 @@
       [
         "507AC0000000042/main/2_2",
         "権限行使を必要最小限に限定する原則を明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2600,7 +2721,7 @@
       [
         "507AC0000000042/main/61",
         "監督機関の報告に承認・検査などの内訳を追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2611,7 +2732,7 @@
       [
         "507AC0000000042/supp/1",
         "監督機関の報告に承認・検査などの内訳を追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2622,7 +2743,7 @@
       [
         "507AC0000000042/supp/7",
         "通信情報の取得・取扱いなどを3年目途で検討",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2633,7 +2754,7 @@
       [
         "507AC0000000047/supp/8",
         "マンション共用部分の補修などの紛争対策を5年目途で検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2644,7 +2765,7 @@
       [
         "507AC0000000062/supp/9",
         "公益通報者保護法の見直し時期を短縮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2655,7 +2776,7 @@
       [
         "507AC0000000062/supp/9",
         "公益通報者保護法の見直し時期を短縮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2666,7 +2787,7 @@
       [
         "507AC0000000062/supp/9",
         "公益通報者保護法の見直し時期を短縮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2677,7 +2798,7 @@
       [
         "507AC0000000062/supp/9",
         "公益通報者保護法の見直し時期を短縮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2688,7 +2809,7 @@
       [
         "507AC0000000063/main/2",
         "雇用主に求める措置にカスハラの抑止を明示",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2699,7 +2820,7 @@
       [
         "507AC0000000063/supp/1",
         "フリーランスへのカスハラ対策を政府の検討事項に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2710,7 +2831,7 @@
       [
         "507AC0000000063/supp/8_2",
         "フリーランスへのカスハラ対策を政府の検討事項に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2721,7 +2842,7 @@
       [
         "507AC0000000066/supp/9",
         "資金決済法で、検討の対象を明記",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2732,7 +2853,7 @@
       [
         "507AC0000000066/supp/9",
         "資金決済法で、検討の対象を明記",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2743,7 +2864,7 @@
       [
         "507AC0000000066/supp/9",
         "資金決済法の見直し時期を短縮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2754,7 +2875,7 @@
       [
         "507AC0000000066/supp/9",
         "資金決済法の見直し時期を短縮",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2765,7 +2886,7 @@
       [
         "507AC0000000067/main/1",
         "事業再生の目的に事業価値・技術・人材の維持を明記",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2776,7 +2897,7 @@
       [
         "507AC0000000067/main/14",
         "早期事業再生計画に従業員の協力などの見込みを反映",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2787,7 +2908,7 @@
       [
         "507AC0000000068/supp/1",
         "追加された第3〜5条を公布日施行に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2798,7 +2919,7 @@
       [
         "507AC0000000068/supp/1",
         "追加された第3〜5条を公布日施行に",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2941,7 +3062,7 @@
       [
         "507AC0000000074/main/1",
         "次の財政検証を条件とする基礎年金の措置を追加",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2952,7 +3073,7 @@
       [
         "507AC0000000074/supp/3_2",
         "同時終了措置で給付合計が減る場合の緩和を追加",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2963,7 +3084,7 @@
       [
         "507AC0000000074/supp/3_2",
         "次の財政検証を条件とする基礎年金の措置を追加",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2974,7 +3095,7 @@
       [
         "507AC0000000087/main/1",
         "医療計画に関する厚生労働大臣の助言",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2985,7 +3106,7 @@
       [
         "507AC0000000087/main/4",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -2996,7 +3117,7 @@
       [
         "507AC0000000087/main/4",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3007,7 +3128,7 @@
       [
         "507AC0000000087/main/4",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3018,7 +3139,7 @@
       [
         "507AC0000000087/main/4",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3029,7 +3150,7 @@
       [
         "507AC0000000087/main/4",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3040,7 +3161,7 @@
       [
         "507AC0000000087/main/4",
         "緊急の病床削減支援と国の費用負担",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3051,7 +3172,7 @@
       [
         "507AC0000000087/main/4",
         "電子診療録等情報の電子的な提供",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3062,7 +3183,7 @@
       [
         "507AC0000000087/main/6",
         "緊急の病床削減支援と国の費用負担",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3073,7 +3194,7 @@
       [
         "507AC0000000087/supp/1",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3084,7 +3205,7 @@
       [
         "507AC0000000087/supp/1",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3095,7 +3216,7 @@
       [
         "507AC0000000087/supp/1",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3106,7 +3227,7 @@
       [
         "507AC0000000087/supp/1",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3117,7 +3238,7 @@
       [
         "507AC0000000087/supp/1",
         "2030年末までに電子カルテ普及率約100%",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3128,7 +3249,7 @@
       [
         "507AC0000000087/supp/1",
         "介護・障害福祉従事者の処遇確保を速やかに検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3139,7 +3260,7 @@
       [
         "507AC0000000087/supp/1",
         "介護・障害福祉従事者の処遇確保を速やかに検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3150,7 +3271,7 @@
       [
         "507AC0000000087/supp/1",
         "医師手当事業への保険者等の意見反映を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3161,7 +3282,7 @@
       [
         "507AC0000000087/supp/1",
         "医師手当事業への保険者等の意見反映を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3172,7 +3293,7 @@
       [
         "507AC0000000087/supp/1",
         "医療計画に関する厚生労働大臣の助言",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3183,7 +3304,7 @@
       [
         "507AC0000000087/supp/1",
         "指定区域で診療所の開設が廃止を上回る場合の検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3194,7 +3315,7 @@
       [
         "507AC0000000087/supp/1",
         "緊急の病床削減支援と国の費用負担",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3205,7 +3326,7 @@
       [
         "507AC0000000087/supp/1",
         "電子診療録等情報の電子的な提供",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3216,7 +3337,7 @@
       [
         "507AC0000000087/supp/2",
         "介護・障害福祉従事者の処遇確保を速やかに検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3227,7 +3348,7 @@
       [
         "507AC0000000087/supp/2",
         "介護・障害福祉従事者の処遇確保を速やかに検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3238,7 +3359,7 @@
       [
         "507AC0000000087/supp/2",
         "医師手当事業への保険者等の意見反映を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3249,7 +3370,7 @@
       [
         "507AC0000000087/supp/2",
         "医師手当事業への保険者等の意見反映を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3260,7 +3381,7 @@
       [
         "507AC0000000087/supp/2",
         "指定区域で診療所の開設が廃止を上回る場合の検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3271,7 +3392,7 @@
       [
         "507AC1000000002/main/2",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3282,7 +3403,7 @@
       [
         "507AC1000000002/main/2",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3293,7 +3414,7 @@
       [
         "507AC1000000002/supp/1",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3304,7 +3425,7 @@
       [
         "507AC1000000002/supp/1",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3315,7 +3436,7 @@
       [
         "507AC1000000002/supp/1",
         "附則本文を2027年1月1日とし施行区分を再編",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3326,7 +3447,7 @@
       [
         "507AC1000000002/supp/1",
         "附則本文を2027年1月1日とし施行区分を再編",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3337,7 +3458,7 @@
       [
         "507AC1000000002/supp/7",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3348,7 +3469,7 @@
       [
         "507AC1000000002/supp/7",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3359,7 +3480,7 @@
       [
         "507AC1000000002/supp/8",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3370,7 +3491,7 @@
       [
         "507AC1000000002/supp/8",
         "政策活動費関連の旧改正法規定の削除を段階化",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3381,7 +3502,7 @@
       [
         "507AC1000000081/supp/1",
         "ガソリン暫定税率の廃止日を変更",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3392,7 +3513,7 @@
       [
         "507AC1000000081/supp/1",
         "ガソリン暫定税率の廃止日を変更",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3403,7 +3524,7 @@
       [
         "507AC1000000081/supp/1",
         "ガソリン暫定税率の廃止日を変更",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3414,7 +3535,7 @@
       [
         "507AC1000000081/supp/2",
         "在庫控除・還付を受けた揮発油の別の控除・災害減免の計算を調整",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3425,7 +3546,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3436,7 +3557,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3447,7 +3568,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3458,7 +3579,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3469,7 +3590,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3480,7 +3601,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3491,7 +3612,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3502,7 +3623,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3513,7 +3634,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3524,7 +3645,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3535,7 +3656,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3546,7 +3667,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3557,7 +3678,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3568,7 +3689,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3579,7 +3700,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3590,7 +3711,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3601,7 +3722,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3612,7 +3733,7 @@
       [
         "507AC1000000081/supp/2",
         "廃止時の在庫に対する税額の控除・還付",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3623,7 +3744,7 @@
       [
         "507AC1000000081/supp/2",
         "輸入ガソリン販売業者を承認により製造者とみなす還付特例",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3634,7 +3755,7 @@
       [
         "507AC1000000081/supp/2",
         "輸入ガソリン販売業者を承認により製造者とみなす還付特例",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3645,7 +3766,7 @@
       [
         "507AC1000000081/supp/3",
         "不正な税還付に対する罰則を新設",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3656,7 +3777,7 @@
       [
         "507AC1000000081/supp/3",
         "不正な税還付に対する罰則を新設",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3667,7 +3788,7 @@
       [
         "507AC1000000081/supp/3",
         "不正な税還付に対する罰則を新設",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3678,7 +3799,7 @@
       [
         "507AC1000000081/supp/5",
         "軽油引取税の特例も2026年4月に廃止する方針",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3689,7 +3810,7 @@
       [
         "507AC1000000081/supp/5",
         "軽油引取税の特例も2026年4月に廃止する方針",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3700,7 +3821,7 @@
       [
         "507AC1000000081/supp/5",
         "軽油引取税の特例も2026年4月に廃止する方針",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3711,7 +3832,7 @@
       [
         "507AC1000000081/supp/6",
         "暫定税率廃止の安定財源確保方針",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3722,7 +3843,7 @@
       [
         "507AC1000000081/supp/6",
         "暫定税率廃止の安定財源確保方針",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3733,7 +3854,7 @@
       [
         "507AC1000000081/supp/6",
         "暫定税率廃止の安定財源確保方針",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3744,7 +3865,7 @@
       [
         "508AC0000000038/supp/1",
         "経済活動に起因する安全保障上の事態の防止策を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3755,7 +3876,7 @@
       [
         "508AC0000000038/supp/7",
         "経済活動に起因する安全保障上の事態の防止策を検討",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3766,7 +3887,7 @@
       [
         "508AC0000000067/supp/2",
         "再審の証拠目的外使用・証拠一覧表を見直し対象に明記",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3777,7 +3898,7 @@
       [
         "508AC0000000067/supp/2",
         "再審の証拠目的外使用・証拠一覧表を見直し対象に明記",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3788,7 +3909,7 @@
       [
         "508AC0000000067/supp/4",
         "任意の証拠提出・開示の運用を明記",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3799,7 +3920,7 @@
       [
         "508AC0000000067/supp/4",
         "任意の証拠提出・開示の運用を明記",
-        "document-position-candidate",
+        "official-document-position-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3810,7 +3931,7 @@
       [
         "508AC1000000078/main/12",
         "分散配置の施策にデジタル行政を追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3821,7 +3942,7 @@
       [
         "508AC1000000078/main/13",
         "代替地域の官民データ流通基盤の整備",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3832,7 +3953,7 @@
       [
         "508AC1000000078/main/3",
         "国家機能継続の基本理念に先端技術活用を追加",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3843,7 +3964,7 @@
       [
         "508AC1000000078/main/8",
         "副首都等の施策実施状況を毎年国会に報告",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
@@ -3854,13 +3975,593 @@
       [
         "508AC1000000078/supp/3",
         "集中推進期間の施策実施状況の検証結果を国会に報告",
-        "document-position-candidate",
+        "document-position-cross-source-confirmed",
         "amendment-law-document-position",
         "unresolved",
         "not-established",
         "",
         "",
         "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/033022120260715014.htm"
+      ]
+    ]
+  },
+  "source-audit": {
+    "columns": [
+      "change",
+      "direct",
+      "positions",
+      "references"
+    ],
+    "rows": [
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-328d06b3ef7d61862195",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-3592726d655164fd7a57",
+        "0",
+        "3",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-59ef1991788524bb18db",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-7973d374b553c0efc5e5",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-860b0fb2093a1ff358b8",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/211-%E8%A1%86%E6%B3%95-13-_h6-9b104d2e428968bc5e31",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-15-review",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-24-designation",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-24-diet-protection",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-24-pm-report",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/213-kaku-27-oversight",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-date",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-disclosure",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/216-shu-6-payment",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-basic-deduction",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-correction",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-funding-review",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-pension-withholding",
+        "2",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-tax-review",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-1-year-end",
+        "1",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-advice",
+        "1",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-beds",
+        "0",
+        "3",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-care",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-ehr",
+        "1",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-insurers",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-21-records",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-3-repayment-period",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-counsel-video",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-personal-information",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-30-secrecy",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-32-review-time",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-33-plan",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-33-purpose",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-34-condo-review",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-scope",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-39-review-time",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-4-authority",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-4-oversight",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-4-review",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-48-start-date",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-deterrence",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-50-freelance",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-59-pension-adjustment",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-59-pension-mitigation",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-class-size",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-management",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-start",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-work-survey",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/217-kaku-9-working-hours",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/219-kaku-12-medical-review",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_a-213-kaku-47-promulgation",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_a-213-shu-13-promulgation",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_a-216-shu-6-staged-repeal",
+        "0",
+        "4",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_a-221-kaku-41-property-rules",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_a2-213-kaku-24-promulgation",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_a2-217-kaku-30-staged-start",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-importer-eligibility",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/_f-218-shu-1-relief-interaction",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-1",
+        "2",
+        "5",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-2",
+        "1",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-3",
+        "1",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-4",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-5",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-6",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-7",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-8",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E8%A1%86%E6%B3%95-13-9",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-26-1",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-31-1",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-34-1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1",
+        "0",
+        "1",
+        "1"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-2",
+        "0",
+        "1",
+        "3"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-3",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-4",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-2",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-3",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-4",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-5",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-59-6",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-2",
+        "0",
+        "9",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-3",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-4",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-218-%E8%A1%86%E6%B3%95-1-5",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-2",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-3",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-4",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E8%A1%86%E6%B3%95-27-5",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-30-1",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-41-1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-61-1",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "https://ryonakajima421.github.io/lawlod/id/change/added-221-%E9%96%A3%E6%B3%95-61-2",
+        "0",
+        "1",
+        "0"
       ]
     ]
   },

@@ -1,0 +1,2673 @@
+{
+  "baseManifestSha256": "69f03c3d10a76c0cab8fe8eaa527670ad870b79139ffe640de20edd946e69f1c",
+  "consolidatedComponentAttempts": [
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 1140085,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251212_507AC0000000087",
+        "revisionId": "323AC0000000205_20251212_507AC0000000087",
+        "sha256": "18a5d76e330fed48d2e0af946956d9a10ad497e0cc96c9f15e8e529b21341d49",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251212_507AC0000000087"
+      },
+      "article": "30_8",
+      "before": {
+        "bytes": 1116415,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251120_507AC0000000037",
+        "revisionId": "323AC0000000205_20251120_507AC0000000037",
+        "sha256": "80500bbc6eaee9b463da59bb014c8e4e9a48ce8df530ab6f58bab9ec7109178e",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205_20251120_507AC0000000037"
+      },
+      "beforeNumberOccupied": false,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-afd6c75f674ec4d1e0d4a90f",
+      "changeId": "217-kaku-21-advice",
+      "history": {
+        "bytes": 40138,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000205",
+        "sha256": "a75aa81c78e13b3e8d6d6c4cfd5d61aadda5d720bfc0d6b7953ac9937519885b",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000205"
+      },
+      "lawId": "323AC0000000205",
+      "oldOccupantSha256": "",
+      "originalMarkerAbsent": true,
+      "paragraph": "2",
+      "status": "adopted-operation-and-version-confirmed",
+      "subitem": ""
+    },
+    {
+      "article": "7_2",
+      "changeId": "217-kaku-21-beds",
+      "lawId": "401AC0000000064",
+      "paragraph": "",
+      "reason": "adopted instruction absent",
+      "status": "unresolved",
+      "subitem": ""
+    },
+    {
+      "article": "7_3",
+      "changeId": "217-kaku-21-beds",
+      "lawId": "401AC0000000064",
+      "paragraph": "",
+      "reason": "exact component not located in new revision",
+      "status": "unresolved",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 232398,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087",
+        "revisionId": "401AC0000000064_20260401_507AC0000000087",
+        "sha256": "359d484bf902c951203cb96d7d4aba5cb2bec7e712e6ede7810a161991586e1a",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20260401_507AC0000000087"
+      },
+      "article": "12_3",
+      "before": {
+        "bytes": 194605,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068",
+        "revisionId": "401AC0000000064_20250601_504AC0000000068",
+        "sha256": "207fb4444a4aa78caf35d4e2b6a00be48d2a2073acb4f4b8fcc3c2b51f95167b",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20250601_504AC0000000068"
+      },
+      "beforeNumberOccupied": false,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-f12203bdb9ff02327155f95d",
+      "changeId": "217-kaku-21-ehr",
+      "history": {
+        "bytes": 33766,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064",
+        "sha256": "4e712a51faa3a5438ae562686db7da463c87c222d5db49a532912dae4d43b58d",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064"
+      },
+      "lawId": "401AC0000000064",
+      "oldOccupantSha256": "",
+      "originalMarkerAbsent": true,
+      "paragraph": "4",
+      "status": "adopted-operation-and-version-confirmed",
+      "subitem": ""
+    },
+    {
+      "article": "12_3",
+      "changeId": "217-kaku-21-records",
+      "lawId": "401AC0000000064",
+      "paragraph": "3",
+      "reason": "exact component not located in new revision",
+      "status": "unresolved",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 1282932,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039",
+        "revisionId": "323AC0000000131_20260521_507AC0000000039",
+        "sha256": "dfd8e7e7152e38f7c01ef4aefd42fd22f0691332cec8a5193084c8889c092735",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039"
+      },
+      "article": "218",
+      "before": {
+        "bytes": 1227996,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028",
+        "revisionId": "323AC0000000131_20250515_505AC0000000028",
+        "sha256": "d49c5513402d63ffb4c1fc7daa2450a9ac77cce7e816f484559df701170ad102",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-123abd3ada25e187d41ec974",
+      "changeId": "217-kaku-30-secrecy",
+      "history": {
+        "bytes": 27565,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131",
+        "sha256": "188a2e6440459f2a8aaa31ea26b8e604f386cc6cc505fc50b2a73588b12b0a2f",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131"
+      },
+      "lawId": "323AC0000000131",
+      "oldOccupantSha256": "f9c3a9ee7d5de9d9f45ea979e10d61fd5c3c35b2e5a602e1a08ed0317cb210b1",
+      "originalMarkerAbsent": true,
+      "paragraph": "3",
+      "status": "adopted-component-version-confirmed-continuity-unresolved",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 1282932,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039",
+        "revisionId": "323AC0000000131_20260521_507AC0000000039",
+        "sha256": "dfd8e7e7152e38f7c01ef4aefd42fd22f0691332cec8a5193084c8889c092735",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20260521_507AC0000000039"
+      },
+      "article": "219",
+      "before": {
+        "bytes": 1227996,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028",
+        "revisionId": "323AC0000000131_20250515_505AC0000000028",
+        "sha256": "d49c5513402d63ffb4c1fc7daa2450a9ac77cce7e816f484559df701170ad102",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000131_20250515_505AC0000000028"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-5965e25fe522d21dc4ea3733",
+      "changeId": "217-kaku-30-secrecy",
+      "history": {
+        "bytes": 27565,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131",
+        "sha256": "188a2e6440459f2a8aaa31ea26b8e604f386cc6cc505fc50b2a73588b12b0a2f",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000131"
+      },
+      "lawId": "323AC0000000131",
+      "oldOccupantSha256": "f2ca932c2629b525b73b1b750242ac36d5d40b9a13b02fee5dc088b4408b686a",
+      "originalMarkerAbsent": true,
+      "paragraph": "3",
+      "status": "adopted-component-version-confirmed-continuity-unresolved",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 184511,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20261001_507AC0000000063",
+        "revisionId": "341AC0000000132_20261001_507AC0000000063",
+        "sha256": "2121102565613bf6027d341ba934dcb628573a1dfe953ed6ad34635636095b2b",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20261001_507AC0000000063"
+      },
+      "article": "33",
+      "before": {
+        "bytes": 163616,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20250601_504AC0000000068",
+        "revisionId": "341AC0000000132_20250601_504AC0000000068",
+        "sha256": "60af44df38b7d61853ad692aad7018bf7675dd984fb0a0857e39da02ae0fe698",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20250601_504AC0000000068"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-2517e4130bce7b9e35c18138",
+      "changeId": "217-kaku-50-deterrence",
+      "history": {
+        "bytes": 17544,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132",
+        "sha256": "922c8530755d4f25e5338fff47e7b2d2f2f8156b99567500c829d9cc4b04e138",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132"
+      },
+      "lawId": "341AC0000000132",
+      "oldOccupantSha256": "4a8ea05da6390a3c5884234c6a584891b74e1d7cc74ce0bd08c56f00bf79a421",
+      "originalMarkerAbsent": true,
+      "paragraph": "1",
+      "status": "adopted-component-version-confirmed-continuity-unresolved",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 184511,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20261001_507AC0000000063",
+        "revisionId": "341AC0000000132_20261001_507AC0000000063",
+        "sha256": "2121102565613bf6027d341ba934dcb628573a1dfe953ed6ad34635636095b2b",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20261001_507AC0000000063"
+      },
+      "article": "34",
+      "before": {
+        "bytes": 163616,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20250601_504AC0000000068",
+        "revisionId": "341AC0000000132_20250601_504AC0000000068",
+        "sha256": "60af44df38b7d61853ad692aad7018bf7675dd984fb0a0857e39da02ae0fe698",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/341AC0000000132_20250601_504AC0000000068"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#bridge-a8cd14a6ecf5984daa48d210",
+      "changeId": "217-kaku-50-deterrence",
+      "history": {
+        "bytes": 17544,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132",
+        "sha256": "922c8530755d4f25e5338fff47e7b2d2f2f8156b99567500c829d9cc4b04e138",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/341AC0000000132"
+      },
+      "lawId": "341AC0000000132",
+      "oldOccupantSha256": "0a732d819b81e873a19901eff463b0ee7712cef19148bae74e5799eca3b6fac6",
+      "originalMarkerAbsent": true,
+      "paragraph": "1",
+      "status": "adopted-component-version-confirmed-continuity-unresolved",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 462230,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20270101_506AC1000000064",
+        "revisionId": "323AC1000000194_20270101_506AC1000000064",
+        "sha256": "bf4cdc7f8aca57f904f689b8ab474f9d60d3c324c71313d7875123922e530c11",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20270101_506AC1000000064"
+      },
+      "article": "12",
+      "before": {
+        "bytes": 397246,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068",
+        "revisionId": "323AC1000000194_20220617_504AC0000000068",
+        "sha256": "4559bca40a0abd0cacce632f9f103255aecf6aebb01e8817e2f7c78f25d9bcdc",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#subitem-8eb03b6e6a87aba775feb2c8",
+      "changeId": "added-213-衆法-13-1",
+      "history": {
+        "bytes": 11376,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194",
+        "sha256": "c04c2231e94acec7510a8e94caa68c5d54bb4ec116a7f36b317d4dca6babb412",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194"
+      },
+      "lawId": "323AC1000000194",
+      "oldOccupantSha256": "24ce5bbd8eb7615ec1a4ddf9c3df7c45e2e1809d14f49d4f31a13c1dac129994",
+      "originalMarkerAbsent": true,
+      "paragraph": "1",
+      "status": "adopted-operation-and-version-confirmed",
+      "subitem": "7"
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 462230,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20270101_506AC1000000064",
+        "revisionId": "323AC1000000194_20270101_506AC1000000064",
+        "sha256": "bf4cdc7f8aca57f904f689b8ab474f9d60d3c324c71313d7875123922e530c11",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20270101_506AC1000000064"
+      },
+      "article": "12",
+      "before": {
+        "bytes": 397246,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068",
+        "revisionId": "323AC1000000194_20220617_504AC0000000068",
+        "sha256": "4559bca40a0abd0cacce632f9f103255aecf6aebb01e8817e2f7c78f25d9bcdc",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#subitem-a7cf056676d618313490083b",
+      "changeId": "added-213-衆法-13-1",
+      "history": {
+        "bytes": 11376,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194",
+        "sha256": "c04c2231e94acec7510a8e94caa68c5d54bb4ec116a7f36b317d4dca6babb412",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194"
+      },
+      "lawId": "323AC1000000194",
+      "oldOccupantSha256": "725707e4347573f6a9a23651a57b7b0cda6eda274389b900fd5b4e359b6b331f",
+      "originalMarkerAbsent": true,
+      "paragraph": "1",
+      "status": "adopted-operation-and-version-confirmed",
+      "subitem": "8"
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 441742,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064",
+        "revisionId": "323AC1000000194_20260101_506AC1000000064",
+        "sha256": "8112c024b8496dd49b8df4d73fc0d2a6a7d2d570c37a51d6dc3d5ae1d85ddcf3",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064"
+      },
+      "article": "21_2",
+      "before": {
+        "bytes": 397246,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068",
+        "revisionId": "323AC1000000194_20220617_504AC0000000068",
+        "sha256": "4559bca40a0abd0cacce632f9f103255aecf6aebb01e8817e2f7c78f25d9bcdc",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068"
+      },
+      "beforeNumberOccupied": true,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#expanded-54c0922077b84540553bbfc9",
+      "changeId": "added-213-衆法-13-3",
+      "history": {
+        "bytes": 11376,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194",
+        "sha256": "c04c2231e94acec7510a8e94caa68c5d54bb4ec116a7f36b317d4dca6babb412",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194"
+      },
+      "lawId": "323AC1000000194",
+      "oldOccupantSha256": "2dbe7d8464c39b390bf31b6bd20946a1f046bfdcb565c1391319e7c241231252",
+      "originalMarkerAbsent": true,
+      "paragraph": "2",
+      "status": "adopted-operation-and-version-confirmed",
+      "subitem": ""
+    },
+    {
+      "adoptedAndFinalAnchorsVerified": true,
+      "after": {
+        "bytes": 441742,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064",
+        "revisionId": "323AC1000000194_20260101_506AC1000000064",
+        "sha256": "8112c024b8496dd49b8df4d73fc0d2a6a7d2d570c37a51d6dc3d5ae1d85ddcf3",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20260101_506AC1000000064"
+      },
+      "article": "13_2",
+      "before": {
+        "bytes": 397246,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068",
+        "revisionId": "323AC1000000194_20220617_504AC0000000068",
+        "sha256": "4559bca40a0abd0cacce632f9f103255aecf6aebb01e8817e2f7c78f25d9bcdc",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC1000000194_20220617_504AC0000000068"
+      },
+      "beforeNumberOccupied": false,
+      "bridgeURI": "https://ryonakajima421.github.io/lawlod/foundation/#expanded-c70420adfbc46362e343414a",
+      "changeId": "added-213-衆法-13-2",
+      "history": {
+        "bytes": 11376,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194",
+        "sha256": "c04c2231e94acec7510a8e94caa68c5d54bb4ec116a7f36b317d4dca6babb412",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC1000000194"
+      },
+      "lawId": "323AC1000000194",
+      "oldOccupantSha256": "",
+      "originalMarkerAbsent": true,
+      "paragraph": "1",
+      "status": "adopted-operation-and-version-confirmed",
+      "subitem": ""
+    }
+  ],
+  "edition": "R6.11-public-projection-8-source-audit",
+  "explicitReferenceAttempts": [
+    {
+      "after": {
+        "bytes": 1613983,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
+        "revisionId": "129AC0000000089_20260401_506AC0000000033",
+        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
+      },
+      "article": "766",
+      "before": {
+        "bytes": 1586026,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
+        "revisionId": "129AC0000000089_20251001_505AC0000000053",
+        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
+      },
+      "changeId": "added-213-閣法-47-1",
+      "paragraph": "",
+      "status": "confirmed"
+    },
+    {
+      "after": {
+        "bytes": 1613983,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
+        "revisionId": "129AC0000000089_20260401_506AC0000000033",
+        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
+      },
+      "article": "824_2",
+      "before": {
+        "bytes": 1586026,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
+        "revisionId": "129AC0000000089_20251001_505AC0000000053",
+        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
+      },
+      "changeId": "added-213-閣法-47-2",
+      "paragraph": "1",
+      "status": "confirmed"
+    },
+    {
+      "after": {
+        "bytes": 1613983,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
+        "revisionId": "129AC0000000089_20260401_506AC0000000033",
+        "sha256": "45ad5e222659fbd3cfd77b2e96261681f91b607779f29c71f93b857d9c2d21bf",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033"
+      },
+      "article": "824_2",
+      "before": {
+        "bytes": 1586026,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
+        "revisionId": "129AC0000000089_20251001_505AC0000000053",
+        "sha256": "8d1e2d4daa47d3794abc62d9068b30fc024855ac773cbc2f780d6d7f5ecb8125",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053"
+      },
+      "changeId": "added-213-閣法-47-2",
+      "paragraph": "2",
+      "status": "confirmed"
+    }
+  ],
+  "officialDocumentHashesRechecked": 84,
+  "ownDocumentVersionAttempts": [
+    {
+      "error": null,
+      "lawId": "505AC1000000068",
+      "retrievedRevisionIds": [
+        "505AC1000000068_20230623_000000000000000"
+      ]
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "506AC0000000021",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": null,
+      "lawId": "506AC0000000027",
+      "retrievedRevisionIds": [
+        "506AC0000000027_20240517_000000000000000",
+        "506AC0000000027_20250516_000000000000000"
+      ]
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "506AC0000000033",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "506AC0000000060",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "506AC1000000064",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000008",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000013",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000039",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000041",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": null,
+      "lawId": "507AC0000000042",
+      "retrievedRevisionIds": [
+        "507AC0000000042_20250523_000000000000000",
+        "507AC0000000042_20250701_000000000000000",
+        "507AC0000000042_20260401_000000000000000",
+        "507AC0000000042_20261001_000000000000000",
+        "507AC0000000042_20271122_000000000000000"
+      ]
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000047",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000062",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000063",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000066",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": null,
+      "lawId": "507AC0000000067",
+      "retrievedRevisionIds": [
+        "507AC0000000067_20250613_000000000000000",
+        "507AC0000000067_20261211_000000000000000",
+        "507AC0000000067_20280613_000000000000000"
+      ]
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000068",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000074",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC0000000087",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC1000000002",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "507AC1000000081",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "508AC0000000038",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": "HTTP Error 404: ",
+      "lawId": "508AC0000000067",
+      "retrievedRevisionIds": []
+    },
+    {
+      "error": null,
+      "lawId": "508AC1000000078",
+      "retrievedRevisionIds": [
+        "508AC1000000078_20261030_000000000000000"
+      ]
+    }
+  ],
+  "positionProofs": {
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-0260f6e5198ab9e62d1de69d": {
+      "adoptedAnchorCandidates": 16,
+      "adoptedExact32CharAnchors": 16,
+      "firstLine": 29,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 29,
+      "paragraph": "8",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 284,
+      "spanSha256": "abc93b9d3dc1e0366539f33d06b4c08e1de78232db19687e96f910d8c60b1204",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-04faeb504177e3e131421492": {
+      "adoptedAnchorCandidates": 17,
+      "adoptedExact32CharAnchors": 16,
+      "firstLine": 2046,
+      "heading": "第八条",
+      "indent": 0,
+      "lastLine": 2046,
+      "paragraph": "1",
+      "rawSha256": "eee1ec9777ad28f052ff1856d32258d7288d11acf2499b80d210e25ee300cded",
+      "section": "supp",
+      "spanCharacters": 289,
+      "spanSha256": "64b83b0778c9b2d42b303f27a273859667e5eaa9192ede164bc0c5dd262bf5ed",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250530047.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-06893c6a2a892740000c8e91": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 45,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 48,
+      "paragraph": "",
+      "rawSha256": "e3c4a782ccf769445204312bbb4494a6d382ce566b32a59128c52b35e5ebc400",
+      "section": "supp",
+      "spanCharacters": 136,
+      "spanSha256": "13507e5b3ca8ff31d2e4e767011bb2b5489a4666e557b6f4b48481a610d40e3c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-06d7a45b7ee2e9c15d18709f": {
+      "adoptedAnchorCandidates": 50,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 227,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 232,
+      "paragraph": "",
+      "rawSha256": "59320b7785db979997e90f9626a3909228d3e23842da593035587efcf2ad959e",
+      "section": "supp",
+      "spanCharacters": 821,
+      "spanSha256": "dc061bed77aad3f5346c6e8e62b82764f659a187fd93e12d942055bdfaea736e",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260617038.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-0817eab14bbc6229f4d38cb9": {
+      "clauseSha256": "2f863ca81ce1db400be4bf7323a3eeeb8a4021a6d71abad3bca43cd96e4521a8",
+      "exactDistinct24CharAnchors": 8,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-08b0474f9625c687408149ed": {
+      "clauseSha256": "e56a4736741c9b4eaa43882c7d05add3850662f7cb78c12854464f6daa9db5b4",
+      "exactDistinct24CharAnchors": 5,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 105729,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20261001_000000000000000",
+        "history": {
+          "bytes": 4504,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042",
+          "sha256": "bbdd1b16e23a0c347ee1a2d4d74a351ddd6bb22f06bd93ef9c62fcfbc3117a3a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042"
+        },
+        "promulgationDate": "2025-05-23",
+        "revisionId": "507AC0000000042_20261001_000000000000000",
+        "sha256": "cf66b6da6c3e5cfe3ffafd2dcddd48184559293dbb2604f77b730e27475f87bf",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20261001_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-0b09e8b0d0d305bc30138095": {
+      "clauseSha256": "304491e01a14c7d0f2e27dfa1c843c5019b7924b3205b199639f11790067a67e",
+      "exactDistinct24CharAnchors": 13,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 236974,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000067_20261211_000000000000000",
+        "history": {
+          "bytes": 4431,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000067",
+          "sha256": "64ec3956a0697802228eabf766c23b20eedf7da5fc7fc8f3bf663ac265224542",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000067"
+        },
+        "promulgationDate": "2025-06-13",
+        "revisionId": "507AC0000000067_20261211_000000000000000",
+        "sha256": "9353082c0f93a74b99608fa74e1b5aa8866a4f399f9f803d58073bd9d79e23b4",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000067_20261211_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613067.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-0b19e42c9abeb15327097572": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 7,
+      "firstLine": 292,
+      "heading": "第十九条",
+      "indent": 0,
+      "lastLine": 292,
+      "paragraph": "1",
+      "rawSha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
+      "section": "supp",
+      "spanCharacters": 130,
+      "spanSha256": "d8a8c5e3943f357fa239a38ad9f0d1f37cc16a561e4930077c258bcf16626c54",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-0e174920262a08350c32ab60": {
+      "adoptedAnchorCandidates": 10,
+      "adoptedExact32CharAnchors": 10,
+      "firstLine": 30,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 30,
+      "paragraph": "9",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 189,
+      "spanSha256": "3cf3af2e303e6c3a1f0979537587b4035b48e1fc32ff523371c65543b426a023",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-0e232beb931d6a5c6584a061": {
+      "adoptedAnchorCandidates": 4,
+      "adoptedExact32CharAnchors": 3,
+      "firstLine": 248,
+      "heading": "第七条",
+      "indent": 0,
+      "lastLine": 248,
+      "paragraph": "1",
+      "rawSha256": "59320b7785db979997e90f9626a3909228d3e23842da593035587efcf2ad959e",
+      "section": "supp",
+      "spanCharacters": 85,
+      "spanSha256": "7c3770004fe5ededd62c494be1cf1ccb77417df8970909a3003d9864849e0955",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260617038.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-11dd648c21935fb0e3bdd699": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 342,
+      "heading": "第九条",
+      "indent": 0,
+      "lastLine": 343,
+      "paragraph": "",
+      "rawSha256": "8e1a276a5c4081f56f7dd97b8ed695697fed7cc60f513421c5e6006cfe07f601",
+      "section": "supp",
+      "spanCharacters": 141,
+      "spanSha256": "22a81a390a9f5fa5661d60628bdfaa01097743d78d8c0986dbe6e4914e07d556",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250613066.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-134033219d1cf1a5285fd651": {
+      "clauseSha256": "7831b15b79b2a9f584077ae18b3693995af73e6aad2299b5122c4623a198f117",
+      "exactDistinct24CharAnchors": 2,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 61348,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000",
+        "history": {
+          "bytes": 1113,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078",
+          "sha256": "b84dbdb9443aaa422f3436207193ba8c8601b26e0f6e93db863b010e5baf29d6",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078"
+        },
+        "promulgationDate": "2026-07-31",
+        "revisionId": "508AC1000000078_20261030_000000000000000",
+        "sha256": "17ddf6e217d5cc6bd44f96bb7d01e7ea76e99a3ee1f2ea21c7e61478af16a3ee",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-143c9258d3f975f356256b36": {
+      "clauseSha256": "f2beb516d5662028366128600d4262ca96325020949aa743a5e96a1cb43e4148",
+      "exactDistinct24CharAnchors": 5,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 35100,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20250701_000000000000000",
+        "history": {
+          "bytes": 4504,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042",
+          "sha256": "bbdd1b16e23a0c347ee1a2d4d74a351ddd6bb22f06bd93ef9c62fcfbc3117a3a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042"
+        },
+        "promulgationDate": "2025-05-23",
+        "revisionId": "507AC0000000042_20250701_000000000000000",
+        "sha256": "139bc6ea54f98e2a509f1b3ab69a42c93c7396ce1ddecb306db7969635db8141",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20250701_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-145a67b211040bf8ad44f87b": {
+      "clauseSha256": "81e45c9e8b89edbd05cb6466f3c9f24bfea33cea5ca946a54131283f82df1bdf",
+      "exactDistinct24CharAnchors": 4,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-1798a410224289f47afab558": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 7,
+      "firstLine": 11580,
+      "heading": "第三十七条の二",
+      "indent": 0,
+      "lastLine": 11580,
+      "paragraph": "2",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "supp",
+      "spanCharacters": 139,
+      "spanSha256": "d8c19abfb3b1b3205481fa7da301a3fb8c29b87c86bce8157fad1af92c3c4605",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-17ddd8dd157679a295f65120": {
+      "adoptedAnchorCandidates": 21,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 32,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 40,
+      "paragraph": "",
+      "rawSha256": "e3c4a782ccf769445204312bbb4494a6d382ce566b32a59128c52b35e5ebc400",
+      "section": "main",
+      "spanCharacters": 365,
+      "spanSha256": "27993d0e2cebefc7cde2412137b57f3eecb9e6bbd1ef2841185eafb84a4e49af",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-182d85aaca4c82632a652a02": {
+      "adoptedAnchorCandidates": 222,
+      "adoptedExact32CharAnchors": 2,
+      "firstLine": 27,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 58,
+      "paragraph": "",
+      "rawSha256": "7c7e4d36350304b00800f7f8ad4f8893b6a3a000e8dac91310da4362b077b592",
+      "section": "main",
+      "spanCharacters": 3598,
+      "spanSha256": "8dd964afbda444d2b95d5c5687501500a466ae1e631b8fd3e0dec231612af648",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-1b42fda5a6599b32e518633d": {
+      "adoptedAnchorCandidates": 12,
+      "adoptedExact32CharAnchors": 12,
+      "firstLine": 1474,
+      "heading": "第四十条",
+      "indent": 0,
+      "lastLine": 1475,
+      "paragraph": "",
+      "rawSha256": "531f5a67d6c194885982e5a1607f005863f511f7578b0b7e2fb4a6f4b450e945",
+      "section": "supp",
+      "spanCharacters": 213,
+      "spanSha256": "1bc69466691a0f8142595da112708c86cae0ca66df3a6189610abad55b7693e1",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-1e7ccff50d96b197574f8ed6": {
+      "adoptedAnchorCandidates": 4,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 20,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 21,
+      "paragraph": "",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 87,
+      "spanSha256": "d7f19fa1497d75389facb13561eb723cf7d79235ddad728c3d34ad63183a4057",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-26f44f7a00bbc52db7708c72": {
+      "adoptedAnchorCandidates": 52,
+      "adoptedExact32CharAnchors": 46,
+      "firstLine": 32,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 49,
+      "paragraph": "11",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 848,
+      "spanSha256": "2298eb43fe04cf4c2e4b45a113f558ab4ef3995148574a6e56d0b428346ec8d0",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-2db7f56f79e03313c9caeffd": {
+      "adoptedAnchorCandidates": 9,
+      "adoptedExact32CharAnchors": 9,
+      "firstLine": 11579,
+      "heading": "第三十七条の二",
+      "indent": 0,
+      "lastLine": 11579,
+      "paragraph": "1",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "supp",
+      "spanCharacters": 174,
+      "spanSha256": "fa2c1e9dee9b62235fa53e18078e3bac25723c22ab416588521a50993889d0fe",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-2eafce8c7fa42f76a769b11d": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 290,
+      "heading": "第十八条",
+      "indent": 0,
+      "lastLine": 291,
+      "paragraph": "",
+      "rawSha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
+      "section": "supp",
+      "spanCharacters": 146,
+      "spanSha256": "b219379f6c341381ae341a563c2ca4b4c3e8a6b977ce221a145653fdd0f166e6",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-30f8f8bfe23c1db345f54c08": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 24,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 24,
+      "paragraph": "3",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 157,
+      "spanSha256": "ecdbc6926947941155bae1db7b75bb0bfdcdf50246b0f58b5b6eb459fc2f8663",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-333e056f59a99ede1412b83c": {
+      "adoptedAnchorCandidates": 640,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 10,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 112,
+      "paragraph": "",
+      "rawSha256": "531f5a67d6c194885982e5a1607f005863f511f7578b0b7e2fb4a6f4b450e945",
+      "section": "main",
+      "spanCharacters": 10333,
+      "spanSha256": "d0a6ce0f644b372ce0e8e3fea6e2df54c90414d4f9250c91e4f8d3c9a36ec996",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-38d96f51fcb7cb3d22d7dfbe": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 45,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 48,
+      "paragraph": "",
+      "rawSha256": "e3c4a782ccf769445204312bbb4494a6d382ce566b32a59128c52b35e5ebc400",
+      "section": "supp",
+      "spanCharacters": 136,
+      "spanSha256": "13507e5b3ca8ff31d2e4e767011bb2b5489a4666e557b6f4b48481a610d40e3c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-39c5ead4cbb8d440ec7316a8": {
+      "clauseSha256": "b646892240e9c5a920db0856525fac656c0d63022744949dbec4cc1acec3ce5a",
+      "exactDistinct24CharAnchors": 2,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 104538,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20250516_000000000000000",
+        "history": {
+          "bytes": 4609,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027",
+          "sha256": "44d2881aafd358c41c6401269b9af6b5b3476ccef3627df34586f065c39183aa",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027"
+        },
+        "promulgationDate": "2024-05-17",
+        "revisionId": "506AC0000000027_20250516_000000000000000",
+        "sha256": "74d3afd828232134056657bbcda1085555e99eec142e8a5462b84a31ae269398",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20250516_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-3bcd6579ab9053c079439867": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-3db8553fd4eade98adbbdb5f": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 440,
+      "heading": "第二十四条",
+      "indent": 0,
+      "lastLine": 441,
+      "paragraph": "4",
+      "rawSha256": "485cdce46bc56fe2f9f9919fd066a2f553873fa622672ef90fef1f912e1b196c",
+      "section": "supp",
+      "spanCharacters": 156,
+      "spanSha256": "6e98cef57b1df1531f68944f709479293803b96300548061c40cd7d4b87f9382",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-3dbfa6e7d6eb97b3134f9567": {
+      "adoptedAnchorCandidates": 9,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 442,
+      "heading": "第二十五条",
+      "indent": 0,
+      "lastLine": 443,
+      "paragraph": "",
+      "rawSha256": "485cdce46bc56fe2f9f9919fd066a2f553873fa622672ef90fef1f912e1b196c",
+      "section": "supp",
+      "spanCharacters": 163,
+      "spanSha256": "d103b7d267573ca8e6bd10ae81af4058d2f53d6624c4e334747ef8c84ff36b22",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-42c6411ee6e8456f865088a1": {
+      "adoptedAnchorCandidates": 457,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 10,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 314,
+      "paragraph": "",
+      "rawSha256": "bea9e5b8979ead62f3f14b6ee55b5da2bbf4815e4874a712719ab727d28a12a9",
+      "section": "main",
+      "spanCharacters": 7548,
+      "spanSha256": "4a11eefe0fce020792c5bf4a39c6a041c6d71f03367f71a88d2259630db0f030",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-4327a68436b83730601b2e30": {
+      "adoptedAnchorCandidates": 2516,
+      "adoptedExact32CharAnchors": 79,
+      "firstLine": 10447,
+      "heading": "第八条",
+      "indent": 0,
+      "lastLine": 10688,
+      "paragraph": "",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "main",
+      "spanCharacters": 40782,
+      "spanSha256": "c43ffb142da06755d148e5688296119e621e52b617e7829ae7de509a880fd381",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-4ad05548b0698c6f51694004": {
+      "clauseSha256": "511692d5d5b3a38372173bce020c6d16578aecade6f8415f21405b3b6a0a7f1c",
+      "exactDistinct24CharAnchors": 15,
+      "fullClauseMatched": false,
+      "revision": {
+        "bytes": 10104,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20250523_000000000000000",
+        "history": {
+          "bytes": 4504,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042",
+          "sha256": "bbdd1b16e23a0c347ee1a2d4d74a351ddd6bb22f06bd93ef9c62fcfbc3117a3a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042"
+        },
+        "promulgationDate": "2025-05-23",
+        "revisionId": "507AC0000000042_20250523_000000000000000",
+        "sha256": "b337978665519b7e22e945c9c85ab85187ecd9ca5d204ae99dccfe1d5544f729",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20250523_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-4b3503bcc175eb7129a75829": {
+      "adoptedAnchorCandidates": 2516,
+      "adoptedExact32CharAnchors": 79,
+      "firstLine": 10447,
+      "heading": "第八条",
+      "indent": 0,
+      "lastLine": 10688,
+      "paragraph": "",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "main",
+      "spanCharacters": 40782,
+      "spanSha256": "c43ffb142da06755d148e5688296119e621e52b617e7829ae7de509a880fd381",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-4caa1deb6b690c2ba7779019": {
+      "clauseSha256": "36ea6557354c4f51e0dccba424426204cca959a4ea3de40907408aa71fa86a61",
+      "exactDistinct24CharAnchors": 8,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 61348,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000",
+        "history": {
+          "bytes": 1113,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078",
+          "sha256": "b84dbdb9443aaa422f3436207193ba8c8601b26e0f6e93db863b010e5baf29d6",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078"
+        },
+        "promulgationDate": "2026-07-31",
+        "revisionId": "508AC1000000078_20261030_000000000000000",
+        "sha256": "17ddf6e217d5cc6bd44f96bb7d01e7ea76e99a3ee1f2ea21c7e61478af16a3ee",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-4cb881b6cb904a1e1ac3bac8": {
+      "adoptedAnchorCandidates": 24,
+      "adoptedExact32CharAnchors": 24,
+      "firstLine": 28,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 28,
+      "paragraph": "7",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 406,
+      "spanSha256": "c3f09d987075fdfda2fce93ddf72b0590a1aa713180ec498156f0deafe6c0ba6",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-5013bd60422dcec7322522db": {
+      "adoptedAnchorCandidates": 13,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 49,
+      "heading": "第三条",
+      "indent": 0,
+      "lastLine": 52,
+      "paragraph": "",
+      "rawSha256": "0d22ee19627d23a7c6039068299ec40848debceff914789d53fc1d9c0b786684",
+      "section": "supp",
+      "spanCharacters": 239,
+      "spanSha256": "ac13db165c7d37ab6c2c8f854d1601032c785c2d6901164fec6e432afe52d745",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-50f5122911d57e51372cc54d": {
+      "adoptedAnchorCandidates": 6,
+      "adoptedExact32CharAnchors": 5,
+      "firstLine": 11832,
+      "heading": "第八十二条",
+      "indent": 0,
+      "lastLine": 11833,
+      "paragraph": "",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "supp",
+      "spanCharacters": 115,
+      "spanSha256": "b8757c9d43c64f3750fa4d5403d32d7c95a4547e8a87e1a5930e18c17d7b7c9d",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-5177ed46cdef2c4171a5e727": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 148,
+      "heading": "第十五条",
+      "indent": 0,
+      "lastLine": 149,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 158,
+      "spanSha256": "b76738ecc9d6d215e25fba9a97750db4a204a771112b23767fcd926d2a95bf5c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-53aaae2e108de92a3fecd70b": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 66,
+      "heading": "第八条",
+      "indent": 0,
+      "lastLine": 70,
+      "paragraph": "",
+      "rawSha256": "e3c4a782ccf769445204312bbb4494a6d382ce566b32a59128c52b35e5ebc400",
+      "section": "supp",
+      "spanCharacters": 131,
+      "spanSha256": "f6c4655fc2da73d4e6b98e75f3933ad7e0b8a5582ae01b1b6bb5d59d6b2873ae",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-543882d99a66577245113c84": {
+      "adoptedAnchorCandidates": 5,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 91,
+      "heading": "第九条",
+      "indent": 0,
+      "lastLine": 92,
+      "paragraph": "",
+      "rawSha256": "3dca02c1ef0a77b18f71c835df6f92be438e903c74f86cc46c32a8d569cbd322",
+      "section": "supp",
+      "spanCharacters": 99,
+      "spanSha256": "09323742b6dfbf4971db46c3d5317017ef90b32a2e55bc34b9f3915266838367",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250611062.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-55ceb3fa4929d208040c0cf7": {
+      "adoptedAnchorCandidates": 19,
+      "adoptedExact32CharAnchors": 19,
+      "firstLine": 146,
+      "heading": "第十四条",
+      "indent": 0,
+      "lastLine": 147,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 329,
+      "spanSha256": "3fa00c7e1c7490cb16664e910983cb592b0a3da2e0d1e5ab66630cde3ddf1f84",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-58e9bb94019ef1c3c0787d89": {
+      "adoptedAnchorCandidates": 41,
+      "adoptedExact32CharAnchors": 2,
+      "firstLine": 315,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 331,
+      "paragraph": "",
+      "rawSha256": "bea9e5b8979ead62f3f14b6ee55b5da2bbf4815e4874a712719ab727d28a12a9",
+      "section": "main",
+      "spanCharacters": 679,
+      "spanSha256": "9b162df1b234ccdf4e6cc44095212b1aff0392675b381245707fcd5ec0aac0a5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-592a48391ae63f28f21853de": {
+      "adoptedAnchorCandidates": 2516,
+      "adoptedExact32CharAnchors": 79,
+      "firstLine": 10447,
+      "heading": "第八条",
+      "indent": 0,
+      "lastLine": 10688,
+      "paragraph": "",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "main",
+      "spanCharacters": 40782,
+      "spanSha256": "c43ffb142da06755d148e5688296119e621e52b617e7829ae7de509a880fd381",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-59f3ff5186c4cd1983479954": {
+      "adoptedAnchorCandidates": 4,
+      "adoptedExact32CharAnchors": 4,
+      "firstLine": 31,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 31,
+      "paragraph": "10",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 90,
+      "spanSha256": "fbbb811cbcdb8ee3e1d7bfb4b11acfa9d8c60214258d2ddce520f14721e0f2f3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-5ac1367a6c88baf933f05cb5": {
+      "adoptedAnchorCandidates": 2589,
+      "adoptedExact32CharAnchors": 2,
+      "firstLine": 113,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 573,
+      "paragraph": "",
+      "rawSha256": "531f5a67d6c194885982e5a1607f005863f511f7578b0b7e2fb4a6f4b450e945",
+      "section": "main",
+      "spanCharacters": 42004,
+      "spanSha256": "c1ef54c2dc4a97584ebc1a1df00163c2bf4ea81c8b93a88efe29dbc6671c7aea",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-5b6f1d0ae428dd2e540588e3": {
+      "adoptedAnchorCandidates": 6,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 162,
+      "heading": "第四条",
+      "indent": 0,
+      "lastLine": 163,
+      "paragraph": "",
+      "rawSha256": "583716162fa359a50a230657f62ae67c05595d84d02245511810f29592c61968",
+      "section": "supp",
+      "spanCharacters": 125,
+      "spanSha256": "9f2c8252a86c4061323cf3c010ebaab07f8f14db79c7fa5d249703321d03d1ea",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-5ce35091e4d45a8d226fb101": {
+      "adoptedAnchorCandidates": 11,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 120,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 121,
+      "paragraph": "",
+      "rawSha256": "c4de4ad6719e8e456b8f42e05f3842ed7132d5ff8bb633bd77b60ea46d2ab3a0",
+      "section": "supp",
+      "spanCharacters": 203,
+      "spanSha256": "a2afd45b7b8bff5bfa737315fe2e074c0c4e30adf1c7624a18de7933661735a5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240424021.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-5d5caf6adcb7420a788d056c": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-615b1b1c07245ff8c7980694": {
+      "clauseSha256": "1a26383fa035b15efd5f7d1e2f0a377cfe154f3037ed93289ff66a8bfee1eb21",
+      "exactDistinct24CharAnchors": 2,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-677176e8d09dfcc2fd9b8c80": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 151,
+      "heading": "第十六条",
+      "indent": 0,
+      "lastLine": 151,
+      "paragraph": "2",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 158,
+      "spanSha256": "d91bd818defcef19a71ef9a86e17a0a44061f6b5a34e4b9fd5a146fbee6916c5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-69809bbd840dd83eaff34e87": {
+      "adoptedAnchorCandidates": 27,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 92,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 98,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "main",
+      "spanCharacters": 451,
+      "spanSha256": "96f62ac943c48d88bf060985597fc39dda29156d9b2fb861f4946e2aced9a46d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-6a38f6706bcd83a7276d33a0": {
+      "adoptedAnchorCandidates": 253,
+      "adoptedExact32CharAnchors": 38,
+      "firstLine": 178,
+      "heading": "第四条",
+      "indent": 0,
+      "lastLine": 225,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "main",
+      "spanCharacters": 4069,
+      "spanSha256": "45b81152e53a78af2ac9ddac6b594bccf25668790e2beb9d777c15fea366294a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-6a933bff085e987088f44a7a": {
+      "adoptedAnchorCandidates": 41,
+      "adoptedExact32CharAnchors": 2,
+      "firstLine": 315,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 331,
+      "paragraph": "",
+      "rawSha256": "bea9e5b8979ead62f3f14b6ee55b5da2bbf4815e4874a712719ab727d28a12a9",
+      "section": "main",
+      "spanCharacters": 679,
+      "spanSha256": "9b162df1b234ccdf4e6cc44095212b1aff0392675b381245707fcd5ec0aac0a5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-6f30cab628d8cbd523c15a5c": {
+      "adoptedAnchorCandidates": 5,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 213,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 214,
+      "paragraph": "",
+      "rawSha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
+      "section": "supp",
+      "spanCharacters": 109,
+      "spanSha256": "5644767336fb2add25e6f87e45828b4fc8b161b77846ed132ced0cb0ea3e8bde",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-6fedc3be9c8cf904b80b2259": {
+      "adoptedAnchorCandidates": 22,
+      "adoptedExact32CharAnchors": 21,
+      "firstLine": 129,
+      "heading": "第八条の二",
+      "indent": 0,
+      "lastLine": 130,
+      "paragraph": "",
+      "rawSha256": "7c7e4d36350304b00800f7f8ad4f8893b6a3a000e8dac91310da4362b077b592",
+      "section": "supp",
+      "spanCharacters": 369,
+      "spanSha256": "9f99728e451fd6c384b6be8a2aaab2f85df0147b8b34f3adac09f2a8ea8330d6",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-71067e5725725b5b9fe52735": {
+      "adoptedAnchorCandidates": 15,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 101,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 105,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 267,
+      "spanSha256": "02e553ce001b3344f29dbff80cd583b7ddc84055f0ca92941ff4305cd68fa760",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-729093e36ede0d8c708e7be2": {
+      "clauseSha256": "700833e3057f90c0a3bf71742b5c3cac836394007be8f6cbb6b5d71b60ad6170",
+      "exactDistinct24CharAnchors": 8,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 8399,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20240517_000000000000000",
+        "history": {
+          "bytes": 4609,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027",
+          "sha256": "44d2881aafd358c41c6401269b9af6b5b3476ccef3627df34586f065c39183aa",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027"
+        },
+        "promulgationDate": "2024-05-17",
+        "revisionId": "506AC0000000027_20240517_000000000000000",
+        "sha256": "d03ad32889a19557c25c6d89d1b9559c4c581d6945ab54ec7130f8dfb6aa3d0c",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20240517_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-750d3e1f787a0e43cab32507": {
+      "adoptedAnchorCandidates": 253,
+      "adoptedExact32CharAnchors": 38,
+      "firstLine": 178,
+      "heading": "第四条",
+      "indent": 0,
+      "lastLine": 225,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "main",
+      "spanCharacters": 4069,
+      "spanSha256": "45b81152e53a78af2ac9ddac6b594bccf25668790e2beb9d777c15fea366294a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-75271f57854fd2ed61867830": {
+      "clauseSha256": "5ecdc9f042fc3da277e87dde8d1e2c98e3edb15cfc2d0d31c7e7ec96092912b7",
+      "exactDistinct24CharAnchors": 8,
+      "fullClauseMatched": false,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-77df41957c36293b4d349206": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 293,
+      "heading": "第十九条",
+      "indent": 0,
+      "lastLine": 294,
+      "paragraph": "2",
+      "rawSha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
+      "section": "supp",
+      "spanCharacters": 134,
+      "spanSha256": "aa0c0b94183f232d07a6f77dca67a7e51382b50c1195524c2242cdc49aeb5c51",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-7958dd92ca6b6048dfa70f0c": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 26,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 26,
+      "paragraph": "5",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 147,
+      "spanSha256": "67c3dc07aa5c9fc78616c633938282e22527aa27ee6bcddfb9b65b973ebac2a8",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-7984d121aa5b128294b78c86": {
+      "adoptedAnchorCandidates": 44,
+      "adoptedExact32CharAnchors": 44,
+      "firstLine": 151,
+      "heading": "第三条",
+      "indent": 0,
+      "lastLine": 161,
+      "paragraph": "",
+      "rawSha256": "583716162fa359a50a230657f62ae67c05595d84d02245511810f29592c61968",
+      "section": "supp",
+      "spanCharacters": 729,
+      "spanSha256": "35d91651dcda41a9ab6c2bb44696cd3112b3d887ad7cfb0dc4f964f685948e70",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-7ab29600a96fc010153592cb": {
+      "adoptedAnchorCandidates": 42,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 109,
+      "heading": "第三条",
+      "indent": 0,
+      "lastLine": 109,
+      "paragraph": "1",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 698,
+      "spanSha256": "479a3d7dd829e40b0fa05027a1ea29c7605bc4ed8eacbb7a4cf728b8fd4e948c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-7fb64b73aa780999991dfe45": {
+      "adoptedAnchorCandidates": 6,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 439,
+      "heading": "第二十四条",
+      "indent": 0,
+      "lastLine": 439,
+      "paragraph": "3",
+      "rawSha256": "485cdce46bc56fe2f9f9919fd066a2f553873fa622672ef90fef1f912e1b196c",
+      "section": "supp",
+      "spanCharacters": 115,
+      "spanSha256": "a0de17e6a3e3f10ea6e6294f7630f909d5483bed57c6be95e82165b0edd9e723",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-8031c7cc83890e1d386b964c": {
+      "adoptedAnchorCandidates": 9,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 60,
+      "heading": "第七条",
+      "indent": 0,
+      "lastLine": 65,
+      "paragraph": "",
+      "rawSha256": "e3c4a782ccf769445204312bbb4494a6d382ce566b32a59128c52b35e5ebc400",
+      "section": "supp",
+      "spanCharacters": 173,
+      "spanSha256": "5fe7586f6c9c01093837b149f5a42723882e9be43de49cea0cc4437921d86c98",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21620250108002.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-842557b0de4c6c91465808ff": {
+      "clauseSha256": "a52132524a7670d29f4d778845562227a2fc152f2623c4726301f15425049fda",
+      "exactDistinct24CharAnchors": 2,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 8399,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20240517_000000000000000",
+        "history": {
+          "bytes": 4609,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027",
+          "sha256": "44d2881aafd358c41c6401269b9af6b5b3476ccef3627df34586f065c39183aa",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027"
+        },
+        "promulgationDate": "2024-05-17",
+        "revisionId": "506AC0000000027_20240517_000000000000000",
+        "sha256": "d03ad32889a19557c25c6d89d1b9559c4c581d6945ab54ec7130f8dfb6aa3d0c",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20240517_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-862783c813a87bf8050512b7": {
+      "adoptedAnchorCandidates": 32,
+      "adoptedExact32CharAnchors": 31,
+      "firstLine": 72,
+      "heading": "第六条",
+      "indent": 0,
+      "lastLine": 76,
+      "paragraph": "",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 542,
+      "spanSha256": "be5468896472fef7d5bd42ad522d79a3cf019960f08be0f7548c3ba556ee3e54",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-86982b189572613573f95541": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 342,
+      "heading": "第九条",
+      "indent": 0,
+      "lastLine": 343,
+      "paragraph": "",
+      "rawSha256": "8e1a276a5c4081f56f7dd97b8ed695697fed7cc60f513421c5e6006cfe07f601",
+      "section": "supp",
+      "spanCharacters": 141,
+      "spanSha256": "22a81a390a9f5fa5661d60628bdfaa01097743d78d8c0986dbe6e4914e07d556",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250613066.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-86d0cee0a2288c2b14d4f9a9": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-8891e56cb3d98956461c9fd8": {
+      "adoptedAnchorCandidates": 14,
+      "adoptedExact32CharAnchors": 14,
+      "firstLine": 164,
+      "heading": "第五条",
+      "indent": 0,
+      "lastLine": 164,
+      "paragraph": "",
+      "rawSha256": "583716162fa359a50a230657f62ae67c05595d84d02245511810f29592c61968",
+      "section": "supp",
+      "spanCharacters": 244,
+      "spanSha256": "7f7c658319b3feb6c61041a90c64ec1827a56e449eaf7f4e602c2fe14e74e2ce",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-88d76c3f0ceeeb55b7e0d669": {
+      "clauseSha256": "aa1bd8af835ff3cd782075543e6c8f951b1018ca2e93bd18f13ee813e177efe7",
+      "exactDistinct24CharAnchors": 8,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 61348,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000",
+        "history": {
+          "bytes": 1113,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078",
+          "sha256": "b84dbdb9443aaa422f3436207193ba8c8601b26e0f6e93db863b010e5baf29d6",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078"
+        },
+        "promulgationDate": "2026-07-31",
+        "revisionId": "508AC1000000078_20261030_000000000000000",
+        "sha256": "17ddf6e217d5cc6bd44f96bb7d01e7ea76e99a3ee1f2ea21c7e61478af16a3ee",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-8e2333f36f45e23d4fc20ad8": {
+      "adoptedAnchorCandidates": 6,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 23,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 23,
+      "paragraph": "2",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 121,
+      "spanSha256": "ff9b560f122a1f6da042deecf4765e96bfc34977566aae99ed6a95e989922868",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-92701bef1496ad5ae3716d76": {
+      "adoptedAnchorCandidates": 23,
+      "adoptedExact32CharAnchors": 20,
+      "firstLine": 145,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 148,
+      "paragraph": "",
+      "rawSha256": "583716162fa359a50a230657f62ae67c05595d84d02245511810f29592c61968",
+      "section": "supp",
+      "spanCharacters": 384,
+      "spanSha256": "3dbdf61c2beca883d737438345bdf61a4e9ee0f81a7dc83f18e0858d52a462ef",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-95d25d6a5912fbceaa639513": {
+      "adoptedAnchorCandidates": 13,
+      "adoptedExact32CharAnchors": 13,
+      "firstLine": 437,
+      "heading": "第二十四条",
+      "indent": 0,
+      "lastLine": 437,
+      "paragraph": "1",
+      "rawSha256": "485cdce46bc56fe2f9f9919fd066a2f553873fa622672ef90fef1f912e1b196c",
+      "section": "supp",
+      "spanCharacters": 237,
+      "spanSha256": "fee8273a406b80dffb7442eb175bae563cf0bf9f83c81a8695e4d1afe7cbc5ab",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-97bd2af0ae4a4e6f1aa9183e": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-97c309ea0e12520bccaf28d0": {
+      "clauseSha256": "42ef8756a0a003669e5dd160ed405d730529f3143b1955f1e58f4cc7df8ffc4b",
+      "exactDistinct24CharAnchors": 31,
+      "fullClauseMatched": false,
+      "revision": {
+        "bytes": 104538,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20250516_000000000000000",
+        "history": {
+          "bytes": 4609,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027",
+          "sha256": "44d2881aafd358c41c6401269b9af6b5b3476ccef3627df34586f065c39183aa",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027"
+        },
+        "promulgationDate": "2024-05-17",
+        "revisionId": "506AC0000000027_20250516_000000000000000",
+        "sha256": "74d3afd828232134056657bbcda1085555e99eec142e8a5462b84a31ae269398",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20250516_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-9aed1bdd09981403f51820bd": {
+      "adoptedAnchorCandidates": 18,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 165,
+      "heading": "第六条",
+      "indent": 0,
+      "lastLine": 165,
+      "paragraph": "",
+      "rawSha256": "583716162fa359a50a230657f62ae67c05595d84d02245511810f29592c61968",
+      "section": "supp",
+      "spanCharacters": 309,
+      "spanSha256": "bf58350577cbfe27ac22333d783168d81850ee6f7f915f43295c7c14f3111ec0",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250618068.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-9e2b3dab5d9ffea21fdec87a": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 444,
+      "heading": "第二十六条",
+      "indent": 0,
+      "lastLine": 444,
+      "paragraph": "1",
+      "rawSha256": "485cdce46bc56fe2f9f9919fd066a2f553873fa622672ef90fef1f912e1b196c",
+      "section": "supp",
+      "spanCharacters": 142,
+      "spanSha256": "bb7d2ebd7ff97ef9dce4e6700e283c2e7824c9bcecaf86c9e67e8e9e93cd9e91",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-a020863342d070abd04d5da5": {
+      "adoptedAnchorCandidates": 22,
+      "adoptedExact32CharAnchors": 21,
+      "firstLine": 1463,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 1464,
+      "paragraph": "4",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 370,
+      "spanSha256": "d203e240fa1e5d4a43abaeac47e369927c2e84c060002de95476cb994fe02426",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-a0e26c02a43badfbc6226940": {
+      "adoptedAnchorCandidates": 22,
+      "adoptedExact32CharAnchors": 22,
+      "firstLine": 63,
+      "heading": "第三条",
+      "indent": 0,
+      "lastLine": 67,
+      "paragraph": "",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 380,
+      "spanSha256": "19c5a6848e88953d3d968d4b9e4f04cd9ffbde6a8cdd2859f6f6a4f565c2a23e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-a134c57600eb12b89bea9b1d": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 153,
+      "heading": "第十六条",
+      "indent": 0,
+      "lastLine": 154,
+      "paragraph": "4",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 159,
+      "spanSha256": "48c2baba12137539c0453f7d95c13eb538476a3e363dad52b8c5c772645f5c3a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-a1a41c98b4d8cec41cb4550b": {
+      "adoptedAnchorCandidates": 17,
+      "adoptedExact32CharAnchors": 17,
+      "firstLine": 144,
+      "heading": "第十三条",
+      "indent": 0,
+      "lastLine": 145,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 300,
+      "spanSha256": "fda902bbf205ec3c65fe30be2dbb3b48d990391c7a690ce2061560864dbdbcf1",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-a2c5dbf2a14c744f6a5250d4": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 7,
+      "firstLine": 116,
+      "heading": "第四条",
+      "indent": 0,
+      "lastLine": 117,
+      "paragraph": "2",
+      "rawSha256": "41c6275f045b4e99df224bf46ef662d8a0e53d5475331dd1e4ab68c035eafebb",
+      "section": "supp",
+      "spanCharacters": 156,
+      "spanSha256": "d66a47114b606254a43865fa7e22b07648cda56ceb8e044471856aca4addf52b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724067.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-a38f43fbd25d0af8aff8da32": {
+      "adoptedAnchorCandidates": 4,
+      "adoptedExact32CharAnchors": 3,
+      "firstLine": 121,
+      "heading": "第六条",
+      "indent": 0,
+      "lastLine": 122,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 93,
+      "spanSha256": "499a2894f002a2a4bb3bfedbf27fda5ca53be8983d8591d963b6fde37467f891",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-ab2e94072cf30bee60920fa6": {
+      "adoptedAnchorCandidates": 31,
+      "adoptedExact32CharAnchors": 31,
+      "firstLine": 22,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 22,
+      "paragraph": "1",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 525,
+      "spanSha256": "d42e8e6131bc922ae171c10c0e3ddbc3c05d1b6493ae88151ca22d9f9ffa9a34",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-ac1dbe1cad59e7b4be0f48cd": {
+      "adoptedAnchorCandidates": 253,
+      "adoptedExact32CharAnchors": 38,
+      "firstLine": 178,
+      "heading": "第四条",
+      "indent": 0,
+      "lastLine": 225,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "main",
+      "spanCharacters": 4069,
+      "spanSha256": "45b81152e53a78af2ac9ddac6b594bccf25668790e2beb9d777c15fea366294a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-acefa944a918ad9dcdd2bee0": {
+      "adoptedAnchorCandidates": 5,
+      "adoptedExact32CharAnchors": 5,
+      "firstLine": 150,
+      "heading": "第十六条",
+      "indent": 0,
+      "lastLine": 150,
+      "paragraph": "1",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 96,
+      "spanSha256": "1cd9680ee503d8be6e9494aadac137e4d77d29301922249c16f551e4e5e21415",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-af06130c06db90f3221bfeca": {
+      "adoptedAnchorCandidates": 137,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 1339,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1346,
+      "paragraph": "",
+      "rawSha256": "531f5a67d6c194885982e5a1607f005863f511f7578b0b7e2fb4a6f4b450e945",
+      "section": "supp",
+      "spanCharacters": 2220,
+      "spanSha256": "5a1b1fb0f0be3ced60f8ec5674ebb0efd1b728be017ed05bcb08d21b50033470",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-afad876d89e0c031c4427989": {
+      "clauseSha256": "121c1067410a629a6a3cbb8f6d1f564e852d9c402ee2c83c480eb289f236f45d",
+      "exactDistinct24CharAnchors": 5,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-b016e004da645b6f27db085d": {
+      "adoptedAnchorCandidates": 23,
+      "adoptedExact32CharAnchors": 23,
+      "firstLine": 70,
+      "heading": "第五条",
+      "indent": 0,
+      "lastLine": 71,
+      "paragraph": "",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 385,
+      "spanSha256": "3216717c6c58caafe4dc33ee92ab276584c95f2511d6d98e140b842c2ccc3208",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-b0dbb7fc7cf88088410e21f9": {
+      "adoptedAnchorCandidates": 15,
+      "adoptedExact32CharAnchors": 15,
+      "firstLine": 1461,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 1461,
+      "paragraph": "2",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 266,
+      "spanSha256": "76910342254b77f00afbeb0b221e300e7c21235ab670de2ac11b09dbdc6fa67a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-b109fbba1551d0c2f6f711bf": {
+      "adoptedAnchorCandidates": 27,
+      "adoptedExact32CharAnchors": 27,
+      "firstLine": 893,
+      "heading": "第三条の二",
+      "indent": 0,
+      "lastLine": 893,
+      "paragraph": "1",
+      "rawSha256": "d6990433f10f9b49bb9eb597a8b48ae437eb22ac0fb5272b13a18802cf367b2f",
+      "section": "supp",
+      "spanCharacters": 452,
+      "spanSha256": "194f780054cd36246d337204869dcb7d3f2352f9eb487202b1935f60d2754317",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250620074.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-b32f67c44ab24321f873b0b8": {
+      "adoptedAnchorCandidates": 37,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 110,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 113,
+      "paragraph": "",
+      "rawSha256": "7c7e4d36350304b00800f7f8ad4f8893b6a3a000e8dac91310da4362b077b592",
+      "section": "supp",
+      "spanCharacters": 609,
+      "spanSha256": "e259a9d897cd797875884248fccc3544fada594a2d5f1aafabe8a8be74d48312",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250611063.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-b535e9307d9cd6f46a56ee98": {
+      "adoptedAnchorCandidates": 9,
+      "adoptedExact32CharAnchors": 2,
+      "firstLine": 110,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 111,
+      "paragraph": "",
+      "rawSha256": "41c6275f045b4e99df224bf46ef662d8a0e53d5475331dd1e4ab68c035eafebb",
+      "section": "supp",
+      "spanCharacters": 172,
+      "spanSha256": "b6ed2de2ccd1d9d7b411c1b00dbd49ebe75c19d23b4f294b8cfecdacddaeac73",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724067.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-b680d3e529cb9c9754338837": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-bb9670f528a9ec99056ec4c3": {
+      "clauseSha256": "29da9188611f8706a01f8a64adcfb0a85e1ac1c1b92c38d54c9a97457567af29",
+      "exactDistinct24CharAnchors": 4,
+      "fullClauseMatched": false,
+      "revision": {
+        "bytes": 105729,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20261001_000000000000000",
+        "history": {
+          "bytes": 4504,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042",
+          "sha256": "bbdd1b16e23a0c347ee1a2d4d74a351ddd6bb22f06bd93ef9c62fcfbc3117a3a",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000042"
+        },
+        "promulgationDate": "2025-05-23",
+        "revisionId": "507AC0000000042_20261001_000000000000000",
+        "sha256": "cf66b6da6c3e5cfe3ffafd2dcddd48184559293dbb2604f77b730e27475f87bf",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000042_20261001_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523042.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-bc625c6be83260c107b20806": {
+      "clauseSha256": "81e45c9e8b89edbd05cb6466f3c9f24bfea33cea5ca946a54131283f82df1bdf",
+      "exactDistinct24CharAnchors": 4,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-bc82439dcf1607ac53dc3f08": {
+      "adoptedAnchorCandidates": 20,
+      "adoptedExact32CharAnchors": 17,
+      "firstLine": 1476,
+      "heading": "第四十一条",
+      "indent": 0,
+      "lastLine": 1477,
+      "paragraph": "",
+      "rawSha256": "531f5a67d6c194885982e5a1607f005863f511f7578b0b7e2fb4a6f4b450e945",
+      "section": "supp",
+      "spanCharacters": 343,
+      "spanSha256": "f66c891f24dea95cdc2416dc07bb62a1dfe4a066b458a7f1805e7a97737a895d",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250523039.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-bcc5e518f8d04cd130f6cf26": {
+      "adoptedAnchorCandidates": 17,
+      "adoptedExact32CharAnchors": 17,
+      "firstLine": 438,
+      "heading": "第二十四条",
+      "indent": 0,
+      "lastLine": 438,
+      "paragraph": "2",
+      "rawSha256": "485cdce46bc56fe2f9f9919fd066a2f553873fa622672ef90fef1f912e1b196c",
+      "section": "supp",
+      "spanCharacters": 289,
+      "spanSha256": "09214843a65dacc2dbe51796c3660ff8d63fa94eefa9943aad7514eb52ffd353",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240621060.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-bcde42ac6edc27607db420c5": {
+      "adoptedAnchorCandidates": 16,
+      "adoptedExact32CharAnchors": 15,
+      "firstLine": 1460,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 1460,
+      "paragraph": "1",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 272,
+      "spanSha256": "6c0f8fa0e01c2102033e0c10bf63f1d7842e9ce5a19636f100cbf3323c2a8c79",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-bf81230e6e841a591e382699": {
+      "adoptedAnchorCandidates": 13,
+      "adoptedExact32CharAnchors": 13,
+      "firstLine": 27,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 27,
+      "paragraph": "6",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 230,
+      "spanSha256": "acd044b2029614cfa757926470ed97058e0a8e88a2c5e270f96b885808ab6bdc",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-c189d20aada54c8ae2f387dc": {
+      "clauseSha256": "3b996a468e2acd5c419998b2f7b9e239990440ff8c944b3be87cd97ac1adf37f",
+      "exactDistinct24CharAnchors": 2,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 104538,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20250516_000000000000000",
+        "history": {
+          "bytes": 4609,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027",
+          "sha256": "44d2881aafd358c41c6401269b9af6b5b3476ccef3627df34586f065c39183aa",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027"
+        },
+        "promulgationDate": "2024-05-17",
+        "revisionId": "506AC0000000027_20250516_000000000000000",
+        "sha256": "74d3afd828232134056657bbcda1085555e99eec142e8a5462b84a31ae269398",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20250516_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-c2105e599103636398be98dc": {
+      "adoptedAnchorCandidates": 3,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 103,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 104,
+      "paragraph": "",
+      "rawSha256": "047620195329b5df73a04a5fad727b2daaf4666ed4fbc2924834071e1158007e",
+      "section": "supp",
+      "spanCharacters": 75,
+      "spanSha256": "0f7e44a30b997a08a92d02e3e54f2720030f0d820c3bb3aa7d485376858b8086",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523041.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-c39ba7cc5c67ca5e797d3f79": {
+      "adoptedAnchorCandidates": 22,
+      "adoptedExact32CharAnchors": 20,
+      "firstLine": 111,
+      "heading": "第三条",
+      "indent": 0,
+      "lastLine": 112,
+      "paragraph": "3",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 368,
+      "spanSha256": "75003fcb0f0930c6f22ad54b032026a01555146f909138f3f97a911c66e14014",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-c4c2a21b4a5d33a0cc667778": {
+      "adoptedAnchorCandidates": 457,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 10,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 314,
+      "paragraph": "",
+      "rawSha256": "bea9e5b8979ead62f3f14b6ee55b5da2bbf4815e4874a712719ab727d28a12a9",
+      "section": "main",
+      "spanCharacters": 7548,
+      "spanSha256": "4a11eefe0fce020792c5bf4a39c6a041c6d71f03367f71a88d2259630db0f030",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250331008.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-c5bfce045ce335e4acfb30eb": {
+      "adoptedAnchorCandidates": 528,
+      "adoptedExact32CharAnchors": 33,
+      "firstLine": 9,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 91,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "main",
+      "spanCharacters": 8478,
+      "spanSha256": "098e4522b47663fa14f391174bd44e3e37cf872fcdca4712307b27b59786c4e3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-cb52cc4029288348bcb35de3": {
+      "adoptedAnchorCandidates": 6,
+      "adoptedExact32CharAnchors": 6,
+      "firstLine": 25,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 25,
+      "paragraph": "4",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 125,
+      "spanSha256": "09f2ebbe20e6da30c4d81b6b62fcf3a0af862f482e20063e01b51b7b20711cd0",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-ccc2446bd9f896462d023c65": {
+      "adoptedAnchorCandidates": 8,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 152,
+      "heading": "第十六条",
+      "indent": 0,
+      "lastLine": 152,
+      "paragraph": "3",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 148,
+      "spanSha256": "b953b495c82eb0a0701b041fde64ee12bd2839cea8515fd4bf9a010ffbbc2fd7",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-cf4969ea8d03b8d018162d2a": {
+      "clauseSha256": "1291dd377b4e8668bb626a1adcbae3be3fb14c7b238dcd275f6572af2b804690",
+      "exactDistinct24CharAnchors": 7,
+      "fullClauseMatched": false,
+      "revision": {
+        "bytes": 236974,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000067_20261211_000000000000000",
+        "history": {
+          "bytes": 4431,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000067",
+          "sha256": "64ec3956a0697802228eabf766c23b20eedf7da5fc7fc8f3bf663ac265224542",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000067"
+        },
+        "promulgationDate": "2025-06-13",
+        "revisionId": "507AC0000000067_20261211_000000000000000",
+        "sha256": "9353082c0f93a74b99608fa74e1b5aa8866a4f399f9f803d58073bd9d79e23b4",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/507AC0000000067_20261211_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250613067.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-d1a2384d2cf8e99d93010d86": {
+      "adoptedAnchorCandidates": 18,
+      "adoptedExact32CharAnchors": 18,
+      "firstLine": 11829,
+      "heading": "第八十一条",
+      "indent": 0,
+      "lastLine": 11831,
+      "paragraph": "",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "supp",
+      "spanCharacters": 304,
+      "spanSha256": "e8a3d1f46364db36b13640ddc9ff5a8fb884c2a38245ae34a6f32c6ea9e215e3",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-d2b78cb91454f64d60d9a873": {
+      "adoptedAnchorCandidates": 376,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 10,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 86,
+      "paragraph": "",
+      "rawSha256": "d6990433f10f9b49bb9eb597a8b48ae437eb22ac0fb5272b13a18802cf367b2f",
+      "section": "main",
+      "spanCharacters": 6074,
+      "spanSha256": "3c40332dbefa3315609cb064532bc7630b80d6ea63b98e09710c0ddb71f2d24c",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250620074.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-d5169e04908819e074e12210": {
+      "adoptedAnchorCandidates": 15,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 101,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 105,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 267,
+      "spanSha256": "02e553ce001b3344f29dbff80cd583b7ddc84055f0ca92941ff4305cd68fa760",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-d57fbd818db27a394c3cd804": {
+      "adoptedAnchorCandidates": 9,
+      "adoptedExact32CharAnchors": 7,
+      "firstLine": 894,
+      "heading": "第三条の二",
+      "indent": 0,
+      "lastLine": 895,
+      "paragraph": "2",
+      "rawSha256": "d6990433f10f9b49bb9eb597a8b48ae437eb22ac0fb5272b13a18802cf367b2f",
+      "section": "supp",
+      "spanCharacters": 164,
+      "spanSha256": "107a974959f698c9c5eaa33100619303eca2aab3b564122267e83a33aef125a6",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250620074.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-d74b59be264ad8c23051d751": {
+      "adoptedAnchorCandidates": 19,
+      "adoptedExact32CharAnchors": 17,
+      "firstLine": 11581,
+      "heading": "第三十七条の二",
+      "indent": 0,
+      "lastLine": 11582,
+      "paragraph": "3",
+      "rawSha256": "8f8477f3816b80808097b6fe30d2b44a38659032f62ccb222b01e5ec6968218a",
+      "section": "supp",
+      "spanCharacters": 328,
+      "spanSha256": "8c59f757244e2ec80a4b7807396b26eed1c384e5da5e21d0b53f592e971bf1b0",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21720250331013.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-da7c544d1fa6462e5b0510ae": {
+      "adoptedAnchorCandidates": 7,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 140,
+      "heading": "第十一条",
+      "indent": 0,
+      "lastLine": 141,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 131,
+      "spanSha256": "4900f71bc8b48bb6a839b938ed77216ccfdbcd2bfd42648cd40447404247d988",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-e07c1a99a81ac9af2b2119af": {
+      "adoptedAnchorCandidates": 528,
+      "adoptedExact32CharAnchors": 33,
+      "firstLine": 9,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 91,
+      "paragraph": "",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "main",
+      "spanCharacters": 8478,
+      "spanSha256": "098e4522b47663fa14f391174bd44e3e37cf872fcdca4712307b27b59786c4e3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-e1d387b6ece03b1e6914f2c5": {
+      "adoptedAnchorCandidates": 25,
+      "adoptedExact32CharAnchors": 25,
+      "firstLine": 110,
+      "heading": "第三条",
+      "indent": 0,
+      "lastLine": 110,
+      "paragraph": "2",
+      "rawSha256": "d82e5dcf1cffaec543c53b8398c926bc7dd80e4d5fd15009620d516ad3f49bcd",
+      "section": "supp",
+      "spanCharacters": 416,
+      "spanSha256": "3fc5839dcad51ae15eed08d5dbafbe4507b05f1ca3841ef809e102b57febace8",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240626064.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-e904f7583ddb26220c9fb40b": {
+      "adoptedAnchorCandidates": 38,
+      "adoptedExact32CharAnchors": 36,
+      "firstLine": 50,
+      "heading": "第二条",
+      "indent": 0,
+      "lastLine": 62,
+      "paragraph": "12",
+      "rawSha256": "4b7347b10ce6dd61b18ebd97faa8475120b6f46362efd3627fcda0e6d6d35625",
+      "section": "supp",
+      "spanCharacters": 633,
+      "spanSha256": "147223bad83abb7e24a6d9d2d5b20de29eb7ced649068fa3401984022c6ff577",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251205081.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-e91e9b0eefd4e9f0ffc73c4f": {
+      "clauseSha256": "987f05161a0bbdef425de55d9f44d29930f50c598e452d078f91931f261caeb7",
+      "exactDistinct24CharAnchors": 4,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-ea1b3e2420e96668a4a880aa": {
+      "clauseSha256": "9e13dc2f89b7ea0173c141cd61bf5f22fa229eec45e13e69b4cf03bbcaff3956",
+      "exactDistinct24CharAnchors": 4,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 8399,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20240517_000000000000000",
+        "history": {
+          "bytes": 4609,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027",
+          "sha256": "44d2881aafd358c41c6401269b9af6b5b3476ccef3627df34586f065c39183aa",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000027"
+        },
+        "promulgationDate": "2024-05-17",
+        "revisionId": "506AC0000000027_20240517_000000000000000",
+        "sha256": "d03ad32889a19557c25c6d89d1b9559c4c581d6945ab54ec7130f8dfb6aa3d0c",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000027_20240517_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240517027.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-ea435a1fa01a437dcb30f593": {
+      "adoptedAnchorCandidates": 12,
+      "adoptedExact32CharAnchors": 12,
+      "firstLine": 288,
+      "heading": "第十七条",
+      "indent": 0,
+      "lastLine": 289,
+      "paragraph": "",
+      "rawSha256": "3bd7d98fa710516bc988e09218215ffc573c5fcdb2c77f5606f3491fb8f85bc3",
+      "section": "supp",
+      "spanCharacters": 216,
+      "spanSha256": "d0cc18c49a120bdc572cc7bf318ab9c8b4d97c05c0d6dc7023d41e6aad972a73",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240524033.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-eac0e563d4b72ac2d626cf0f": {
+      "adoptedAnchorCandidates": 441,
+      "adoptedExact32CharAnchors": 8,
+      "firstLine": 10,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 92,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "main",
+      "spanCharacters": 7089,
+      "spanSha256": "7a2a803b761676d8ea04af37c5c317e43c6e593291e16d78828ac1e75c5ff5e4",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-ec20cdce446f60292b61f936": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-f65fd2853d3b8869e84cb83f": {
+      "adoptedAnchorCandidates": 521,
+      "adoptedExact32CharAnchors": 1,
+      "firstLine": 1448,
+      "heading": "第一条",
+      "indent": 0,
+      "lastLine": 1459,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "supp",
+      "spanCharacters": 8378,
+      "spanSha256": "00cb09a4b3b274c15f30eeede245192e39fb1aa403e309fab4718ac7294d5268",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-f92699374389e2fc40551675": {
+      "clauseSha256": "718a3b75cc87cf4504dff642ab2768b737994a7d5a20d85320da73cb8ba34ec2",
+      "exactDistinct24CharAnchors": 8,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 18187,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000",
+        "history": {
+          "bytes": 1128,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068",
+          "sha256": "226ab90f8a13a60607576477ebab7fbfb419ec45c1a6ebafaadd1793435842b2",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/505AC1000000068"
+        },
+        "promulgationDate": "2023-06-23",
+        "revisionId": "505AC1000000068_20230623_000000000000000",
+        "sha256": "161c457d7d980d627f3fbded1c13e884c06d29ae3daab272af728ce840f59160",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/505AC1000000068_20230623_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230623068.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-f992d5e4656035e3f8374aaa": {
+      "adoptedAnchorCandidates": 861,
+      "adoptedExact32CharAnchors": 0,
+      "firstLine": 279,
+      "heading": "第六条",
+      "indent": 0,
+      "lastLine": 477,
+      "paragraph": "",
+      "rawSha256": "f6421ad9e8f246b644fd33962fccb4ca9bf2443d7b4d803c2dd1fb07d4959fb1",
+      "section": "main",
+      "spanCharacters": 13797,
+      "spanSha256": "f48fd64de5ebc0a2b2733fa6e463459198ffe77dfa4221c284f7a7f6c8df7bc1",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21920251212087.htm"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-fcf4b3848d3f6d0a71111648": {
+      "clauseSha256": "2a491dd9bb1fa5680c9f29dddfb0c9e6ba1e0a817a95b864679fb288fd43734c",
+      "exactDistinct24CharAnchors": 6,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 61348,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000",
+        "history": {
+          "bytes": 1113,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078",
+          "sha256": "b84dbdb9443aaa422f3436207193ba8c8601b26e0f6e93db863b010e5baf29d6",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078"
+        },
+        "promulgationDate": "2026-07-31",
+        "revisionId": "508AC1000000078_20261030_000000000000000",
+        "sha256": "17ddf6e217d5cc6bd44f96bb7d01e7ea76e99a3ee1f2ea21c7e61478af16a3ee",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    },
+    "https://ryonakajima421.github.io/lawlod/foundation/#doc-fff970cd482d0463b82e1680": {
+      "clauseSha256": "e8ea5c37807ad8039809856bb46c7fb38d08d2a93cee23c9cf5dc4a6dcfe43f0",
+      "exactDistinct24CharAnchors": 5,
+      "fullClauseMatched": true,
+      "revision": {
+        "bytes": 61348,
+        "finalURL": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000",
+        "history": {
+          "bytes": 1113,
+          "finalURL": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078",
+          "sha256": "b84dbdb9443aaa422f3436207193ba8c8601b26e0f6e93db863b010e5baf29d6",
+          "status": 200,
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508AC1000000078"
+        },
+        "promulgationDate": "2026-07-31",
+        "revisionId": "508AC1000000078_20261030_000000000000000",
+        "sha256": "17ddf6e217d5cc6bd44f96bb7d01e7ea76e99a3ee1f2ea21c7e61478af16a3ee",
+        "status": 200,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508AC1000000078_20261030_000000000000000"
+      },
+      "sourceURLs": [
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260731078.htm"
+      ],
+      "status": "document-position-cross-source-confirmed"
+    }
+  },
+  "scope": "文書位置、改正成分、条項同一性、参照を区別。候補を確定数に含めない。",
+  "sourceTriplets": 95,
+  "unresolvedPositions": []
+}

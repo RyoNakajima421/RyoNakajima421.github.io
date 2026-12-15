@@ -27,6 +27,10 @@
         <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessmentShape-sourceURL> ;
     sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#CurrentReasonAssessment> .
 
+<https://ryonakajima421.github.io/lawlod/foundation/#DeletedSuccessorShape> a sh:NodeShape ;
+    sh:sparql <https://ryonakajima421.github.io/lawlod/foundation/#DeletedSuccessorConstraint> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridge> .
+
 <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape> a sh:NodeShape ;
     sh:property <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-articleKey>,
         <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-changeURI>,
@@ -45,6 +49,10 @@
         <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-recordScope>,
         <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChangeShape-title> ;
     sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#SelectedChange> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#UnresolvedPredecessorShape> a sh:NodeShape ;
+    sh:sparql <https://ryonakajima421.github.io/lawlod/foundation/#UnresolvedPredecessorConstraint> ;
+    sh:targetClass <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridge> .
 
 <https://ryonakajima421.github.io/lawlod/foundation/#ArticleBridgeShape-amendingLawId> sh:maxCount 1 ;
     sh:minCount 1 ;
@@ -140,6 +148,9 @@
     sh:nodeKind sh:IRI ;
     sh:path <https://ryonakajima421.github.io/lawlod/foundation/#sourceURL> .
 
+<https://ryonakajima421.github.io/lawlod/foundation/#DeletedSuccessorConstraint> sh:message "Do not assert a false predecessor or successor." ;
+    sh:select "SELECT $this WHERE { $this <https://ryonakajima421.github.io/lawlod/foundation/#continuity_status> \"explicit-deletion-confirmed\" . { $this <https://ryonakajima421.github.io/lawlod/foundation/#after_article> ?x } UNION { $this <https://ryonakajima421.github.io/lawlod/foundation/#afterClauseSha256> ?x } }" .
+
 <https://ryonakajima421.github.io/lawlod/foundation/#ExamLegalReferenceShape-articleKey> sh:maxCount 1 ;
     sh:minCount 1 ;
     sh:nodeKind sh:Literal ;
@@ -187,4 +198,7 @@
     sh:minCount 1 ;
     sh:nodeKind sh:Literal ;
     sh:path <https://ryonakajima421.github.io/lawlod/foundation/#title> .
+
+<https://ryonakajima421.github.io/lawlod/foundation/#UnresolvedPredecessorConstraint> sh:message "Do not assert a false predecessor or successor." ;
+    sh:select "SELECT $this WHERE { $this <https://ryonakajima421.github.io/lawlod/foundation/#continuity_status> \"old-number-occupied-identity-unresolved\" . { $this <https://ryonakajima421.github.io/lawlod/foundation/#before_article> ?x } UNION { $this <https://ryonakajima421.github.io/lawlod/foundation/#beforeClauseSha256> ?x } }" .
 

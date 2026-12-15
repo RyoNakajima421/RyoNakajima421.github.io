@@ -1,6 +1,7 @@
 {
   "currentContinuityReceipts": "continuity-source-receipts.json",
-  "edition": "R6.11-public-projection-7-final-continuity",
+  "edition": "R6.11-public-projection-8-source-audit",
+  "expandedAudit": "expanded-source-audit.json",
   "external": {
     "access": {
       "https://drive.google.com/drive/folders/1avzj2A7O9o9sVF6FCYljgI1uu43klyqL?usp=sharing": {

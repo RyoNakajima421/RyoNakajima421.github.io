@@ -11,3 +11,5 @@ build.py/probe.py は旧 Foundation 版の再現用。現行の構築コード�
 作者本人の確認は未記録。独立査読は認定しない。受賞判例LODの利用可否と限定再利用の有無は external-continuity-results.json を参照。
 
 最終版の official-document-position-confirmed は衆議院公布法の文書内位置、又は採択修正・公布法の明示指示の確認。e-Gov版IDと被改正法の連続性の確認ではない。final-refinement.py が最終版構築コード。受賞判例RDFの819条2項への実参照を選択。
+
+第8版: expanded-source-audit.json に原本ハッシュの再照合・文書位置・被改正法成分の追加検査を保存。author-review.html は作者の実際の判断を端末内で記録する支援ページであり、公開版の本人確認済み件数は0のまま。source-audit.rq は95変更の確認範囲の一覧。

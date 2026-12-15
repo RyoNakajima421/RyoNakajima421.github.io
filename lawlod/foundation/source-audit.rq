@@ -1,0 +1,2 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+SELECT ?change ?direct ?positions ?references WHERE { ?a a f:SourceTripletAudit; f:changeURI ?change; f:strictComponentCount ?direct; f:documentPositionCount ?positions; f:referenceCount ?references } ORDER BY ?change
