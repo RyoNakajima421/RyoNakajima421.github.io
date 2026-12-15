@@ -24,7 +24,11 @@ for n in m["files"]:
     assert header>=0 and header<=match.start()<end,n
     p.write_text(pat.sub(r'\g<1>トップ\g<2>',s,count=1),encoding="utf-8")
     changed.add(n);nav_changed.add(n)
-assert {"index.html","explorer.html","cases.html","data.html","quality.html","judge/index.html","foundation/index.html","foundation/query.html","id/change/217-kaku-9-management/index.html"}<=nav_changed
+required={"index.html","explorer.html","data.html","quality.html","judge/index.html","foundation/index.html","foundation/query.html","about-ui.html","id/change/217-kaku-9-management/index.html"}
+assert required<=nav_changed,sorted(required-nav_changed)
+# The older cases page already has the desired label in its plain nav.
+case_nav=BeautifulSoup((OUT/"cases.html").read_bytes(),"html.parser").select_one("nav a")
+assert case_nav.get_text(strip=True)=="トップ" and case_nav["href"]=="index.html"
 p=OUT/"judge/index.html";s=p.read_text(encoding="utf-8")
 anchor='<section><h2>1. 一つの発言を、一つの理由にしない</h2>'
 assert s.count(anchor)==1 and 'id="first-time"' not in s

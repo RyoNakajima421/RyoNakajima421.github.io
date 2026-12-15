@@ -34,8 +34,9 @@ with sync_playwright() as pw:
         assert page.url==base+target,(name,page.url)
     for target in ("index.html","explorer.html","cases.html","data.html","quality.html","about-ui.html","foundation/index.html","foundation/query.html","judge/index.html","id/change/217-kaku-9-management/index.html"):
         page.goto(base+target)
-        expect(page.locator("header .brand")).to_have_text("トップ")
-        page.locator("header .brand").click()
+        home=page.locator("header .brand") if target!="cases.html" else page.locator("nav a").first
+        expect(home).to_have_text("トップ")
+        home.click()
         assert page.url==base+"index.html",(target,page.url)
     b.close()
 srv.shutdown();print("JUDGE_BROWSER_OK")
