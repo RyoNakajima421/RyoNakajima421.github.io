@@ -32,27 +32,51 @@ case_re=re.compile(r"(?:^|[/#])(?:[TJD])?0?90204(?:$|[_/#])")
 # Capture only IRI triples for this court document's unique resource ID;
 # no judgment prose, parties' names, or unrelated case records.
 hits=[];members=[];n=0
+# Prior full-file parse encountered a malformed unrelated passage. Parse
+# complete top-level resource blocks containing the exact target ID only,
+# with the member's original Turtle prefixes. Never silently repair RDF.
+target=re.compile(rb"(?<![0-9])(?:[TJD]0?90204|090204|90204)(?![0-9])")
 with zipfile.ZipFile(out/"case.zip") as z:
     assert sum(i.file_size for i in z.infolist())<2300000000
     for i in z.infolist():
         if not i.filename.lower().endswith((".ttl",".nt")):continue
-        members.append({"name":i.filename,"bytes":i.file_size})
-        if i.file_size==0:continue
-        count=0
+        m={"name":i.filename,"bytes":i.file_size,"targetBlocks":0,"parsedTargetBlocks":0,"failedTargetBlocks":0}
+        members.append(m)
+        prefixes=[];blocks=[];buf=[];size=0;hit=False
+        def consume():
+            nonlocal_placeholder=None
+            if not hit:return
+            m["targetBlocks"]+=1
+            raw=b"".join(prefixes+buf)
+            try:
+                parsed=list(parse(input=raw,format=RdfFormat.TURTLE if i.filename.lower().endswith(".ttl") else RdfFormat.N_TRIPLES,lenient=False))
+                m["parsedTargetBlocks"]+=1
+                for t in parsed:
+                    sv=t.subject.value if isinstance(t.subject,NamedNode) else ""
+                    ov=t.object.value if isinstance(t.object,NamedNode) else ""
+                    if case_re.search(sv) or case_re.search(ov):
+                        if isinstance(t.object,NamedNode):
+                            hits.append({"s":sv,"p":t.predicate.value,"o":ov,"member":i.filename})
+                        elif isinstance(t.object,Literal) and re.search(r"(?:date|number|caseNo|id|law|article)",t.predicate.value,re.I):
+                            val=t.object.value
+                            if len(val)<=100 and re.search(r"90204|7514|2021-02-17|819|８１９",val):
+                                hits.append({"s":sv,"p":t.predicate.value,"literal":val,"member":i.filename})
+            except Exception:
+                m["failedTargetBlocks"]+=1
         with z.open(i) as f:
-            for t in parse(input=f,format=RdfFormat.TURTLE if i.filename.lower().endswith(".ttl") else RdfFormat.N_TRIPLES,lenient=False):
-                count+=1
-                sv=t.subject.value if isinstance(t.subject,NamedNode) else ""
-                ov=t.object.value if isinstance(t.object,NamedNode) else ""
-                if case_re.search(sv) or case_re.search(ov):
-                    if isinstance(t.object,NamedNode):
-                        hits.append({"s":sv,"p":t.predicate.value,"o":ov,"member":i.filename})
-                    # Only official metadata date/number and URI-shaped law strings.
-                    elif isinstance(t.object,Literal) and re.search(r"(?:date|number|caseNo|id|law|article)",t.predicate.value,re.I):
-                        val=t.object.value
-                        if len(val)<=100 and re.search(r"90204|7514|2021-02-17|819|８１９",val):
-                            hits.append({"s":sv,"p":t.predicate.value,"literal":val,"member":i.filename})
-        n+=count;print("CASE_MEMBER",i.filename,count,flush=True)
-result={"sourceWork":"https://idea.linkdata.org/idea/idea1s4030i","version":"V1.1 (2024-12-12)","license":"https://creativecommons.org/licenses/by/4.0/","readme":r,"void":v,"archive":a,"members":members,"parsedTriples":n,"caseId":"90204","candidateIRIEdges":hits}
+            for line in f:
+                stripped=line.strip()
+                if stripped.lower().startswith((b"@prefix ",b"prefix ",b"@base ",b"base ")):
+                    prefixes.append(line);continue
+                if size<2000000:
+                    buf.append(line);size+=len(line)
+                if target.search(line):hit=True
+                if stripped.endswith(b".") or not stripped:
+                    if size<2000000:consume()
+                    elif hit:m["failedTargetBlocks"]+=1
+                    buf=[];size=0;hit=False
+            if buf:consume()
+        print("CASE_MEMBER",json.dumps(m),flush=True)
+result={"sourceWork":"https://idea.linkdata.org/idea/idea1s4030i","version":"V1.1 (2024-12-12)","license":"https://creativecommons.org/licenses/by/4.0/","readme":r,"void":v,"archive":a,"members":members,"scope":"Exact target-ID-containing blocks only; not whole-archive RDF conformance. Earlier strict full parse failed on unrelated malformed Turtle.","caseId":"90204","candidateIRIEdges":hits}
 (out/"receipt.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
 print("CASE_RESULT "+json.dumps(result,ensure_ascii=False),flush=True)
