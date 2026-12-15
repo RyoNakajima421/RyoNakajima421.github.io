@@ -124,7 +124,20 @@ def one(t,old,new):
     old,new=norm(old),norm(new);assert t.count(old)==1,(old,t.count(old))
     return t.replace(old,new,1)
 def sentence(t,start):
-    s=norm(start);assert t.count(s)==1,(start,t.count(s));a=t.index(s);return t[a:t.index("。",a)+1]
+    s=norm(start);assert t.count(s)==1,(start,t.count(s));a=t.index(s)
+    # NFKC turns full-width parentheses into ASCII. Skip punctuation
+    # inside nested definitions or quoted wording; terminate only at a
+    # top-level Japanese full stop.
+    pairs={"(":")","「":"」","『":"』","[":"]","【":"】"}
+    stack=[]
+    for i in range(a,len(t)):
+        ch=t[i]
+        if ch in pairs:stack.append(pairs[ch])
+        elif stack and ch==stack[-1]:stack.pop()
+        elif ch=="。" and not stack:return t[a:i+1]
+    raise AssertionError("no top-level full stop")
+assert sentence(norm("第三十三条本文（定義をいう。以下同じ。）の残り。次項。"),"第三十三条本文")==norm("第三十三条本文（定義をいう。以下同じ。）の残り。")
+assert sentence(norm("政府は、（甲（乙。））に対し「丙。」と述べる。次項。"),"政府は、")==norm("政府は、（甲（乙。））に対し「丙。」と述べる。")
 lc={};hc={}
 def load(rid,l):
     if (rid,l) not in lc:lc[rid,l]=law(rid,l)
@@ -187,10 +200,10 @@ assert len(proofs)==3
 # Additional historical observations: use the actual source wording and the
 # appropriate staged versions. Failures stay visible, not promoted.
 def attempt(fn,z):
-    original=dict(z)
+    original=dict(z);proof_count=len(proofs)
     try:fn(z)
     except Exception as e:
-        z.clear();z.update(original)
+        z.clear();z.update(original);del proofs[proof_count:]
         failures.append({"bridgeURI":z["bridgeURI"],"changeId":z["changeId"],"article":z["article"],"paragraph":z["paragraph"],"reason":str(e)[:250]})
 def medical(z):
     cid=z["changeId"];art=z["article"];par=z["paragraph"]

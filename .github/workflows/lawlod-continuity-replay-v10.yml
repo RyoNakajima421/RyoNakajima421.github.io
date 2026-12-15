@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/lawlod-continuity-replay-v10.yml'
+      - 'tools/lawlod_continuity/continuity_replay_v10.py'
 permissions:
   contents: read
 concurrency:
