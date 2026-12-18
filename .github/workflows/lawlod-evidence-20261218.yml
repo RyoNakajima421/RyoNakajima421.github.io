@@ -1,0 +1,88 @@
+name: LawLOD public evidence supplement 2026-12-18
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lawlod-evidence-20261218.yml'
+      - 'tools/lawlod_evidence_20261218/**'
+permissions:
+  contents: read
+concurrency:
+  group: lawlod-user-pages
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: ${{ github.repository == 'RyoNakajima421/RyoNakajima421.github.io' && github.event.repository.private == false && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.install.outputs.commit }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+      - run: python3 -m pip install rdflib==7.5.0 lxml==6.0.2 playwright==1.56.0
+      - name: Verify original published archive, assemble release, and replay
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          cp .nojekyll index.html "$RUNNER_TEMP/site/"
+          python3 -B tools/lawlod_evidence_20261218/release.py build "$RUNNER_TEMP/site/lawlod"
+          python3 -B "$RUNNER_TEMP/site/lawlod/verify_release.py"
+          python3 -B "$RUNNER_TEMP/site/lawlod/evidence/replay.py"
+      - name: Verify navigation, mobile layout, individual source rows and 9 SPARQL presets
+        run: |
+          python3 -m playwright install --with-deps chromium
+          python3 -B tools/lawlod_evidence_20261218/release.py check "$RUNNER_TEMP/site/lawlod"
+      - name: Install checked release, preserving existing data and submission record
+        id: install
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          cp -a "$RUNNER_TEMP/site/lawlod/." lawlod/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- lawlod
+          git commit -m 'Publish LawLOD evidence analysis, sources and inquiry lesson'
+          release_commit=$(git rev-parse HEAD)
+          python3 - "$release_commit" <<'PY'
+          import hashlib, json, sys
+          from pathlib import Path
+          root=Path('lawlod')
+          m=json.loads((root/'publication-manifest.json').read_bytes())
+          sha=lambda n:hashlib.sha256((root/n).read_bytes()).hexdigest()
+          record={'edition':m['edition'],'commit':sys.argv[1],'manifestSha256':sha('publication-manifest.json'),'zipSha256':sha('LawLOD_PUBLIC.zip'),'files':len(m['files']),'baseEdition':m['evidenceSupplement']['baseEdition'],'validation':'release integrity, CSV/RDF, evidence replay, responsive navigation and SPARQL passed before publication','previousSubmissionRecordPreserved':True}
+          Path('lawlod-review/release-evidence-2026-12-18.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git add -- lawlod-review/release-evidence-2026-12-18.json
+          git commit -m 'Record validated release and hashes'
+          git push origin HEAD:main
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    needs: stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ needs.stage.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment
+      - name: Verify anonymous public release
+        run: python3 -B tools/lawlod_evidence_20261218/release.py live lawlod
