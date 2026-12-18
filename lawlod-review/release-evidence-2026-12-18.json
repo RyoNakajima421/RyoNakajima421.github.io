@@ -1,0 +1,10 @@
+{
+  "edition": "R6.11-public-projection-10-continuity-replay-judge-5-evidence-1",
+  "commit": "d555144d7f138073484f4d3259afdda0388f5d6a",
+  "manifestSha256": "f5c38f372ac539df51133022bb6507d669425c027fb85076e1ecfe756177ea59",
+  "zipSha256": "beb2318f687801700a946fa3ca5da0b59c38df7922ff831d20290e44c9931fe9",
+  "files": 24881,
+  "baseEdition": "R6.11-public-projection-10-continuity-replay-judge-5",
+  "validation": "release integrity, CSV/RDF, evidence replay, responsive navigation and SPARQL passed before publication",
+  "previousSubmissionRecordPreserved": true
+}
