@@ -1,0 +1,12 @@
+PREFIX f: <https://ryonakajima421.github.io/lawlod/foundation/#>
+PREFIX t: <urn:lawlod:local:topic:>
+SELECT DISTINCT ?item ?tf ?page ?key ?revision ?title ?source WHERE {
+ ?candidate a t:TopicCandidate ; t:item ?item ; t:question ?tf ; t:page ?page ; t:articleKey ?key ; t:change ?c .
+ ?item <http://ds.rois.ac.jp/barexam/property/hasTFQuestion> ?tf .
+ ?tf <http://ds.rois.ac.jp/barexam/property/text> ?txt .
+ FILTER(CONTAINS(STR(?txt),"子の監護に要する費用の分担"))
+ ?b a f:ArticleBridge ; f:articleKey ?key ; f:changeURI ?c ;
+    f:mappingStatus "explicit-reference-and-versions-confirmed" ; f:revisionAfter ?revision .
+ ?c f:title ?title .
+ ?r a f:CurrentReasonAssessment ; f:changeURI ?c ; f:sourceURL ?source .
+} ORDER BY ?item

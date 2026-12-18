@@ -1,0 +1,68 @@
+{
+  "credit": "司法試験問題LOD（西野文人・佐藤健、2026-03-13版）CC BY 4.0。本追補独自の論点対応。原問題・正答を含まない。",
+  "examDigest": "f3d61c260d39c5fea9e52f9b74def29ec15a1fc01aca66b6b8c8b063e45d57aa",
+  "nt": "<urn:lawlod:local:topic:example2017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:lawlod:local:topic:TopicCandidate> .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:articleKey> \"129AC0000000089/766\" .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:basis> \"PDF and RDF wording; article key assigned in this study\" .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:change> <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1> .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:item> <http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32> .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:page> <https://www.moj.go.jp/content/001224569.pdf#page=17> .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:question> <http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_TFQuestion_3> .\n<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:scope> \"topic-only\" .\n<urn:lawlod:local:topic:example2022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:lawlod:local:topic:TopicCandidate> .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:articleKey> \"129AC0000000089/766\" .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:basis> \"PDF and RDF wording; article key assigned in this study\" .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:change> <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1> .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:item> <http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30> .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:page> <https://www.moj.go.jp/content/001371987.pdf#page=15> .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:question> <http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30_TFQuestion_4> .\n<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:scope> \"topic-only\" .\n",
+  "records": [
+    {
+      "change": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1",
+      "issueCount": 4,
+      "item": "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32",
+      "key": "129AC0000000089/766",
+      "option": "ウ",
+      "page": 17,
+      "pdf": "https://www.moj.go.jp/content/001224569.pdf",
+      "pdfSHA256": "a387c91acae6a18beb50be157d1c5d667a9e74fa22be69b1192e398d652cdc0d",
+      "statement": "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_stmt_3",
+      "tf": "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_TFQuestion_3",
+      "tfTextSha256": "475995eca385e2256ad002ad2534f764aa2cd975514660828d1ae85510e47859"
+    },
+    {
+      "change": "https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1",
+      "issueCount": 4,
+      "item": "http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30",
+      "key": "129AC0000000089/766",
+      "option": "エ",
+      "page": 15,
+      "pdf": "https://www.moj.go.jp/content/001371987.pdf",
+      "pdfSHA256": "fb840b64eda4056130f985cc3a3bb7dcadfeb2497fe16564d50878636521bed8",
+      "statement": "http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30_stmt_4",
+      "tf": "http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30_TFQuestion_4",
+      "tfTextSha256": "3e850dab61e93ab464724b45179b9311bc628ec821a4a57977a82b73a589441e"
+    }
+  ],
+  "results": [
+    [
+      "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32",
+      "http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_TFQuestion_3",
+      "https://www.moj.go.jp/content/001224569.pdf#page=17",
+      "129AC0000000089/766",
+      "129AC0000000089_20260401_506AC0000000033",
+      "子の監護について父母への啓発を行う",
+      "https://kokkai.ndl.go.jp/simple/txt/121305254X02120240416/17"
+    ],
+    [
+      "http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30",
+      "http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30_TFQuestion_4",
+      "https://www.moj.go.jp/content/001371987.pdf#page=15",
+      "129AC0000000089/766",
+      "129AC0000000089_20260401_506AC0000000033",
+      "子の監護について父母への啓発を行う",
+      "https://kokkai.ndl.go.jp/simple/txt/121305254X02120240416/17"
+    ]
+  ],
+  "revisions": [
+    {
+      "paragraphSha256": "642ccca8ac8a4fbaa45875a737e464edc5cf5e318baa5d55ac2bd37c033a9c1d",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20251001_505AC0000000053",
+      "version": "129AC0000000089_20251001_505AC0000000053"
+    },
+    {
+      "paragraphSha256": "dc99b224af472df8e9698c4841d2e67253ae50f61063f45da7298cd43edbbf1a",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20260401_506AC0000000033",
+      "version": "129AC0000000089_20260401_506AC0000000033"
+    }
+  ],
+  "scope": "topic-only; no test-date identity or answer claim; NOT a direct exam-to-article edge",
+  "source": "https://idea.linkdata.org/idea/idea1s4574i",
+  "triples": 94840
+}

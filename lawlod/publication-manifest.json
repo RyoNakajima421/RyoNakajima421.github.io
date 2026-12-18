@@ -22,7 +22,7 @@
     "sources": 401
   },
   "dataEdition": "R6.11-public-projection-10-continuity-replay",
-  "edition": "R6.11-public-projection-10-continuity-replay-judge-5",
+  "edition": "R6.11-public-projection-10-continuity-replay-judge-5-evidence-1",
   "editorialRevision": {
     "authorMotivationConfirmedInConversation": true,
     "changedPublicFiles": [
@@ -32,6 +32,143 @@
     "independentHumanReview": false,
     "postMarchPolicy": "best-effort fixed release and identifier preservation; no fixed update cadence",
     "sourceDataUnchanged": true
+  },
+  "evidenceSupplement": {
+    "added": [
+      "evidence/decisions.csv",
+      "evidence/evidence.css",
+      "evidence/index.html",
+      "evidence/join766.json",
+      "evidence/links.csv",
+      "evidence/live.rq",
+      "evidence/omit.csv",
+      "evidence/replay.py",
+      "evidence/reuse.md",
+      "evidence/reverse.csv",
+      "evidence/speech-hashes.json",
+      "evidence/study.json",
+      "evidence/worksheet.html",
+      "foundation/topic766.nt",
+      "foundation/topic766.rq",
+      "reuse-study/lesson-original.html"
+    ],
+    "baseEdition": "R6.11-public-projection-10-continuity-replay-judge-5",
+    "baseZipSha256": "74a0b83332d7f9146c114f1c010e9227bd21c82a4a4b5b7af00d94d7571b682a",
+    "changed": [
+      "LICENSE-DATA.md",
+      "README.md",
+      "about-ui.html",
+      "cases.html",
+      "data.html",
+      "foundation/index.html",
+      "foundation/lookup.js",
+      "foundation/query.html",
+      "foundation/query.js",
+      "id/change/211-衆法-13-_h6-328d06b3ef7d61862195/index.html",
+      "id/change/211-衆法-13-_h6-3592726d655164fd7a57/index.html",
+      "id/change/211-衆法-13-_h6-59ef1991788524bb18db/index.html",
+      "id/change/211-衆法-13-_h6-7973d374b553c0efc5e5/index.html",
+      "id/change/211-衆法-13-_h6-860b0fb2093a1ff358b8/index.html",
+      "id/change/211-衆法-13-_h6-9b104d2e428968bc5e31/index.html",
+      "id/change/213-kaku-15-review/index.html",
+      "id/change/213-kaku-24-designation/index.html",
+      "id/change/213-kaku-24-diet-protection/index.html",
+      "id/change/213-kaku-24-pm-report/index.html",
+      "id/change/213-kaku-27-oversight/index.html",
+      "id/change/216-shu-6-date/index.html",
+      "id/change/216-shu-6-disclosure/index.html",
+      "id/change/216-shu-6-payment/index.html",
+      "id/change/217-kaku-1-basic-deduction/index.html",
+      "id/change/217-kaku-1-correction/index.html",
+      "id/change/217-kaku-1-funding-review/index.html",
+      "id/change/217-kaku-1-pension-withholding/index.html",
+      "id/change/217-kaku-1-tax-review/index.html",
+      "id/change/217-kaku-1-year-end/index.html",
+      "id/change/217-kaku-21-advice/index.html",
+      "id/change/217-kaku-21-beds/index.html",
+      "id/change/217-kaku-21-care/index.html",
+      "id/change/217-kaku-21-ehr/index.html",
+      "id/change/217-kaku-21-insurers/index.html",
+      "id/change/217-kaku-21-records/index.html",
+      "id/change/217-kaku-3-repayment-period/index.html",
+      "id/change/217-kaku-3-repayment/index.html",
+      "id/change/217-kaku-30-counsel-video/index.html",
+      "id/change/217-kaku-30-personal-information/index.html",
+      "id/change/217-kaku-30-secrecy/index.html",
+      "id/change/217-kaku-32-review-time/index.html",
+      "id/change/217-kaku-33-plan/index.html",
+      "id/change/217-kaku-33-purpose/index.html",
+      "id/change/217-kaku-34-condo-review/index.html",
+      "id/change/217-kaku-39-review-scope/index.html",
+      "id/change/217-kaku-39-review-time/index.html",
+      "id/change/217-kaku-4-authority/index.html",
+      "id/change/217-kaku-4-oversight/index.html",
+      "id/change/217-kaku-4-review/index.html",
+      "id/change/217-kaku-48-start-date/index.html",
+      "id/change/217-kaku-50-deterrence/index.html",
+      "id/change/217-kaku-50-freelance/index.html",
+      "id/change/217-kaku-59-pension-adjustment/index.html",
+      "id/change/217-kaku-59-pension-mitigation/index.html",
+      "id/change/217-kaku-9-class-size/index.html",
+      "id/change/217-kaku-9-management/index.html",
+      "id/change/217-kaku-9-start/index.html",
+      "id/change/217-kaku-9-work-survey/index.html",
+      "id/change/217-kaku-9-working-hours/index.html",
+      "id/change/219-kaku-12-medical-review/index.html",
+      "id/change/_a-213-kaku-47-promulgation/index.html",
+      "id/change/_a-213-shu-13-promulgation/index.html",
+      "id/change/_a-216-shu-6-staged-repeal/index.html",
+      "id/change/_a-221-kaku-41-property-rules/index.html",
+      "id/change/_a2-213-kaku-24-promulgation/index.html",
+      "id/change/_a2-217-kaku-30-staged-start/index.html",
+      "id/change/_f-218-shu-1-importer-eligibility/index.html",
+      "id/change/_f-218-shu-1-relief-interaction/index.html",
+      "id/change/added-213-衆法-13-1/index.html",
+      "id/change/added-213-衆法-13-2/index.html",
+      "id/change/added-213-衆法-13-3/index.html",
+      "id/change/added-213-衆法-13-4/index.html",
+      "id/change/added-213-衆法-13-5/index.html",
+      "id/change/added-213-衆法-13-6/index.html",
+      "id/change/added-213-衆法-13-7/index.html",
+      "id/change/added-213-衆法-13-8/index.html",
+      "id/change/added-213-衆法-13-9/index.html",
+      "id/change/added-213-閣法-26-1/index.html",
+      "id/change/added-213-閣法-31-1/index.html",
+      "id/change/added-213-閣法-34-1/index.html",
+      "id/change/added-213-閣法-47-1/index.html",
+      "id/change/added-213-閣法-47-2/index.html",
+      "id/change/added-213-閣法-47-3/index.html",
+      "id/change/added-213-閣法-47-4/index.html",
+      "id/change/added-213-閣法-59-1/index.html",
+      "id/change/added-213-閣法-59-2/index.html",
+      "id/change/added-213-閣法-59-3/index.html",
+      "id/change/added-213-閣法-59-4/index.html",
+      "id/change/added-213-閣法-59-5/index.html",
+      "id/change/added-213-閣法-59-6/index.html",
+      "id/change/added-218-衆法-1-1/index.html",
+      "id/change/added-218-衆法-1-2/index.html",
+      "id/change/added-218-衆法-1-3/index.html",
+      "id/change/added-218-衆法-1-4/index.html",
+      "id/change/added-218-衆法-1-5/index.html",
+      "id/change/added-221-衆法-27-1/index.html",
+      "id/change/added-221-衆法-27-2/index.html",
+      "id/change/added-221-衆法-27-3/index.html",
+      "id/change/added-221-衆法-27-4/index.html",
+      "id/change/added-221-衆法-27-5/index.html",
+      "id/change/added-221-閣法-30-1/index.html",
+      "id/change/added-221-閣法-41-1/index.html",
+      "id/change/added-221-閣法-61-1/index.html",
+      "id/change/added-221-閣法-61-2/index.html",
+      "index.html",
+      "judge/index.html",
+      "quality.html",
+      "reuse-study/index.html",
+      "reuse-study/lesson.html"
+    ],
+    "independentHumanReview": false,
+    "note": "Source-level presentation and reproducible supplementary analysis; fixed datasets, original URIs and original metrics retained.",
+    "sourceDataUnchanged": true,
+    "topicCandidateTriples": 16
   },
   "extensionCounts": {
     "componentSourceCandidateRows": 26,
@@ -58,20 +195,20 @@
       "sha256": "48a6819fb4463483db8c6098334fedb031420d81c6df4b13fd9f0353a7f4fc78"
     },
     "LICENSE-DATA.md": {
-      "bytes": 2148,
-      "sha256": "c56aac01b77016f927fb899bef3216b31548bd338e49012401bad448b1657e91"
+      "bytes": 2429,
+      "sha256": "f0794a84a76291d4cf6c835388afb8ce93b5f1f125168f1943a1563ad8c95cf1"
     },
     "README.md": {
-      "bytes": 2147,
-      "sha256": "2fe92d19eda3d9d354ed56e5a6c3f4bd3cf6d0951a7cb58607c898a04c7dabc1"
+      "bytes": 2764,
+      "sha256": "39d519579e17970dcf254657dad5b9802b91eb4b58b4638396314def03fc08f3"
     },
     "UPDATE_GUIDE.md": {
       "bytes": 4842,
       "sha256": "263d61a2d2233d03c0bc7bde3df7184022d25a8163f3b5c900ba1952807d4006"
     },
     "about-ui.html": {
-      "bytes": 3904,
-      "sha256": "4d6493c795c6cb77f58a525c829f4079034dd8fc9b8f5183b76b38b8136fbca2"
+      "bytes": 4166,
+      "sha256": "51660b650a7b06a3ea5c61aea147f9421ea4215c32a66c1dd5229b4df2255478"
     },
     "api/v1/catalog.json": {
       "bytes": 7227,
@@ -86,8 +223,8 @@
       "sha256": "642e1c12c33c64703bd362bc0f5d6ff8c64ee97ea9307c24432b821cccc93bc8"
     },
     "cases.html": {
-      "bytes": 5345,
-      "sha256": "52be0ed5dde415a371dda3e0caeb065871381bd6f440a7e38ed4400678e4bb26"
+      "bytes": 5607,
+      "sha256": "79ce4896076f0baff254fb4c0cb0029cb552862e4dfcec614e5b010aa068008d"
     },
     "changes.csv": {
       "bytes": 22557,
@@ -102,8 +239,60 @@
       "sha256": "36d6fbb598f2a8ecf345ba61d470d2a058b0804f9395cb5a49e6364848143b45"
     },
     "data.html": {
-      "bytes": 6052,
-      "sha256": "d3326b81eea7978118b595bc3b1ad4099f49731574570c3d4e9b9b1ad9ec43b2"
+      "bytes": 6915,
+      "sha256": "6917d28fe6a5151760e381f9746d5f9eb8af448bbef97278336f1990711ebc5f"
+    },
+    "evidence/decisions.csv": {
+      "bytes": 2032,
+      "sha256": "735d48048293bfe933debb262dac031b1a02b859923d2a3c97e25593576c8199"
+    },
+    "evidence/evidence.css": {
+      "bytes": 3067,
+      "sha256": "77fa5b84db8cde114dc1ca323455ed2ab3620336c67964598b90ab2951b47677"
+    },
+    "evidence/index.html": {
+      "bytes": 114688,
+      "sha256": "68322e7fbf247d54956c2679199f24eeae4e408cd6479909c4c6d770a6bbff02"
+    },
+    "evidence/join766.json": {
+      "bytes": 5269,
+      "sha256": "98f68117380b1f078890b5b3b7ce73615b99627379eee789e378434b37430f13"
+    },
+    "evidence/links.csv": {
+      "bytes": 77154,
+      "sha256": "ae5725b3716eec6f4ac49be50d5e3a37eee3d32a723f823336763ab70041ffa4"
+    },
+    "evidence/live.rq": {
+      "bytes": 745,
+      "sha256": "67de13801e74539617aef980dd3bdbf216bbdafcea66586dfb3d6e3136812f94"
+    },
+    "evidence/omit.csv": {
+      "bytes": 1073,
+      "sha256": "93a5e0ff49654d7ce39b7f96addf4352a71d3bda619d2125132de98d7dbfee85"
+    },
+    "evidence/replay.py": {
+      "bytes": 2709,
+      "sha256": "6adbcaf65982747a1a150e4b204cf1b05524ce6586a2b6720b6404c8e6912f80"
+    },
+    "evidence/reuse.md": {
+      "bytes": 4116,
+      "sha256": "69d4cc215cb222900800e399425b7581fa3b82a60e5dedda4badb4b270f8fd80"
+    },
+    "evidence/reverse.csv": {
+      "bytes": 4966,
+      "sha256": "531fd5a2925a48a384e9e3c1ea31bd1c2e5e4795b9d1d05b848c939707fb2b8a"
+    },
+    "evidence/speech-hashes.json": {
+      "bytes": 17761,
+      "sha256": "d0acbee455f61e53f90747b3a1783c462cf921e0db5d53532f6ed0157edb1fa0"
+    },
+    "evidence/study.json": {
+      "bytes": 1163,
+      "sha256": "67dc59e4e4f2651bc63b18494ae0a069295b360fcf73703b658be01d8615f479"
+    },
+    "evidence/worksheet.html": {
+      "bytes": 2920,
+      "sha256": "ea5fe8804d68387364c5b800a332ebc3af991d3cd8755797c219e01c31737b4d"
     },
     "exam-links.csv": {
       "bytes": 459,
@@ -226,12 +415,12 @@
       "sha256": "b30064e4e564d4d3b69060997bb770995a4386dd90aa9bee1e819e3820ddeb90"
     },
     "foundation/index.html": {
-      "bytes": 12524,
-      "sha256": "5e2bf210107bc7d26169d18d149f4a3b4f76f3fdbe820afc7ca2ba20dfbd31b1"
+      "bytes": 12949,
+      "sha256": "f36ca8f009bcfaca43c3e29138086da742218e0ffefdf2a533a16a6aceeb4ef1"
     },
     "foundation/lookup.js": {
-      "bytes": 1700,
-      "sha256": "95ffcf64312d00107d2c13157c39abf090f6e35ce4a62aed5136e7cf35b65cdf"
+      "bytes": 2123,
+      "sha256": "1b6d5da7601abe21ce36613c1abb7917c54a2fc6f0a60ccf1897c23082389e8a"
     },
     "foundation/mixed-source.rq": {
       "bytes": 361,
@@ -250,12 +439,12 @@
       "sha256": "dbc37738f835255b382d9af8ed288a7d12e36b7be1c1169f3fdb0877ce67234f"
     },
     "foundation/query.html": {
-      "bytes": 2333,
-      "sha256": "6dc8a79ebd3bf48fc99874b5475d58e218a9a3f288bb227d27d84f0e43ed5961"
+      "bytes": 2802,
+      "sha256": "d5a9384f5252edb2be0fca90d9012a6b2f72da20938f607cbcc1d21394ebe4ad"
     },
     "foundation/query.js": {
-      "bytes": 2250,
-      "sha256": "e224e8742c4f91e459aa2b500df1fafcf1ea5193bb712c4134e4eab422f44eaf"
+      "bytes": 2774,
+      "sha256": "1ca94f402e237846731a9e09872733b5f5227176f1cbe68ce029cb25f05c3bdd"
     },
     "foundation/readable-changes-current.csv": {
       "bytes": 97691,
@@ -292,6 +481,14 @@
     "foundation/source-scope.rq": {
       "bytes": 262,
       "sha256": "6c0feff769d669127db1d7ea9a2989f69000a56d07892d694eefb6190886cc1f"
+    },
+    "foundation/topic766.nt": {
+      "bytes": 1976,
+      "sha256": "d2e84e601f80550a4706a0a5dfc84018b10a31404d4238dba2cb8bab68bd1667"
+    },
+    "foundation/topic766.rq": {
+      "bytes": 550,
+      "sha256": "c1c8b7479dbd3421f0cc12a22f8dedd4dcc1d3b9265f1d1e698576014ff07aeb"
     },
     "foundation/unknown.rq": {
       "bytes": 360,
@@ -4486,8 +4683,8 @@
       "sha256": "b9271e32df69cb54f5b994d081661c65dc5116326eb2a91362d173662969debd"
     },
     "id/change/211-衆法-13-_h6-328d06b3ef7d61862195/index.html": {
-      "bytes": 18555,
-      "sha256": "54fbe81803ecf1f61790231c90cf83d4452be449841205b2dac2e0a9601de8a3"
+      "bytes": 21498,
+      "sha256": "d9bb482a606aa03c2ca6c6427f2509327ca4e8ee68ee80b430c254a49230528e"
     },
     "id/change/211-衆法-13-_h6-3592726d655164fd7a57/data.jsonld": {
       "bytes": 7935,
@@ -4498,8 +4695,8 @@
       "sha256": "222ad06fadc2c14fd1eaa49847ebcfba7c801380781153cc973a5ce5546ec666"
     },
     "id/change/211-衆法-13-_h6-3592726d655164fd7a57/index.html": {
-      "bytes": 21442,
-      "sha256": "05702080236ad8a6bbaf53cd1d9d13fc51e948bf269783e7a6a5caf08d8f45ee"
+      "bytes": 24987,
+      "sha256": "78a7f85c2717c49eb84d5fd44a3addf11dac3dc44186265424a0f38c1a5de805"
     },
     "id/change/211-衆法-13-_h6-59ef1991788524bb18db/data.jsonld": {
       "bytes": 5890,
@@ -4510,8 +4707,8 @@
       "sha256": "05afa1e10a595a94fa62cc476480fd570d9fde0a4ecfeca1841c488042071e12"
     },
     "id/change/211-衆法-13-_h6-59ef1991788524bb18db/index.html": {
-      "bytes": 15944,
-      "sha256": "f21ef673f404eab6c56c06320d3e740c01f9b444e8c86018fb659e03b4dc9dc1"
+      "bytes": 18398,
+      "sha256": "7b839c378bb688a2e9e964a550985c6becd0a7eb565b6ddf0da770075e3deb52"
     },
     "id/change/211-衆法-13-_h6-7973d374b553c0efc5e5/data.jsonld": {
       "bytes": 7697,
@@ -4522,8 +4719,8 @@
       "sha256": "d7d77bfe3df33c664826f4bbaae00d2761d646ef9c3c0efe02031028989ac3fe"
     },
     "id/change/211-衆法-13-_h6-7973d374b553c0efc5e5/index.html": {
-      "bytes": 22043,
-      "sha256": "a3f2cad627fa73987240fac6e505e6ebeca2c7831c8aa64e908d67608f47bed0"
+      "bytes": 26031,
+      "sha256": "793df84832f322be602c0494368366e5eddd6c7d4b08ab0d3245fc57faec98fe"
     },
     "id/change/211-衆法-13-_h6-860b0fb2093a1ff358b8/data.jsonld": {
       "bytes": 6988,
@@ -4534,8 +4731,8 @@
       "sha256": "4253f09101d2b876f9fe2dce65d9824165d67b417ad8034825891cda0c8a371c"
     },
     "id/change/211-衆法-13-_h6-860b0fb2093a1ff358b8/index.html": {
-      "bytes": 20641,
-      "sha256": "ddd77df800604c970d334dd4f54576e848aeb2a479ee7b521546194f8ab43cfa"
+      "bytes": 24676,
+      "sha256": "4884f5f94701c7d897cf916e00b6e6b1c3b9b39b1783b3d63753b6b29d99dcb1"
     },
     "id/change/211-衆法-13-_h6-9b104d2e428968bc5e31/data.jsonld": {
       "bytes": 6156,
@@ -4546,8 +4743,8 @@
       "sha256": "a09cc34db73798c0481b81551e292f17f5bc20017548234ad084f60c506f8fc5"
     },
     "id/change/211-衆法-13-_h6-9b104d2e428968bc5e31/index.html": {
-      "bytes": 16668,
-      "sha256": "5b119fb7d8b7cc398b536122e6c9d4f4c12363ac5037b805766ff3937aef1ec5"
+      "bytes": 19306,
+      "sha256": "5cea0c0784054a4bb891af21fcaec46273e9c654ada0463e788da9e2230766d0"
     },
     "id/change/213-kaku-15-review/data.jsonld": {
       "bytes": 5875,
@@ -4558,8 +4755,8 @@
       "sha256": "450fd78d04bba24117cddf0d4454fe2664b8e74b10a0d52b767c81103afcaf2d"
     },
     "id/change/213-kaku-15-review/index.html": {
-      "bytes": 15458,
-      "sha256": "b1c50dabadf30962d3af8375033c2ef8b6cc52b842fd09d78ed58f470cc59305"
+      "bytes": 18119,
+      "sha256": "dd0ac1764385c465d9c40858ae7f71448c72fce66d5266dc0f1ccdf543258f9e"
     },
     "id/change/213-kaku-24-designation/data.jsonld": {
       "bytes": 6086,
@@ -4570,8 +4767,8 @@
       "sha256": "e52942f71d0ff39a67b074684ae055a59c5e8c313e78a802c1ad283bbe736088"
     },
     "id/change/213-kaku-24-designation/index.html": {
-      "bytes": 16330,
-      "sha256": "7f703e2a5b20b35eefdc0c7b3459ba0167fa87d8b595f674b62e178c9cad5ecf"
+      "bytes": 18920,
+      "sha256": "5989a970fa3a6fe08ae05552988a05b3d306ffc533678f16d2c86e9cd8f54d09"
     },
     "id/change/213-kaku-24-diet-protection/data.jsonld": {
       "bytes": 6314,
@@ -4582,8 +4779,8 @@
       "sha256": "1bf118d0432576ddfd0f93dc7ca6a441281df73bef950c55fe08748c370d2782"
     },
     "id/change/213-kaku-24-diet-protection/index.html": {
-      "bytes": 16874,
-      "sha256": "155369880b17390f66717b774b0865f235a9068f213ed439a2aec386fb82a662"
+      "bytes": 19560,
+      "sha256": "1b950a92a365771b30226c9123a57962cf1c3360e7549517c8d246344bcdfc19"
     },
     "id/change/213-kaku-24-pm-report/data.jsonld": {
       "bytes": 6016,
@@ -4594,8 +4791,8 @@
       "sha256": "65f92dc8ea8346e799ad411bb21819c087b026d9d9b4d824579a89dba28607d3"
     },
     "id/change/213-kaku-24-pm-report/index.html": {
-      "bytes": 16285,
-      "sha256": "24e4996d1654ef633b8e3b414fadfe2bf6e1743977e80bc19a7c8107fb930a71"
+      "bytes": 19001,
+      "sha256": "32c40af53ca8cae13649b15d7f782614aa2616cc3506fcd7676f127126846b18"
     },
     "id/change/213-kaku-27-oversight/data.jsonld": {
       "bytes": 6027,
@@ -4606,8 +4803,8 @@
       "sha256": "761091c09a607a35e895b9cbfcafe0f391f4558f6459123ac62fdb9ebb7cae7e"
     },
     "id/change/213-kaku-27-oversight/index.html": {
-      "bytes": 16115,
-      "sha256": "72be49a54da0429039dd821ad186ff3f876d14d2238e0690d920b7d0bc6193e8"
+      "bytes": 18639,
+      "sha256": "bef4887a558eb8f1a67051fc3ce1484e84fdeb4dde2fec6602d9354991519aed"
     },
     "id/change/216-shu-6-date/data.jsonld": {
       "bytes": 6457,
@@ -4618,8 +4815,8 @@
       "sha256": "527621f675263fb0ab610df44ee23a59110ccb680aa9612d96124f55aef9720f"
     },
     "id/change/216-shu-6-date/index.html": {
-      "bytes": 16865,
-      "sha256": "2c5e3e8d7663fc811c94fb63d418e021e1b8b5ca7a07c8943653c31e9d1e3407"
+      "bytes": 19463,
+      "sha256": "babe349ddf0ff79a700fb64a61d35afa00c26feeeb05e2389368575e26fa2be4"
     },
     "id/change/216-shu-6-disclosure/data.jsonld": {
       "bytes": 6447,
@@ -4630,8 +4827,8 @@
       "sha256": "1d9dea572ff05628b73a74d81ea9c7d8431c62b4ee1b5714ce4306bcc8b1015f"
     },
     "id/change/216-shu-6-disclosure/index.html": {
-      "bytes": 18113,
-      "sha256": "db5defd90e2b9b921e5bbec1428d6b5e6bc26275543b947e6f35e01f72e00d3e"
+      "bytes": 21828,
+      "sha256": "9cc0ad1ef19b26fa59ccfc003a3243657d1658e966a4af1481b574b991a2a6c7"
     },
     "id/change/216-shu-6-payment/data.jsonld": {
       "bytes": 6405,
@@ -4642,8 +4839,8 @@
       "sha256": "c652a113e0491a45b66f34ccb26bb1f825cbc91ce8e8f75b4375398639a304b6"
     },
     "id/change/216-shu-6-payment/index.html": {
-      "bytes": 17993,
-      "sha256": "0529ae261029c11d7854efb7dcaf50db4eeba3f46493af88a59e31da8150f3f9"
+      "bytes": 21809,
+      "sha256": "bdd0f8a12de6262bbacb099a1a9c12c61271d1362da82b278d2b463e0719248f"
     },
     "id/change/217-kaku-1-basic-deduction/data.jsonld": {
       "bytes": 7466,
@@ -4654,8 +4851,8 @@
       "sha256": "e0d63d3703820e7519e7feb3b82c85bac20cffcfc73407b679414c74c5049ee7"
     },
     "id/change/217-kaku-1-basic-deduction/index.html": {
-      "bytes": 22850,
-      "sha256": "26692112107930d3095ebe9e847e55491691362448da681dbe33d6a9599499db"
+      "bytes": 29036,
+      "sha256": "b3cae457371dbcd8c487d031807a0299dcc34e666af41451063dac5207c05f9f"
     },
     "id/change/217-kaku-1-correction/data.jsonld": {
       "bytes": 6241,
@@ -4666,8 +4863,8 @@
       "sha256": "835c4558c550f721d05960ea032b2a220924740ffe69c49822b16389c2c40365"
     },
     "id/change/217-kaku-1-correction/index.html": {
-      "bytes": 16772,
-      "sha256": "09be4c78768c348830b231c6e2c5202c57182862294ea6a0797e0ba098a4add4"
+      "bytes": 19440,
+      "sha256": "e1cd3dbae2da4ed916cb4b498ac9f95e283f9a15badb41ef99c86c74e053ef85"
     },
     "id/change/217-kaku-1-funding-review/data.jsonld": {
       "bytes": 6989,
@@ -4678,8 +4875,8 @@
       "sha256": "fa72252402e40986a76bc1122ecff0fc3ff829ff9d615c1452c135a258a5eaad"
     },
     "id/change/217-kaku-1-funding-review/index.html": {
-      "bytes": 21401,
-      "sha256": "e0cbbab879df7ee7de8b80c2473996bd1feccca309eef7a4b97f726132bec0e4"
+      "bytes": 26789,
+      "sha256": "d418a82c437c5009700efcd1c10be6a78242007b6e9e97a3802a50d23352cdf1"
     },
     "id/change/217-kaku-1-pension-withholding/data.jsonld": {
       "bytes": 6644,
@@ -4690,8 +4887,8 @@
       "sha256": "16e3e8abc760e9a600d01e0b4f9fd67c45b58b7530ae33ae0404f5b4c228acd4"
     },
     "id/change/217-kaku-1-pension-withholding/index.html": {
-      "bytes": 18841,
-      "sha256": "f8f03daa2e7bcba90587089961d4be0b02ed8aa8200d2912df1ab14148357f72"
+      "bytes": 22764,
+      "sha256": "e5b8eefa6426d262d8fd5fd5cc23e130aabf9927541cb43b4b815f1ab33a5188"
     },
     "id/change/217-kaku-1-tax-review/data.jsonld": {
       "bytes": 7341,
@@ -4702,8 +4899,8 @@
       "sha256": "997bae8b3a257c3d4c542d6b14ba3fda7dc6948bb69aa4ddaf75db75926be9c9"
     },
     "id/change/217-kaku-1-tax-review/index.html": {
-      "bytes": 23284,
-      "sha256": "cee9962dfde35d128e09c10b5d7d60878c0574c0341ab73aa6f54101b6af077f"
+      "bytes": 29875,
+      "sha256": "fc637a4e89e9cd8f59be88172cbe73ecd3a73d641fbc32a08d0fe8f83e20710a"
     },
     "id/change/217-kaku-1-year-end/data.jsonld": {
       "bytes": 6662,
@@ -4714,8 +4911,8 @@
       "sha256": "22412d125eb15e97e53977d908d60f1f7f5c2e2ee148f24a61cece9a082c4e92"
     },
     "id/change/217-kaku-1-year-end/index.html": {
-      "bytes": 18672,
-      "sha256": "69cb9630647969f935ad617da5c2392b66514791f76cf1574e491645cf036663"
+      "bytes": 22207,
+      "sha256": "293660f5c64715341d464c6648edda6bbdf8905bda0ccdf4060f7ecb78b2e27f"
     },
     "id/change/217-kaku-21-advice/data.jsonld": {
       "bytes": 5423,
@@ -4726,8 +4923,8 @@
       "sha256": "512f486ea5f22318159ab8724a300a74e18f46cc649117b7a3166e242b2d8e3c"
     },
     "id/change/217-kaku-21-advice/index.html": {
-      "bytes": 14071,
-      "sha256": "5a003b8a06a71ab879f2bc4ba3474c9edbc968f35ca3ee853f5270011b5ea95d"
+      "bytes": 15754,
+      "sha256": "88f8ca7d71d2115e2d2b04712deb7a597297f74d557f7729043b105b2ec476b8"
     },
     "id/change/217-kaku-21-beds/data.jsonld": {
       "bytes": 6052,
@@ -4738,8 +4935,8 @@
       "sha256": "41a3e596279660f896468b55f4f71db63f35d50507b98122b6c1f9b1e4f1a8d3"
     },
     "id/change/217-kaku-21-beds/index.html": {
-      "bytes": 15340,
-      "sha256": "a887d2cd947e29cf2cf93d66f3be68e7f5a2c68ca64552ff1ed2d4bcbb058b2e"
+      "bytes": 17000,
+      "sha256": "34d800fb2438dd76056b8fefa78cfb7a363916043f3e4536349802323a820340"
     },
     "id/change/217-kaku-21-care/data.jsonld": {
       "bytes": 5990,
@@ -4750,8 +4947,8 @@
       "sha256": "be797fd71dd07d872818e8a99a3edb67178e3de4c37cad6b5dc8b760c7486631"
     },
     "id/change/217-kaku-21-care/index.html": {
-      "bytes": 16471,
-      "sha256": "1ec52c1669787ba16da383861c3e43f154c6e8ef4d6d8c78b03cc5922b108ff6"
+      "bytes": 19312,
+      "sha256": "aba3cf8703f1f644948afba77816f3b8ebdc20e0514969aa4dd2d511ca6e4dab"
     },
     "id/change/217-kaku-21-ehr/data.jsonld": {
       "bytes": 7548,
@@ -4762,8 +4959,8 @@
       "sha256": "7f608eae74fd359060ebf7fe3cfb7a0df09b9e21a8ed2fe2b48052e57450e5cf"
     },
     "id/change/217-kaku-21-ehr/index.html": {
-      "bytes": 22913,
-      "sha256": "6f98d86963bc9acaf0d38b35722ea5f6cc4202f8b16246d82d76e2dc7111e796"
+      "bytes": 28745,
+      "sha256": "4fbe5a6f973684a26a7105a1ea80ac7144b4de4531fbca786e4f07c47cd238e5"
     },
     "id/change/217-kaku-21-insurers/data.jsonld": {
       "bytes": 5906,
@@ -4774,8 +4971,8 @@
       "sha256": "fa2ed4d2fbabf8b44f7571842420629cff3a8beca122ef17b87ca2fb00e2f633"
     },
     "id/change/217-kaku-21-insurers/index.html": {
-      "bytes": 16186,
-      "sha256": "e2ccdc1bcec46cb440361d216d69f5531cb8d672584f05d5988149b1180a74a3"
+      "bytes": 19184,
+      "sha256": "fc1fcc6c042113e0cd7551405aaadd7e5c31db519a585c8a272eefdbcf45a439"
     },
     "id/change/217-kaku-21-records/data.jsonld": {
       "bytes": 5463,
@@ -4786,8 +4983,8 @@
       "sha256": "bd0e3b2682eabd197fa18687a2bb1a77ae8ed8e646ee98e290ee1f86e7ddaa0c"
     },
     "id/change/217-kaku-21-records/index.html": {
-      "bytes": 14101,
-      "sha256": "4e66c08d68f623f3b8544c2ccf488e9e4d206aaff2f29f42ec6cab2ca8bfb034"
+      "bytes": 15719,
+      "sha256": "ab56640fd8be588d5efa6f1fd491f6d637ad40f799e7738fceda8f4209d0664b"
     },
     "id/change/217-kaku-3-repayment-period/data.jsonld": {
       "bytes": 7155,
@@ -4798,8 +4995,8 @@
       "sha256": "8c2408db3587a6bc7738c3943bd7d78be7706865b4c94b009a22a63d72adb1dd"
     },
     "id/change/217-kaku-3-repayment-period/index.html": {
-      "bytes": 18996,
-      "sha256": "150b42ff90bf6682110f9e3ad725429a05961bfd5d666459df806105e4fa1b4d"
+      "bytes": 22248,
+      "sha256": "fb04e743f495a4e23d857bc54f3b8aaf576e96e39dbab0151dae3a74571e664b"
     },
     "id/change/217-kaku-3-repayment/data.jsonld": {
       "bytes": 7072,
@@ -4810,8 +5007,8 @@
       "sha256": "797cd264926e3d107f108327e0515faa8de641e4833d7929e582a92f17d85f50"
     },
     "id/change/217-kaku-3-repayment/index.html": {
-      "bytes": 18714,
-      "sha256": "c75fbc87613170cb5e2317b7ef7263ddc755a4b25a5d3efe4ff06fd6bb3c601d"
+      "bytes": 21433,
+      "sha256": "0c274b64bcf3600c72b26bf72b6ddab8ef1ef4992fa9f33205740ec8607a4ae1"
     },
     "id/change/217-kaku-30-counsel-video/data.jsonld": {
       "bytes": 6223,
@@ -4822,8 +5019,8 @@
       "sha256": "f351e40361165485b5317480da094bb5d9cd3aa1115e60713181c27b0b07e4c1"
     },
     "id/change/217-kaku-30-counsel-video/index.html": {
-      "bytes": 16766,
-      "sha256": "b1f2424e0ad2e9c83b25bcbb4b9d098cbfafa24cb51bcd8037f568ecb69b2b52"
+      "bytes": 19631,
+      "sha256": "c1f83314209b4952387e382973ceea0475254f8f58c3f34516007525c62eab10"
     },
     "id/change/217-kaku-30-personal-information/data.jsonld": {
       "bytes": 6143,
@@ -4834,8 +5031,8 @@
       "sha256": "cb1c34d2095c27361562d23e381ff70704c514345682cff38040ce22c56e1c09"
     },
     "id/change/217-kaku-30-personal-information/index.html": {
-      "bytes": 17655,
-      "sha256": "503af1d16f8c9c42112ae0294aab142b2fe3cb4521f645f05f4718b7c17ce8fa"
+      "bytes": 21744,
+      "sha256": "e7b1d38ce0513a6e728f938af6f19e260f191c2246f85a7f5334dcb0e493153e"
     },
     "id/change/217-kaku-30-secrecy/data.jsonld": {
       "bytes": 5423,
@@ -4846,8 +5043,8 @@
       "sha256": "7dc72a5f5720502ae4b68a505ae43b3f7b83f93317979f560655fc8dcbd235d4"
     },
     "id/change/217-kaku-30-secrecy/index.html": {
-      "bytes": 13905,
-      "sha256": "d28b2df2c60c7c15fb43ea6bef6dc8ff553e9d48f443b0eeb7ab6cf90125c8b9"
+      "bytes": 15693,
+      "sha256": "1f5425f98c57161347495522a309e1e0e06bfb09dd99e656bcd55059c10fb7bf"
     },
     "id/change/217-kaku-32-review-time/data.jsonld": {
       "bytes": 6687,
@@ -4858,8 +5055,8 @@
       "sha256": "e0f864dc17a4f3a09715c772ed207a3479fdcef04edbc956a38835d92ef82dfd"
     },
     "id/change/217-kaku-32-review-time/index.html": {
-      "bytes": 19178,
-      "sha256": "2460cbe8ed1ee0920542ea6098acb93b740c4d3d79cd250e90c421b1fb399dfa"
+      "bytes": 23712,
+      "sha256": "887e02b6749eb1f2f229fe01179235c397011178d1f2e4e9e5801f82fb716895"
     },
     "id/change/217-kaku-33-plan/data.jsonld": {
       "bytes": 5201,
@@ -4870,8 +5067,8 @@
       "sha256": "513a0d6c8694bd9eef3aa0bdb9feb864f8af93e6aa13d7594f35f83e0be8603b"
     },
     "id/change/217-kaku-33-plan/index.html": {
-      "bytes": 13102,
-      "sha256": "cd00dfc08a5cc16f33a94399673314ec6647b5863447ed811143b3cede03a05d"
+      "bytes": 14857,
+      "sha256": "36299c20d87a17c05b83f173406b620c1f8833108bdb6af3ba913f80b57e9ebd"
     },
     "id/change/217-kaku-33-purpose/data.jsonld": {
       "bytes": 5138,
@@ -4882,8 +5079,8 @@
       "sha256": "fedbe59ad69595ed0a125a2ab9dada33b06245006abe1d9c91ec9f183bd9ff1d"
     },
     "id/change/217-kaku-33-purpose/index.html": {
-      "bytes": 12961,
-      "sha256": "40dbbc3fd8e474539f4c2438465a8b918621ab304e1875e7f5683735dd8d8c27"
+      "bytes": 14704,
+      "sha256": "943c3cea300968461169a21ba7254abbd28073929fc73fbfbf302afb07bf9978"
     },
     "id/change/217-kaku-34-condo-review/data.jsonld": {
       "bytes": 5597,
@@ -4894,8 +5091,8 @@
       "sha256": "6ec1778507d1dd7cc312f23e2ed053e242e1923e3440120ac710e95caa2b14a1"
     },
     "id/change/217-kaku-34-condo-review/index.html": {
-      "bytes": 13900,
-      "sha256": "2f46c5fa5a00958ad29a202ec83ecc208b77f3241328cddb2bc18ae98d8c00ad"
+      "bytes": 15705,
+      "sha256": "bcbd49aa3a7a36a6d2dc7350363dd0c95d07c62c25e7e2ba278bbc6b5d8ce2cf"
     },
     "id/change/217-kaku-39-review-scope/data.jsonld": {
       "bytes": 5851,
@@ -4906,8 +5103,8 @@
       "sha256": "5f96bd894b5a2389f75361570e7d46296f4bd2ae6b7f9ab5118dbc409f6ee6f2"
     },
     "id/change/217-kaku-39-review-scope/index.html": {
-      "bytes": 15498,
-      "sha256": "c8014db80e7478702625209881f0eb044d7f85ded283c5d6042558eea8e16333"
+      "bytes": 18307,
+      "sha256": "66dff2c668ac4f27c31c1a0e9afeb7836bb87ec936c8e4c494882bddaf90bea4"
     },
     "id/change/217-kaku-39-review-time/data.jsonld": {
       "bytes": 5772,
@@ -4918,8 +5115,8 @@
       "sha256": "80235b324f86575dc5a5eb152f43c76f98df0ab422116b0a10adbec750abd488"
     },
     "id/change/217-kaku-39-review-time/index.html": {
-      "bytes": 15138,
-      "sha256": "fc956e254bad58382c474aa2e5bfa70bb7f45872f7d9dcf5d5120c716c918613"
+      "bytes": 17725,
+      "sha256": "fbc65efbaa533839b0a25adb9c2984bd33adb3577950be8a78b1d91e6bff5d7f"
     },
     "id/change/217-kaku-4-authority/data.jsonld": {
       "bytes": 5255,
@@ -4930,8 +5127,8 @@
       "sha256": "e7049370509e14b54acff737168dc1458ff0f79e3da3d1dda606d27c9c4dc5c9"
     },
     "id/change/217-kaku-4-authority/index.html": {
-      "bytes": 13417,
-      "sha256": "2f08d8dc6f27e636ca5318d21a2eea977df1919c3b44d1ed2e5a0520dee6f193"
+      "bytes": 15281,
+      "sha256": "cb862094ebbc9a4c877bce37d73924cb81b242d3235afaeeed07a05d98534f64"
     },
     "id/change/217-kaku-4-oversight/data.jsonld": {
       "bytes": 5842,
@@ -4942,8 +5139,8 @@
       "sha256": "44e9e90ad9a4b9781d0bf1ebfa036131d5b4fd4f13322c5db4b75c2bd7b73d63"
     },
     "id/change/217-kaku-4-oversight/index.html": {
-      "bytes": 14492,
-      "sha256": "0d955f520b5a560bfe55f698d74d0c9c55bbfe79f8ff9b497403a3b381035763"
+      "bytes": 16251,
+      "sha256": "cc8cbbc66b29897581492ba99794eb527e807eb0dcc13e81fcc8be19c142f97a"
     },
     "id/change/217-kaku-4-review/data.jsonld": {
       "bytes": 5414,
@@ -4954,8 +5151,8 @@
       "sha256": "c060c7b03993d3168fc382bf03ab573581bf2638d08b06edfbe067e891dbcef9"
     },
     "id/change/217-kaku-4-review/index.html": {
-      "bytes": 13682,
-      "sha256": "e857a3a4cf2387b2f7409bf5a7ad6522256433f6ccb6d13308864c85975cab12"
+      "bytes": 15497,
+      "sha256": "88373a6d16fe3ae8b0b344dd201d2f7ac7784cdc04753654fddddde4873d141c"
     },
     "id/change/217-kaku-48-start-date/data.jsonld": {
       "bytes": 6157,
@@ -4966,8 +5163,8 @@
       "sha256": "1860cd78b0e9e4d91dd4e5f20bf7934d672c1e9363cf558c704711b5c7562948"
     },
     "id/change/217-kaku-48-start-date/index.html": {
-      "bytes": 17390,
-      "sha256": "a39166593774800ad2e4a882d6ad4cec406408c374ab25e1b739b9eb3f99859e"
+      "bytes": 20225,
+      "sha256": "1f8190a3d76ed304aa49a3caab3658a55b8b084aa8d4abc8d2eebffbb3d13517"
     },
     "id/change/217-kaku-50-deterrence/data.jsonld": {
       "bytes": 5288,
@@ -4978,8 +5175,8 @@
       "sha256": "e7f599c93c5d46935e7309fed31eb505c2600cb6672e8e95f49c9138827ddfee"
     },
     "id/change/217-kaku-50-deterrence/index.html": {
-      "bytes": 13146,
-      "sha256": "081cd1bafd7c1570569b83e868ff920a5842f37fa01990123dd1f340f24593b1"
+      "bytes": 14799,
+      "sha256": "5462162113b79532fee8f93c3bedef7d91f0203e36721e9fc90010c599ceaa58"
     },
     "id/change/217-kaku-50-freelance/data.jsonld": {
       "bytes": 5950,
@@ -4990,8 +5187,8 @@
       "sha256": "d6fa0a5a4b70e8164a3bca07ab7d7676002e48f9bae3fec0a34fec54712188d2"
     },
     "id/change/217-kaku-50-freelance/index.html": {
-      "bytes": 14285,
-      "sha256": "38b7474aa12bab84c3e2449ffb21f9ee42fafd2535338a02b331d841c1bd8caa"
+      "bytes": 16050,
+      "sha256": "927a91e6d6d012c44f8bb5f3205b5e104c7fea0e3d2276a126c879028da67f41"
     },
     "id/change/217-kaku-59-pension-adjustment/data.jsonld": {
       "bytes": 5842,
@@ -5002,8 +5199,8 @@
       "sha256": "a868371ea80331aff6cb5343dd5f406354e91f3aa9488c01b95c811f8bd340f6"
     },
     "id/change/217-kaku-59-pension-adjustment/index.html": {
-      "bytes": 14534,
-      "sha256": "805f07ac102f5b0cd47c1c8e32cc6a0fbdcb044f91895d6c4d66a19dd1215ed8"
+      "bytes": 16439,
+      "sha256": "0c003787de96f9e87841f754514cd33288b08678c151b04f99215c154b808058"
     },
     "id/change/217-kaku-59-pension-mitigation/data.jsonld": {
       "bytes": 5503,
@@ -5014,8 +5211,8 @@
       "sha256": "91494d52a319ba45c9ddbc81d0103fd4da53c1b6a61a65a0154fdafae2f2836b"
     },
     "id/change/217-kaku-59-pension-mitigation/index.html": {
-      "bytes": 13816,
-      "sha256": "cc1d49456cc4e0eb992f0f9a019f09a5dbea7693069da6a58806696aee1f8681"
+      "bytes": 15681,
+      "sha256": "c72be8c3cb5708a183588128b278a6dbcba3bfbfab2f34bbae3314bdb895ae7c"
     },
     "id/change/217-kaku-9-class-size/data.jsonld": {
       "bytes": 6126,
@@ -5026,8 +5223,8 @@
       "sha256": "c7172b8676886117480efb299e46bc6ca3a294a663df809fbfb1b20c084fcba3"
     },
     "id/change/217-kaku-9-class-size/index.html": {
-      "bytes": 17510,
-      "sha256": "5c4082bc5919e34d115f305138c8d395504a6ed16d96e8cf5d068cfda570f85a"
+      "bytes": 20235,
+      "sha256": "7599a7a8f566e266bff964e2f5ca514751c8ae0f957232360fa926743ee79397"
     },
     "id/change/217-kaku-9-management/data.jsonld": {
       "bytes": 5553,
@@ -5038,8 +5235,8 @@
       "sha256": "8f9f5a660137392dd80aa21b6cf180119eb3e7da96747f208e9fa85690805bfd"
     },
     "id/change/217-kaku-9-management/index.html": {
-      "bytes": 15271,
-      "sha256": "f91b3742951bea59ca03f06c428e6b313cb0e2003b40a2bc26798052188dd84c"
+      "bytes": 17459,
+      "sha256": "3cdcfab96bc723aadcc89070e974389a7dd9f85af689c861207114e0fd793968"
     },
     "id/change/217-kaku-9-start/data.jsonld": {
       "bytes": 5646,
@@ -5050,8 +5247,8 @@
       "sha256": "fcbf7ce72351439d953eca146097b9b2b4e44c9b36290642e9c31a938eece4bd"
     },
     "id/change/217-kaku-9-start/index.html": {
-      "bytes": 15323,
-      "sha256": "2fea9266da104e5a9d6d06f6704a5719230e250262b07810951a4bc28cf1c2cb"
+      "bytes": 17995,
+      "sha256": "b2bc0d88ac931a71b91d21a22aaf13ae7d15a7fa5c7b3a7558e360db7bcbc547"
     },
     "id/change/217-kaku-9-work-survey/data.jsonld": {
       "bytes": 6354,
@@ -5062,8 +5259,8 @@
       "sha256": "f1843fd9f75fab3b8388c49a230d4cc9649224c2fcee2648827ce6839a017224"
     },
     "id/change/217-kaku-9-work-survey/index.html": {
-      "bytes": 19238,
-      "sha256": "47c97a1e7d040b3a18d27ab81b0f9d655380a92b2fef2a7480b287f4747cdd38"
+      "bytes": 24037,
+      "sha256": "ca3f21e2056b3f46cdc8888f809fbc8469f7a12f6e2772b864cd802be492be7b"
     },
     "id/change/217-kaku-9-working-hours/data.jsonld": {
       "bytes": 6293,
@@ -5074,8 +5271,8 @@
       "sha256": "7aa804c4e5d5ee52c7071a6a45d19c7bda9a6df8d32af70c5a2bdb5ab7e77353"
     },
     "id/change/217-kaku-9-working-hours/index.html": {
-      "bytes": 17819,
-      "sha256": "620f39929d242706cec8608a62085f7d6bdf4bdc8bfb361656ee32a0b3a50c7f"
+      "bytes": 20526,
+      "sha256": "583c1e90244194a3d12624f03c05937f14a9f1e2dec3cefde5ed7e9a1e8844f2"
     },
     "id/change/219-kaku-12-medical-review/data.jsonld": {
       "bytes": 5809,
@@ -5086,8 +5283,8 @@
       "sha256": "1281f6923ccc34165505d7cc8b7920083e4c368249e55613b438f6e2668133e1"
     },
     "id/change/219-kaku-12-medical-review/index.html": {
-      "bytes": 14917,
-      "sha256": "26bc6341822c9945afc12c928f7225226f085902de87e0f48a12f644290fbd55"
+      "bytes": 16660,
+      "sha256": "8b1bceeae2b455f7b4cd683d90bfd2ee34b6a151962628827631951b9ecf2329"
     },
     "id/change/_a-213-kaku-47-promulgation/data.jsonld": {
       "bytes": 6589,
@@ -5098,8 +5295,8 @@
       "sha256": "4f1604a981069506789baa274b884df2a23997d0c62856a2102fff2ff9f7d780"
     },
     "id/change/_a-213-kaku-47-promulgation/index.html": {
-      "bytes": 18431,
-      "sha256": "e9ecfe4ea45649010497c77b8d5f73f63ef8812f5b4fda59684a130091324aec"
+      "bytes": 20957,
+      "sha256": "bd3b610c4eef748b5cf3a21707ba84ba3c69d054096b1167fc5c335dbcdaee0a"
     },
     "id/change/_a-213-shu-13-promulgation/data.jsonld": {
       "bytes": 5807,
@@ -5110,8 +5307,8 @@
       "sha256": "2f8b182fc87d78f6ffb44b4161bba3eb18b528439a48012ebbba1bac0db8f7c2"
     },
     "id/change/_a-213-shu-13-promulgation/index.html": {
-      "bytes": 15226,
-      "sha256": "b51c28cb7bcc67cdfa2633799835846d883dd784c0717b00f9bc1a153d386293"
+      "bytes": 16735,
+      "sha256": "280b4d98577f0e91fa94af289c8fa2a202db9f0c238142f2eb679114adf4401c"
     },
     "id/change/_a-216-shu-6-staged-repeal/data.jsonld": {
       "bytes": 6816,
@@ -5122,8 +5319,8 @@
       "sha256": "9d97380c0e39b2afec7609c71dde56e9783030819d54db8cc6cdd8956328692d"
     },
     "id/change/_a-216-shu-6-staged-repeal/index.html": {
-      "bytes": 17434,
-      "sha256": "38e19fa9cd065a6348c9ab105d9cc8c130f989757d4f2bf6382b27dd1bd5e249"
+      "bytes": 19982,
+      "sha256": "d486c2e356aa5d610640af86665e4b83f946e709a5062893701774d884bc1d86"
     },
     "id/change/_a-221-kaku-41-property-rules/data.jsonld": {
       "bytes": 6522,
@@ -5134,8 +5331,8 @@
       "sha256": "7f7a0b5921e63581b934e40f8f3fddd54abd84a4ed550eb2114ddec2057775d0"
     },
     "id/change/_a-221-kaku-41-property-rules/index.html": {
-      "bytes": 17030,
-      "sha256": "5987907ee69eea166cbe6459305564256d30af916198caf6996848c358835e6d"
+      "bytes": 19887,
+      "sha256": "2976a31cc34ff808453e6402566cb430c564ece6c3359245a5dfd3c848ae3bb3"
     },
     "id/change/_a2-213-kaku-24-promulgation/data.jsonld": {
       "bytes": 5439,
@@ -5146,8 +5343,8 @@
       "sha256": "19f33633ec9d1ef562e926e2bc6585fb43dd20b6bd0f9001e8f8a21810049de1"
     },
     "id/change/_a2-213-kaku-24-promulgation/index.html": {
-      "bytes": 12950,
-      "sha256": "babed2143e4422a8f3dec393f9766b6b6d4560df66a923e2c218c8a386df0bf5"
+      "bytes": 13436,
+      "sha256": "7766c3ac36759fc0e628996372dea656d932ab7ec65a69c4e23066594d5b469f"
     },
     "id/change/_a2-217-kaku-30-staged-start/data.jsonld": {
       "bytes": 5173,
@@ -5158,8 +5355,8 @@
       "sha256": "592b99967d419d22a031e15db5fe71f810102d4b8913a576f8181f871c5d9eaf"
     },
     "id/change/_a2-217-kaku-30-staged-start/index.html": {
-      "bytes": 12312,
-      "sha256": "6297b2ac5d8a7f42cca5d13c323324f96fe02dbc52b2bbcc50a09c85b54caad9"
+      "bytes": 12798,
+      "sha256": "9912bc1e19398888e9342845c54d654c0678bc85619a23c918f4eaf47fe6ed9a"
     },
     "id/change/_f-218-shu-1-importer-eligibility/data.jsonld": {
       "bytes": 5766,
@@ -5170,8 +5367,8 @@
       "sha256": "363e2325bc122916bed423d9ddd5cbcfd69331ab722220bc9ba9abb8d1df0d3d"
     },
     "id/change/_f-218-shu-1-importer-eligibility/index.html": {
-      "bytes": 14679,
-      "sha256": "b9beb1e9bd5a28e4327daff718ef59afe98632e1a3addaa9d12821989f085d5d"
+      "bytes": 16193,
+      "sha256": "d01c5b8e9f990f3f54467e343f100f3c362b3b3896734c88cc1a1b4bf3242a4e"
     },
     "id/change/_f-218-shu-1-relief-interaction/data.jsonld": {
       "bytes": 5843,
@@ -5182,8 +5379,8 @@
       "sha256": "ca75953272d778513440eb8f7de814443054b305565a081a61e3a5786bb7a6bc"
     },
     "id/change/_f-218-shu-1-relief-interaction/index.html": {
-      "bytes": 14819,
-      "sha256": "e707f86d3136dfbdeb790a0dc86bb9a2f78f757ae370434eda6d4dd6a2e755b8"
+      "bytes": 16315,
+      "sha256": "ad44ba7c668bcee56c5bc227511059a71b93dce800a0dc65568f7e481e6780c5"
     },
     "id/change/added-213-衆法-13-1/data.jsonld": {
       "bytes": 6408,
@@ -5194,8 +5391,8 @@
       "sha256": "9201d91c3afc5f932e7e79e068bef897465bde184f5f92b9e934cf692409fade"
     },
     "id/change/added-213-衆法-13-1/index.html": {
-      "bytes": 16576,
-      "sha256": "e298590179610d9b8fd9fdfe2acb580607b814158c07ef5ff61fa524ad3e74cc"
+      "bytes": 18196,
+      "sha256": "2d2072c7ac84d84ed9774897948d737d9760d4da0bf48903629a08471ec4b7b8"
     },
     "id/change/added-213-衆法-13-2/data.jsonld": {
       "bytes": 8183,
@@ -5206,8 +5403,8 @@
       "sha256": "0e9672643729cf8f9fd87635252553ca7d9ed463740024fa51867b867b39735b"
     },
     "id/change/added-213-衆法-13-2/index.html": {
-      "bytes": 24778,
-      "sha256": "a6ea29d39dcd9cb4d3685a9f225ea2bbf8c59ee93df2bbf7c721e5d01f08f9c4"
+      "bytes": 30315,
+      "sha256": "6d56f5587e871a441e63d86c53f328703d62c94fd798072c667353208d61bdc3"
     },
     "id/change/added-213-衆法-13-3/data.jsonld": {
       "bytes": 7190,
@@ -5218,8 +5415,8 @@
       "sha256": "12f9fef73d05c07cdb942d26c356e7aaac377b0e1b22ba41b9b94f141f544891"
     },
     "id/change/added-213-衆法-13-3/index.html": {
-      "bytes": 21800,
-      "sha256": "452588086dc35215d2c3b38f2baf0595a73d6b5446a59d50d40c4b726fd2c89a"
+      "bytes": 26613,
+      "sha256": "7168a133d0d596f8bf4bef353f556ac48629b42cfcd5ab79059e94cc70dc5cef"
     },
     "id/change/added-213-衆法-13-4/data.jsonld": {
       "bytes": 6651,
@@ -5230,8 +5427,8 @@
       "sha256": "ab45509ccef2c26da98ea583291e93d605d3f093f9806657a8c7fa1cd8ab56e2"
     },
     "id/change/added-213-衆法-13-4/index.html": {
-      "bytes": 19351,
-      "sha256": "b382bf96401852eba437b8dd355533a4880f799cbb8119f0ff8bb0feea6674ff"
+      "bytes": 22939,
+      "sha256": "650bee14bd4fdc6eddb0797c9684c2042aeab44776d7ec913ccd5e6816c25d42"
     },
     "id/change/added-213-衆法-13-5/data.jsonld": {
       "bytes": 9510,
@@ -5242,8 +5439,8 @@
       "sha256": "0c3a2fec5beb716e23bfc57786d72253b28d50ca11ff55b1c986fb96cdf0647a"
     },
     "id/change/added-213-衆法-13-5/index.html": {
-      "bytes": 34506,
-      "sha256": "2ab63b50252756d7de5671fdbdd6e6a28ea8a5863b96ca8cc44aad0ffd7947bb"
+      "bytes": 46123,
+      "sha256": "fe6eb3e66cb4fb03d6d6276d9d290e6c4549295b948ef23a18a5a4daf7fcb286"
     },
     "id/change/added-213-衆法-13-6/data.jsonld": {
       "bytes": 6177,
@@ -5254,8 +5451,8 @@
       "sha256": "c66705f10172a8f13d91952bc7fe3543cfcaca5ad5e5ed0f4d95cbb7d167bf5b"
     },
     "id/change/added-213-衆法-13-6/index.html": {
-      "bytes": 17185,
-      "sha256": "805bf18c796d2f16997662ec78c9a71fd234aaddf84a91ec7ccf3524e9652bf7"
+      "bytes": 19708,
+      "sha256": "bfd389821543ff2581eff6c7fe7b953172e118067a1a73a529b499d925c987c6"
     },
     "id/change/added-213-衆法-13-7/data.jsonld": {
       "bytes": 6417,
@@ -5266,8 +5463,8 @@
       "sha256": "a9b5b4428e2eeb6512d45a51d0e9ffd91b6fb95418f2b6f976e5342c5742d557"
     },
     "id/change/added-213-衆法-13-7/index.html": {
-      "bytes": 18797,
-      "sha256": "189557f12310547972bd7bfb1fe039c6fcd9c84e276321cca507d2a6b49a9efe"
+      "bytes": 22303,
+      "sha256": "d2a760dba63f7981c7da6a7568b7441900c71b7fe74eafb08799912882144013"
     },
     "id/change/added-213-衆法-13-8/data.jsonld": {
       "bytes": 7368,
@@ -5278,8 +5475,8 @@
       "sha256": "4b2fc336514b6a3d88ef799d2836020b80f0ef04ae1180f460afc38c5242c0af"
     },
     "id/change/added-213-衆法-13-8/index.html": {
-      "bytes": 23213,
-      "sha256": "aa0771ba743aa27215cf667ab47f3aed4d772be87d3c426378f77fc40555adcd"
+      "bytes": 28849,
+      "sha256": "980fd603c47b9638491aee338944cc34422fa14e2a93b280aadc4d484f1f6848"
     },
     "id/change/added-213-衆法-13-9/data.jsonld": {
       "bytes": 5894,
@@ -5290,8 +5487,8 @@
       "sha256": "b9e8f8ca6b93a138974995b636a54a195c3114f83a354929abb386fcbe4d4288"
     },
     "id/change/added-213-衆法-13-9/index.html": {
-      "bytes": 15408,
-      "sha256": "d21ea5e62003d2b8db7689411f76f5b52d5da2274f31f616f58d071da2bd863f"
+      "bytes": 16927,
+      "sha256": "088bae098e9f21f99a1ec77e56ba2df2810b0302270f4af35c015a760a025f99"
     },
     "id/change/added-213-閣法-26-1/data.jsonld": {
       "bytes": 6423,
@@ -5302,8 +5499,8 @@
       "sha256": "f63ccab89a342ea311f06745af20123a80e91c350a65d1dc88b9fe85df65b802"
     },
     "id/change/added-213-閣法-26-1/index.html": {
-      "bytes": 17734,
-      "sha256": "481a2300478eda5cc6769b1a3dd09e9a62a64701945cadb4b115cd3995bbe0c6"
+      "bytes": 21447,
+      "sha256": "79b5059328f1dbe6efb2252ca86e82d3ce4c97022b06b580cf6f989c3cd35c36"
     },
     "id/change/added-213-閣法-31-1/data.jsonld": {
       "bytes": 5883,
@@ -5314,8 +5511,8 @@
       "sha256": "fb91043071e27f8b01e25eb1db97545605c326e74af24facd2c53e39717faec1"
     },
     "id/change/added-213-閣法-31-1/index.html": {
-      "bytes": 15579,
-      "sha256": "a623d60f76b99c82459ac76fd19dc2c48f60e3cdca015f2c3e928f93923c682d"
+      "bytes": 18402,
+      "sha256": "aeeafa6509fa404acdf6d025e90a5f4734959a85514186edbce7c3a2e726f575"
     },
     "id/change/added-213-閣法-34-1/data.jsonld": {
       "bytes": 5592,
@@ -5326,8 +5523,8 @@
       "sha256": "083e6c663082c9c88a89f2aa2ed935ae149a83ef56d4877d222c10a7682c360b"
     },
     "id/change/added-213-閣法-34-1/index.html": {
-      "bytes": 13744,
-      "sha256": "1e66403210625ed140a77ec4a422caddb071a7be0e340855e1a2bb11502e88a7"
+      "bytes": 15478,
+      "sha256": "7a8eae332803ba7ddba17239074d98f5854dd6366482c7cc7962e7f2d2f09951"
     },
     "id/change/added-213-閣法-47-1/data.jsonld": {
       "bytes": 5661,
@@ -5338,8 +5535,8 @@
       "sha256": "58732cd8acfe055ad7da0fb7555035672d014bf330c3bec51f652d94b47c28a9"
     },
     "id/change/added-213-閣法-47-1/index.html": {
-      "bytes": 14304,
-      "sha256": "96f4a12ff2ea215dc6028f14cbbb9c46759a22e2312acd400ca3e60cca4cffd2"
+      "bytes": 15931,
+      "sha256": "743a0d5978a17e52930eb8b4f2bed784d78c5a29e91f05265e0a9364687accc1"
     },
     "id/change/added-213-閣法-47-2/data.jsonld": {
       "bytes": 5891,
@@ -5350,8 +5547,8 @@
       "sha256": "c2aa549640367d185ba5eb144474a90e9028414740c33637f66bd744fbdb517f"
     },
     "id/change/added-213-閣法-47-2/index.html": {
-      "bytes": 14756,
-      "sha256": "a51ca72bf3f86947fe08e9ea48f714f3ded26db5777cd81c979de2d7468840f3"
+      "bytes": 16386,
+      "sha256": "63b3662677f2e304ec8da0f262ba9260adc6c70d9d15f07ea5afcc5fa757c168"
     },
     "id/change/added-213-閣法-47-3/data.jsonld": {
       "bytes": 5619,
@@ -5362,8 +5559,8 @@
       "sha256": "ab12e845204a3bafae89c159f4831fcb349806f287380ea68ed14c5229416bab"
     },
     "id/change/added-213-閣法-47-3/index.html": {
-      "bytes": 14242,
-      "sha256": "06d4c67852443f92db4591228fb0c9077a88f52e1c62f2b75c99b59df34bb50f"
+      "bytes": 15894,
+      "sha256": "c58aaae4e2dd441b7db88f02ab92cbc6344a95f9abd15477de95ccda1136f18b"
     },
     "id/change/added-213-閣法-47-4/data.jsonld": {
       "bytes": 5981,
@@ -5374,8 +5571,8 @@
       "sha256": "372c244f652c63496fe5c759676310e71c8d84b33370e1d3e8ab2958c1e5bae1"
     },
     "id/change/added-213-閣法-47-4/index.html": {
-      "bytes": 16088,
-      "sha256": "f374346dd70a6c231fbd36e2742ecfb50b4aae57c99da0556abe1b92983104a8"
+      "bytes": 18671,
+      "sha256": "ea8b989e7232c56872f6de6f072bc760f70a4e7c95f9695618ab992aec30c1ec"
     },
     "id/change/added-213-閣法-59-1/data.jsonld": {
       "bytes": 5639,
@@ -5386,8 +5583,8 @@
       "sha256": "87487a2ac78b8e63cd3e5d9368a5e1cd35df4ecfc79efee1f9a642ccada0d380"
     },
     "id/change/added-213-閣法-59-1/index.html": {
-      "bytes": 14460,
-      "sha256": "1c33af439d25fcbaf30d9c785fbb37a50e97a98cdb530d2cd712e18d9d8b8df5"
+      "bytes": 16159,
+      "sha256": "065af941d213dfe90de15bfc5ba2a0daa2ab1eddf6ffa137e5848e23918326b4"
     },
     "id/change/added-213-閣法-59-2/data.jsonld": {
       "bytes": 6163,
@@ -5398,8 +5595,8 @@
       "sha256": "9dee60012426b8a779084d7e612a36afba1be7d8342b482a2a664d8588a1476b"
     },
     "id/change/added-213-閣法-59-2/index.html": {
-      "bytes": 16701,
-      "sha256": "a3add4bf89ed2750c06a5864426a161a1c0972c94e00af33979cdbb324a25fb0"
+      "bytes": 19453,
+      "sha256": "ff186e5047a49b98993d610bb3063423a375310d345619363e017cf98f6d607a"
     },
     "id/change/added-213-閣法-59-3/data.jsonld": {
       "bytes": 6055,
@@ -5410,8 +5607,8 @@
       "sha256": "40669fd4ab7881ac487bb50ad895f03b37ff36bf7bdbbc0536dcfcb75daf5608"
     },
     "id/change/added-213-閣法-59-3/index.html": {
-      "bytes": 16182,
-      "sha256": "665c8b5220247a68c1571f3247739d306347f8395c8725105c6ac13b1e03a502"
+      "bytes": 18646,
+      "sha256": "a55ce1a49208a40696567da62acc14eab2046b08702d830bdcd673122268f63b"
     },
     "id/change/added-213-閣法-59-4/data.jsonld": {
       "bytes": 7195,
@@ -5422,8 +5619,8 @@
       "sha256": "6440626d6362d8eedbe86e1827095bc4c23eb42e8fb78187cdf0f549b9146c1f"
     },
     "id/change/added-213-閣法-59-4/index.html": {
-      "bytes": 20813,
-      "sha256": "58947a08b027f240fadc45bbdabc202656c780df3fb20c804bdbdbb6c7ef8741"
+      "bytes": 24838,
+      "sha256": "02f5aeda55018ed3ca787afe99ca6dccf0f2e31c0f4e9039c46bb4b4ae36803b"
     },
     "id/change/added-213-閣法-59-5/data.jsonld": {
       "bytes": 5652,
@@ -5434,8 +5631,8 @@
       "sha256": "937290b13e7a86b96c6ef5cc80bfbf6f9ad24aadbe6f2d21c492d90f48cd9b1d"
     },
     "id/change/added-213-閣法-59-5/index.html": {
-      "bytes": 14396,
-      "sha256": "3d406c5031459db7fb31243f040fe6908b5e5f1ea86b061455a8fab597d1a5a2"
+      "bytes": 16005,
+      "sha256": "bbeb4789005bf2269f01b599afd3838ef59f3b617ee0510e8dc31db2be953978"
     },
     "id/change/added-213-閣法-59-6/data.jsonld": {
       "bytes": 6398,
@@ -5446,8 +5643,8 @@
       "sha256": "04e0bd55263e251ebfbcbfab1e02539786e97d5f053707da33e7756492f0b0da"
     },
     "id/change/added-213-閣法-59-6/index.html": {
-      "bytes": 16886,
-      "sha256": "b7e8ab2d6c9e66f22672237b5f0d122950d89bf7d89f122ab901618218906a5d"
+      "bytes": 19369,
+      "sha256": "50da0263252bf0192c18519fb8be4d2973df728604636ef9cae678b99de3854c"
     },
     "id/change/added-218-衆法-1-1/data.jsonld": {
       "bytes": 6469,
@@ -5458,8 +5655,8 @@
       "sha256": "cf5d6580f9e71836278522f2676b5da347881c774d3ae7a294575640486bc5cc"
     },
     "id/change/added-218-衆法-1-1/index.html": {
-      "bytes": 18635,
-      "sha256": "a6432fbbd6935322aeb2357db21688d62d190f9da2b26626e9f214f567dbc024"
+      "bytes": 21821,
+      "sha256": "7c664b7288001cf1e73ec082ed21291366708c529f2a56519d0a5cf6497f0b16"
     },
     "id/change/added-218-衆法-1-2/data.jsonld": {
       "bytes": 6984,
@@ -5470,8 +5667,8 @@
       "sha256": "f32e6f1654a2ae1289f2751348353dbdcceb33d1d1f88a060edbca990f874f41"
     },
     "id/change/added-218-衆法-1-2/index.html": {
-      "bytes": 18431,
-      "sha256": "1c311bf98011969a20e18fb479d4839cd7987c1a0fab63e26a12d65fafccd2b0"
+      "bytes": 21046,
+      "sha256": "fba7cd9d9dc3ace08162bb1beed90ac0190d2ff54b70ff131f2c6542cc8b0d0c"
     },
     "id/change/added-218-衆法-1-3/data.jsonld": {
       "bytes": 6699,
@@ -5482,8 +5679,8 @@
       "sha256": "f72192a174d37c73506f8092e3a08568aa102479b20d9291dcd0ff18bd5e3e73"
     },
     "id/change/added-218-衆法-1-3/index.html": {
-      "bytes": 18899,
-      "sha256": "e49884b9b9c640c321f85467e992799089c06bdadb1ebd79bf6432d9de7018e6"
+      "bytes": 22022,
+      "sha256": "ae607eade46982cb2d4fa506919a6d537ee0ce84110cb044190ae27832be8fec"
     },
     "id/change/added-218-衆法-1-4/data.jsonld": {
       "bytes": 6707,
@@ -5494,8 +5691,8 @@
       "sha256": "9f9a4996b2e0d23c5053b38d8842b372568227ba4036248bfb1b0a73b6301a09"
     },
     "id/change/added-218-衆法-1-4/index.html": {
-      "bytes": 19170,
-      "sha256": "7e33bef18896694fd27fbb6205bf6b936a4ba3d862b9808323101a1974920398"
+      "bytes": 23279,
+      "sha256": "bcadde251193ba30d347ebad56938f2fa37571888654e96430e32d7be038a28f"
     },
     "id/change/added-218-衆法-1-5/data.jsonld": {
       "bytes": 6948,
@@ -5506,8 +5703,8 @@
       "sha256": "dee76256a88add8674891c1e80fc028738f53d0199e816ab757ad6be44b6e76a"
     },
     "id/change/added-218-衆法-1-5/index.html": {
-      "bytes": 19878,
-      "sha256": "9587933a55d09a88a9ed77c777b06494ae0bd34cf90fa72b91e0a81304044370"
+      "bytes": 24095,
+      "sha256": "1c25be3c1b921a0fcd21878f81b522cd818b57daa40822cab412dd189a40f685"
     },
     "id/change/added-221-衆法-27-1/data.jsonld": {
       "bytes": 5526,
@@ -5518,8 +5715,8 @@
       "sha256": "3bf598aab59a035cec1a4d7fe1a5916f8d55d8f90abe9f8811cc82938f1ffda9"
     },
     "id/change/added-221-衆法-27-1/index.html": {
-      "bytes": 14116,
-      "sha256": "6b957c9c307ef2c47b79dd0643bb87a4a258d835145f15567f981266010da04b"
+      "bytes": 15789,
+      "sha256": "00dca8079e04730b9dd9b1ed3589af266d3b11515c9bd3c7bc8360f36d981d00"
     },
     "id/change/added-221-衆法-27-2/data.jsonld": {
       "bytes": 5523,
@@ -5530,8 +5727,8 @@
       "sha256": "79d5299f007b960f75f3225ce981380d3493045cdefbbf2abc99fa97d375ca7f"
     },
     "id/change/added-221-衆法-27-2/index.html": {
-      "bytes": 14196,
-      "sha256": "0970e2f0ab0be4e264285e0472e98f71d9fb721299b953cda1a5cda795a419d5"
+      "bytes": 15955,
+      "sha256": "8de62f8a03865e164fe7cd16a93779c4820c018fd74e40f00416ffd5d961521e"
     },
     "id/change/added-221-衆法-27-3/data.jsonld": {
       "bytes": 5523,
@@ -5542,8 +5739,8 @@
       "sha256": "51a4d84c77df9f1dadd744287b10b0d02846445d8c997f5da3c54b5226ac0951"
     },
     "id/change/added-221-衆法-27-3/index.html": {
-      "bytes": 14152,
-      "sha256": "cf4becc4ba6e8cbc40cdce57434d3fdb6f56ae76696f8fe66b8d3a5bad8d5862"
+      "bytes": 15867,
+      "sha256": "767fd22a84487803abf2929074aded51febb26d4b3b86a549b23eedc81fc62b9"
     },
     "id/change/added-221-衆法-27-4/data.jsonld": {
       "bytes": 5523,
@@ -5554,8 +5751,8 @@
       "sha256": "94317fbc6f83b3c286421bdcc2bc861965c89d1a6745f57fd670a96af993f39e"
     },
     "id/change/added-221-衆法-27-4/index.html": {
-      "bytes": 14140,
-      "sha256": "e20969084067da28d1dcfc3acfe07415a219940783c6a6b5b33ac647fe3c880f"
+      "bytes": 15843,
+      "sha256": "3a65408e671f38e706dd5a67aedb8461eeeb869bfce978507e9ace4b010749c5"
     },
     "id/change/added-221-衆法-27-5/data.jsonld": {
       "bytes": 5502,
@@ -5566,8 +5763,8 @@
       "sha256": "6140016216ae82befd5046e00c1f4767a4b037d67d29734f9def25e552f8edd6"
     },
     "id/change/added-221-衆法-27-5/index.html": {
-      "bytes": 14076,
-      "sha256": "2c4d8a32b5d14d63a72ab5af48ce144567ef0e15d55b4d1d577244c85acb2fd8"
+      "bytes": 15757,
+      "sha256": "5bc1adc0f6583ab63b7d143a88a12b3e672f96a6e2afcae2ec98bc46c8d3d409"
     },
     "id/change/added-221-閣法-30-1/data.jsonld": {
       "bytes": 5588,
@@ -5578,8 +5775,8 @@
       "sha256": "70a5c232551f5cec1635c44c8338f7e5f74190edb8cdd145352b9fbfd0d59220"
     },
     "id/change/added-221-閣法-30-1/index.html": {
-      "bytes": 13687,
-      "sha256": "693eedff3691c75e43cea96e208abb895dffba25fda6a33d2a9945b6fba1a308"
+      "bytes": 15367,
+      "sha256": "ea989e2b51e760850f150ada93fb9587b7aa34f5cef3fc40bf533df3496c3028"
     },
     "id/change/added-221-閣法-41-1/data.jsonld": {
       "bytes": 5557,
@@ -5590,8 +5787,8 @@
       "sha256": "9fd08b6349a7a7c7f0b52013189b62f0f4606ffa310866d39866d14c0806162a"
     },
     "id/change/added-221-閣法-41-1/index.html": {
-      "bytes": 13649,
-      "sha256": "0dc16d58cd273cb33def3b91820d782ac4b98f12a4ead312683ff1bd94934424"
+      "bytes": 15264,
+      "sha256": "eaf2317f48a875bb9663fa5a44d3bde20406bbee34f2c84518d1856e75ed1084"
     },
     "id/change/added-221-閣法-61-1/data.jsonld": {
       "bytes": 6102,
@@ -5602,8 +5799,8 @@
       "sha256": "fdadb3635e57c2e8bcccbbc8a49201f36f604b5fcb091f87ea37603c9fed2484"
     },
     "id/change/added-221-閣法-61-1/index.html": {
-      "bytes": 16442,
-      "sha256": "a81ac99e7dfebef7e3250b4108c861239d147c6a670d0cd258176214fec40359"
+      "bytes": 19546,
+      "sha256": "80891b7f0736bf7b7949650ac0efac16a28986174c1be1aeec2fd345c9f0ad10"
     },
     "id/change/added-221-閣法-61-2/data.jsonld": {
       "bytes": 6060,
@@ -5614,8 +5811,8 @@
       "sha256": "bc39299ef4ec5514a82ef7d22555bdf929183461a40994ae8fc752595f5ffab9"
     },
     "id/change/added-221-閣法-61-2/index.html": {
-      "bytes": 16135,
-      "sha256": "4abee6fdc78d9a93442ee9f53d6dad5f2d019a15b1e35baf621982ad9d506b57"
+      "bytes": 19019,
+      "sha256": "36274e0b580b31186eb71f99db27bc8b4c122484ae6909dbd2e8ca7fb8b16b6e"
     },
     "id/change_count/data.jsonld": {
       "bytes": 163,
@@ -98858,8 +99055,8 @@
       "sha256": "308c9d07c630478a2381945eef5fb7c08b46e608787756d98dcb23ae6608fb5c"
     },
     "index.html": {
-      "bytes": 5745,
-      "sha256": "dd9ee838d9515196108f705ff8f0e2dcc281bb81c052264a8fd27302978e17b4"
+      "bytes": 6101,
+      "sha256": "77e228c82de3b8a108f567449b5063ee70874120acb125478afdaaed5032cba7"
     },
     "judge/compare.py": {
       "bytes": 5291,
@@ -98870,8 +99067,8 @@
       "sha256": "e30fd088ea15fac413c08026808392e24f9194c30188ac48b46cf4221d23066d"
     },
     "judge/index.html": {
-      "bytes": 11378,
-      "sha256": "3ecc528eba2e5bbcfb1d8054ed33918176c9b8ea8720f352560c2c1822eb25ab"
+      "bytes": 12335,
+      "sha256": "00bf6b5596154717c82e14708682e9cc2000e01a8d37d45fa2a1ab3b1c5a9131"
     },
     "judge/overview.css": {
       "bytes": 692,
@@ -98902,8 +99099,8 @@
       "sha256": "20955e048cf16721d8fd24dd5771c187e3843980a1e76c2378f7c5bf1d45169d"
     },
     "quality.html": {
-      "bytes": 9132,
-      "sha256": "e04399a2f505ac95bc5c6b2bf0e0e33f221eba7a94816d164db7c97b37df1861"
+      "bytes": 9394,
+      "sha256": "0f0cbadffab21930fe51d4db97764d01ae5683f07043862fd54682c54ce4588c"
     },
     "readable-changes.csv": {
       "bytes": 82956,
@@ -99182,12 +99379,16 @@
       "sha256": "146b69b548096f725ee99cc888cfe4abb927aaf5825659ab98e7bc2fea1e6bf2"
     },
     "reuse-study/index.html": {
-      "bytes": 22630,
-      "sha256": "3c3cf2aa04f0889ac1cb4f74a9fa733af38734267e5e8b51d5c4cbbceab76e30"
+      "bytes": 22901,
+      "sha256": "203d5863853eb0a75f4d8a6f30005d74bf6a30396a66c7819311848b408edb16"
     },
-    "reuse-study/lesson.html": {
+    "reuse-study/lesson-original.html": {
       "bytes": 6107,
       "sha256": "9630636826d2085f0a43c0937e3b6bb44a70e34830b0f50d8fa736916407ec10"
+    },
+    "reuse-study/lesson.html": {
+      "bytes": 7987,
+      "sha256": "a0a0728d13eb2dcc84d89927acf38ef6e5432ad999ee2972438a89da7b7f1491"
     },
     "reuse-study/mixed-scope-groups.csv": {
       "bytes": 1784,
@@ -99710,7 +99911,7 @@
     "sharedHomeLinkLabel": "トップ",
     "sourceDataUnchanged": true
   },
-  "previousManifestSha256": "cca0d40fa84dc9fd18adfdc4d982c528824c86383f4cf328956113cba090c2b7",
+  "previousManifestSha256": "db64c5eeb1ba442eb41a4148ed44953e1ff86d0e05d7f2d28102d95d86c54719",
   "purposeRevision": {
     "changedPublicFiles": [
       "judge/index.html",

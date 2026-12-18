@@ -1,0 +1,86 @@
+{
+  "excludedBills": 28,
+  "maxMixed": 5,
+  "minMixed": 4,
+  "mixed": [
+    "121304575X00820240605_006",
+    "121305206X02020240517_159",
+    "121705124X01320250514_002",
+    "121705254X01720250408_015",
+    "121904260X00520251126_315"
+  ],
+  "receipt": {
+    "match": 123,
+    "retrieved": 2
+  },
+  "reconciliation": {
+    "additional": 6,
+    "boundary": 1,
+    "combined": 3,
+    "document": 18,
+    "duplicate": 11,
+    "original": 167,
+    "same": 7
+  },
+  "reverse": {
+    "binary": 14,
+    "different": 20,
+    "multiple": 45
+  },
+  "scenarioColumns": [
+    "pairs",
+    "speeches",
+    "shared",
+    "mixed",
+    "binaryMixed",
+    "recordOnly",
+    "sourceOnly"
+  ],
+  "sensitivity": {
+    "alternate": [
+      167,
+      123,
+      24,
+      6,
+      6,
+      22,
+      37
+    ],
+    "both": [
+      167,
+      123,
+      24,
+      5,
+      5,
+      21,
+      37
+    ],
+    "extended": [
+      173,
+      124,
+      26,
+      6,
+      6,
+      23,
+      38
+    ],
+    "fixed": [
+      167,
+      123,
+      24,
+      5,
+      5,
+      22,
+      38
+    ],
+    "medical": [
+      167,
+      123,
+      24,
+      4,
+      4,
+      21,
+      38
+    ]
+  }
+}

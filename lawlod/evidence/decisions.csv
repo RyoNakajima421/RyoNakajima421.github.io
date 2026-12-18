@@ -1,0 +1,8 @@
+changeId,speechID,question,reading,limit,sourceIds,preservedLabels,scenario,decision,independentHumanReview
+217-kaku-3-repayment-period,121704601X00620250304_006,なぜ令和34年度までか,減収への連動措置として償還を延期,特定年度の選定根拠は双方とも未確認。二つの登録を併記,C-allocation-shimajiri-006|audit-grant-speech|g-217-kaku-3-repayment-period,individual-explanation|package-explanation|individual-explanation,alternate,retain-original,false
+217-kaku-21-advice,121904260X00520251126_315,なぜ大臣の助言か,取組と評価を総合的に進める目的,手段の選択までを問うかで判定は変わる,g-217-kaku-21-advice,description-only,medical,retain-original,false
+217-kaku-39-review-scope,121704376X02320250528_172,なぜ検討範囲を明記したか,問題が指摘されていない事業者への規制を懸念,規制実績や効果は未確認,minutes-217-kaku-39-review-time,individual-explanation,extended,retain-original,false
+217-kaku-39-review-time,121704376X02320250528_172,なぜ早めるか,状況の変化に応じて規制範囲を検討,短縮だけに固有の説明かは不明,minutes-217-kaku-39-review-time,package-explanation,extended,retain-original,false
+217-kaku-39-review-time,121714370X01620250605_035,なぜ3年か,変化の激しい業界への対応が短縮の手掛かり,3年の独立した算定根拠は未確認,C-payment-saito-035,individual-explanation,fixed,retain-original,false
+added-213-閣法-47-4,121305206X01120240412_062,なぜ5年を目途とするか,判断の傾向を検証する期間を確保,最適期間の実証ではない,C5-213-family-062,individual-explanation,fixed,retain-original,false
+217-kaku-9-working-hours,121705124X01320250514_002,なぜ30時間程度か,大臣合意を法律に明記する趣旨,数値の選択根拠は未確認,C-teacher-takahashi-002|audit-education-speech|g-217-kaku-9-working-hours,package-explanation|package-explanation|package-explanation,fixed,retain-original,false

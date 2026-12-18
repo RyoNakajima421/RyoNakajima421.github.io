@@ -1,0 +1,16 @@
+<urn:lawlod:local:topic:example2017> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:lawlod:local:topic:TopicCandidate> .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:articleKey> "129AC0000000089/766" .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:basis> "PDF and RDF wording; article key assigned in this study" .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:change> <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1> .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:item> <http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32> .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:page> <https://www.moj.go.jp/content/001224569.pdf#page=17> .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:question> <http://ds.rois.ac.jp/barexam/resource/SA_2017_民法_32_TFQuestion_3> .
+<urn:lawlod:local:topic:example2017> <urn:lawlod:local:topic:scope> "topic-only" .
+<urn:lawlod:local:topic:example2022> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <urn:lawlod:local:topic:TopicCandidate> .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:articleKey> "129AC0000000089/766" .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:basis> "PDF and RDF wording; article key assigned in this study" .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:change> <https://ryonakajima421.github.io/lawlod/id/change/added-213-%E9%96%A3%E6%B3%95-47-1> .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:item> <http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30> .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:page> <https://www.moj.go.jp/content/001371987.pdf#page=15> .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:question> <http://ds.rois.ac.jp/barexam/resource/SA_2022_民法_30_TFQuestion_4> .
+<urn:lawlod:local:topic:example2022> <urn:lawlod:local:topic:scope> "topic-only" .
