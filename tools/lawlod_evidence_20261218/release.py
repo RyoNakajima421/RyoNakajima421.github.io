@@ -61,7 +61,7 @@ elif mode=='check':
  from lxml import html
  from functools import partial
  from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
- from playwright.sync_api import sync_playwright
+ from playwright.sync_api import sync_playwright,expect
  root=Path(sys.argv[1]).resolve()
  meta=json.loads((root/'publication-manifest.json').read_bytes())
  delta=meta['evidenceSupplement']
@@ -150,7 +150,7 @@ elif mode=='check':
     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),(n,width)
   p.set_viewport_size({'width':1280,'height':900})
   p.goto(base+'foundation/query.html#topic766')
-  p.wait_for_function("document.querySelector('#run').disabled===false",timeout=30000)
+  expect(p.locator('#run')).to_be_enabled(timeout=30000)
   assert p.locator('#preset').input_value()=='topic766'
   p.locator('#run').click()
   j=json.loads((root/'evidence/join766.json').read_bytes())
@@ -160,7 +160,7 @@ elif mode=='check':
   assert current()==j['results'],(current(),j['results'])
   for k,v in json.loads((root/'foundation/query-results.json').read_bytes()).items():
    p.locator('#preset').select_option(k);p.locator('#load').click()
-   p.wait_for_function("document.querySelector('#query').value=== "+json.dumps((root/'foundation'/f'{k}.rq').read_text()))
+   expect(p.locator('#query')).to_have_value((root/'foundation'/f'{k}.rq').read_text(),timeout=10000)
    p.locator('#run').click()
    assert p.locator('#status').inner_text().startswith('実行完了：'+str(len(v['rows']))+'件'),(k,p.locator('#status').inner_text())
    if len(v['rows'])<=200:assert Counter(map(tuple,current()))==Counter(tuple('' if x is None else str(x) for x in r) for r in v['rows']),k
